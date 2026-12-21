@@ -273,22 +273,22 @@ const intelligenceEngine = {
 
 <br /><br />
 
-<img src="./assets/neural-spatial/analytics/streak-summary.svg" alt="Real 365-day contribution summary, current streak, longest streak, and active days for kausikhussain." width="100%" />
+<img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/streak-summary.svg" alt="Real 365-day contribution summary, current streak, longest streak, and active days for kausikhussain." width="100%" />
 
 <br />
 
 <p align="center">
-  <img src="./assets/neural-spatial/analytics/profile-summary.svg" width="49%" alt="Public GitHub profile metrics summary for kausikhussain." />
-  <img src="./assets/neural-spatial/analytics/languages-repo.svg" width="49%" alt="Primary language distribution across original public repositories." />
+  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/profile-summary.svg" width="49%" alt="Public GitHub profile metrics summary for kausikhussain." />
+  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/languages-repo.svg" width="49%" alt="Primary language distribution across original public repositories." />
 </p>
 
-<img src="./assets/neural-spatial/analytics/activity-weekly.svg" width="100%" alt="52-week contribution cadence chart generated from real GitHub contribution data." />
+<img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/activity-weekly.svg" width="100%" alt="52-week contribution cadence chart generated from real GitHub contribution data." />
 
 <br />
 
 <p align="center">
-  <img src="./assets/neural-spatial/analytics/languages-commit.svg" width="49%" alt="Commit language share (populated automatically via GraphQL token in GitHub Actions)." />
-  <img src="./assets/neural-spatial/analytics/commit-hours.svg" width="49%" alt="Recent public push-event commit hours in IST (UTC+5:30)." />
+  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/languages-commit.svg" width="49%" alt="Live GraphQL commit language share for kausikhussain over the last 365 days." />
+  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/commit-hours.svg" width="49%" alt="Recent public push-event commit hours in IST (UTC+5:30)." />
 </p>
 
 <br />
@@ -298,9 +298,9 @@ const intelligenceEngine = {
 ### Spatial Contribution Field & Snake Animation
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/analytics/contribution-3d-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/analytics/contribution-3d-light.svg" />
-  <img src="./assets/neural-spatial/analytics/contribution-3d-dark.svg" alt="3D isometric contribution field extruded from real 365-day GitHub contribution counts for kausikhussain." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/contribution-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/contribution-3d-light.svg" />
+  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/contribution-3d-dark.svg" alt="3D isometric contribution field extruded from real 365-day GitHub contribution counts for kausikhussain." width="100%" />
 </picture>
 
 <br /><br />
