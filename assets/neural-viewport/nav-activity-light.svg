@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 42" width="152" height="42" role="img" aria-labelledby="nav-activity-light-t nav-activity-light-d">
-  <title id="nav-activity-light-t">Activity</title>
-  <desc id="nav-activity-light-d">Jump to Activity section.</desc>
-  <defs>
-<linearGradient id="nv-activity-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EDF1F8"/></linearGradient>
-  </defs>
-<rect x="0.75" y="0.75" width="150.5" height="40.5" rx="10" fill="url(#nv-activity-light)" stroke="#CDD7E7" stroke-width="1.1"/><circle cx="20" cy="21" r="4" fill="#D9552C"/><text x="34" y="25.5" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0D1322">Activity</text><path d="M 130 17 L 136 21 L 130 25" fill="none" stroke="#61708F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
