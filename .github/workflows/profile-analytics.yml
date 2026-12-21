@@ -1,0 +1,94 @@
+name: Profile Analytics
+
+on:
+  schedule:
+    - cron: "15 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/fetch_github_stats.py"
+      - "scripts/analytics_theme.py"
+      - "scripts/build_*.py"
+      - ".github/workflows/profile-analytics.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+
+jobs:
+  build-analytics:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_USERNAME: ${{ github.repository_owner }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ANALYTICS_DATA_DIR: dist-analytics
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Checkout previous output-analytics cache (if present)
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: output-analytics
+          path: dist-analytics
+
+      - name: Ensure output directory exists
+        run: mkdir -p dist-analytics
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install minimal dependencies
+        run: python -m pip install --upgrade pip requests lxml
+
+      - name: Fetch GitHub telemetry (preserves previous cache on API failure)
+        run: python scripts/fetch_github_stats.py
+
+      - name: Generate custom SVG analytics panels
+        run: |
+          if [ ! -f dist-analytics/github_stats.json ]; then
+            echo "::warning::No github_stats.json available; skipping SVG rebuild to preserve prior outputs."
+            exit 0
+          fi
+          python scripts/build_profile_stats.py
+          python scripts/build_language_stats.py
+          python scripts/build_activity_graph.py
+          python scripts/build_commit_hours.py
+          python scripts/build_spatial_activity.py
+
+      - name: Validate generated SVG XML before publishing
+        run: |
+          python - <<'PY'
+          import os, sys
+          from lxml import etree
+          d = "dist-analytics"
+          svgs = [f for f in os.listdir(d) if f.endswith(".svg")]
+          if not svgs:
+              print("::warning::No SVGs found in dist-analytics.")
+              sys.exit(0)
+          for fn in sorted(svgs):
+              p = os.path.join(d, fn)
+              tree = etree.fromstring(open(p, "rb").read())
+              if not tree.get("viewBox"):
+                  raise SystemExit(f"Missing viewBox in {fn}")
+          print(f"Validated {len(svgs)} generated analytics SVGs.")
+          PY
+
+      - name: Publish to dedicated output-analytics branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output-analytics
+          build_dir: dist-analytics
+          keep_history: false
+          commit_message: "chore(analytics): refresh live GitHub telemetry SVGs"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

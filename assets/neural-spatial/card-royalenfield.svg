@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 212" width="590" height="212" role="img" aria-labelledby="card-royalenfield-t card-royalenfield-d">
+  <title id="card-royalenfield-t">Royal Enfield 3D — Automotive 3D</title>
+  <desc id="card-royalenfield-d">Royal Enfield 3D: Procedural Three.js motorcycle monograph with idle-deferred WebGL &amp; reduced-motion fallback.</desc>
+  <defs>
+    <linearGradient id="sp-royalenfield-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="sp-royalenfield-gl" cx="84%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sp-royalenfield-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="sp-royalenfield-cl"><rect width="590" height="212" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#sp-royalenfield-cl)">
+  <rect width="590" height="212" fill="url(#sp-royalenfield-bg)"/>
+  <rect width="590" height="212" fill="url(#sp-royalenfield-gr)"/>
+  <rect width="590" height="212" fill="url(#sp-royalenfield-gl)"/>
+  <rect x="0" y="24" width="3.2" height="164" rx="1.6" fill="#C4B5FD"/>
+  <line x1="398" y1="22" x2="398" y2="190" stroke="#1A2540" stroke-dasharray="3,5"/>
+  <text x="26" y="38" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#C4B5FD" letter-spacing="1.4">06  &#183;  AUTOMOTIVE 3D</text>
+  <text x="26" y="76" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F4F7FF">Royal Enfield 3D</text>
+  <text x="26" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Procedural Three.js motorcycle monograph with</text>
+  <text x="26" y="128" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">idle-deferred WebGL &amp; reduced-motion fallback.</text>
+  <line x1="26" y1="158" x2="378" y2="158" stroke="#1A2540" stroke-width="0.8"/>
+  <text x="26" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#C4B5FD">Next.js 14 · R3F · Three.js · GSAP · Lenis</text>
+  <circle cx="458" cy="119.11999999999999" r="28" fill="none" stroke="#C4B5FD" stroke-width="1.4"/>
+  <circle cx="532" cy="119.11999999999999" r="28" fill="none" stroke="#C4B5FD" stroke-width="1.4"/>
+  <circle cx="458" cy="119.11999999999999" r="7" fill="#0D1525" stroke="#62E6FF" stroke-width="1.2"/>
+  <circle cx="532" cy="119.11999999999999" r="7" fill="#0D1525" stroke="#62E6FF" stroke-width="1.2"/>
+  <path d="M 458 119.11999999999999 L 482 87.11999999999999 L 516 87.11999999999999 L 532 119.11999999999999 M 482 87.11999999999999 L 492 119.11999999999999 L 532 119.11999999999999" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M 512 75.11999999999999 L 516 87.11999999999999" stroke="#A7F3D0" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="210.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

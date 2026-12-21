@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 214" width="1200" height="214" role="img" aria-labelledby="active-research-t active-research-d">
+  <title id="active-research-t">Active Explorations</title>
+  <desc id="active-research-d">Five ongoing technical explorations labeled by honest status.</desc>
+  <defs>
+    <linearGradient id="ar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="ar-gl" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9A7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ar-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="ar-cl"><rect width="1200" height="214" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#ar-cl)">
+  <rect width="1200" height="214" fill="url(#ar-bg)"/>
+  <rect width="1200" height="214" fill="url(#ar-gr)"/>
+  <rect width="1200" height="214" fill="url(#ar-gl)"/>
+  <text x="32" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#9A7BFF" letter-spacing="1.6">ACTIVE EXPLORATIONS // ONGOING DIRECTIONS</text>
+  <text x="1168" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">HONEST STATUS LABELS</text>
+  <g transform="translate(32.0,52)">
+    <rect width="217.6" height="138" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="16" y="18" width="84.8" height="20" rx="10" fill="#161D31" stroke="#62E6FF" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="58.4" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#62E6FF" text-anchor="middle">EXPLORING</text>
+    <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">AI × 3D Interfaces</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Visualizing model state</text>
+    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">&amp; context spatially</text>
+  </g>
+  <g transform="translate(261.6,52)">
+    <rect width="217.6" height="138" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="16" y="18" width="77.6" height="20" rx="10" fill="#161D31" stroke="#5A8BFF" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="54.8" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#5A8BFF" text-anchor="middle">BUILDING</text>
+    <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Verifiable RAG</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Page citations, &amp; eval</text>
+    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">isolation harnesses</text>
+  </g>
+  <g transform="translate(491.2,52)">
+    <rect width="217.6" height="138" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="16" y="18" width="113.6" height="20" rx="10" fill="#161D31" stroke="#9A7BFF" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="72.8" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#9A7BFF" text-anchor="middle">EXPERIMENTING</text>
+    <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Distributed AI</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Worker coordination &amp;</text>
+    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">proof verification</text>
+  </g>
+  <g transform="translate(720.8,52)">
+    <rect width="217.6" height="138" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="16" y="18" width="77.6" height="20" rx="10" fill="#161D31" stroke="#A7F3D0" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="54.8" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#A7F3D0" text-anchor="middle">BUILDING</text>
+    <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">WebGL Pipelines</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">GLSL shaders, .glb &amp;</text>
+    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">budgets fallbacks</text>
+  </g>
+  <g transform="translate(950.4,52)">
+    <rect width="217.6" height="138" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="16" y="18" width="99.2" height="20" rx="10" fill="#161D31" stroke="#C4B5FD" stroke-opacity="0.6" stroke-width="0.9"/>
+    <text x="65.6" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#C4B5FD" text-anchor="middle">RESEARCHING</text>
+    <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Domain-Shift ML</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Device-invariant indoor</text>
+    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">localization</text>
+  </g>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="212.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 212" width="590" height="212" role="img" aria-labelledby="card-driftx-t card-driftx-d">
+  <title id="card-driftx-t">DriftX — Motion Frontend</title>
+  <desc id="card-driftx-d">DriftX: Editorial streetwear storefront using GSAP Flip transitions, Lenis smooth scroll &amp; INR pricing.</desc>
+  <defs>
+    <linearGradient id="sp-driftx-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="sp-driftx-gl" cx="84%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#5A8BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5A8BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sp-driftx-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="sp-driftx-cl"><rect width="590" height="212" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#sp-driftx-cl)">
+  <rect width="590" height="212" fill="url(#sp-driftx-bg)"/>
+  <rect width="590" height="212" fill="url(#sp-driftx-gr)"/>
+  <rect width="590" height="212" fill="url(#sp-driftx-gl)"/>
+  <rect x="0" y="24" width="3.2" height="164" rx="1.6" fill="#5A8BFF"/>
+  <line x1="398" y1="22" x2="398" y2="190" stroke="#1A2540" stroke-dasharray="3,5"/>
+  <text x="26" y="38" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#5A8BFF" letter-spacing="1.4">07  &#183;  MOTION FRONTEND</text>
+  <text x="26" y="76" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F4F7FF">DriftX</text>
+  <text x="26" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Editorial streetwear storefront using GSAP Flip</text>
+  <text x="26" y="128" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">transitions, Lenis smooth scroll &amp; INR pricing.</text>
+  <line x1="26" y1="158" x2="378" y2="158" stroke="#1A2540" stroke-width="0.8"/>
+  <text x="26" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#5A8BFF">Next.js 14 · TypeScript · GSAP · Lenis</text>
+  <path d="M 426 60 C 466 36, 522 84, 562 54" fill="none" stroke="#62E6FF" stroke-width="1.6" stroke-opacity="0.35"/>
+  <path d="M 426 82 C 466 58, 522 106, 562 76" fill="none" stroke="#70CBFF" stroke-width="1.6" stroke-opacity="0.49"/>
+  <path d="M 426 104 C 466 80, 522 128, 562 98" fill="none" stroke="#7EB0FF" stroke-width="1.6" stroke-opacity="0.63"/>
+  <path d="M 426 126 C 466 102, 522 150, 562 120" fill="none" stroke="#8C95FF" stroke-width="1.6" stroke-opacity="0.77"/>
+  <path d="M 426 148 C 466 124, 522 172, 562 142" fill="none" stroke="#9A7BFF" stroke-width="1.6" stroke-opacity="0.91"/>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="210.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>
