@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-labelledby="inference-monitor-t inference-monitor-d">
+  <title id="inference-monitor-t">Neural Inference Monitor</title>
+  <desc id="inference-monitor-d">Workstation panel indexing verified AI/ML repository categories.</desc>
+  <defs>
+    <linearGradient id="im-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="im-gl" cx="80%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9A7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="im-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="im-cl"><rect width="1200" height="244" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#im-cl)">
+  <rect width="1200" height="244" fill="url(#im-bg)"/>
+  <rect width="1200" height="244" fill="url(#im-gr)"/>
+  <rect width="1200" height="244" fill="url(#im-gl)"/>
+  <rect x="0" y="0" width="1200" height="34" fill="#080D18" fill-opacity="0.7"/>
+  <line x1="0" y1="34" x2="1200" y2="34" stroke="#1A2540" stroke-width="1"/>
+  <circle cx="22" cy="17" r="3.2" fill="#9A7BFF"/>
+  <text x="36" y="20.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F4F7FF" letter-spacing="1.4">NEURAL INFERENCE MONITOR  //  CONCEPTUAL ARCHITECTURE INDEX</text>
+  <text x="1176" y="20.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">STATIC CATEGORY VIEW</text>
+  <text x="32" y="62" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B6B8E" text-anchor="start" letter-spacing="1.2">SUBSYSTEM</text>
+  <text x="260" y="62" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B6B8E" text-anchor="start" letter-spacing="1.2">ARCHITECTURE CATEGORY</text>
+  <text x="580" y="62" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B6B8E" text-anchor="start" letter-spacing="1.2">KEY COMPONENTS</text>
+  <text x="900" y="62" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B6B8E" text-anchor="start" letter-spacing="1.2">REPOSITORY</text>
+  <text x="1168" y="62" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B6B8E" text-anchor="end" letter-spacing="1.2">SCOPE</text>
+  <line x1="26" y1="72" x2="1174" y2="72" stroke="#22304D" stroke-width="0.9"/>
+  <rect x="26" y="86" width="1148" height="28" rx="5" fill="#161D31" fill-opacity="0.45"/>
+  <circle cx="36" cy="100" r="2.8" fill="#5A8BFF"/>
+  <text x="48" y="104" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#5A8BFF">RAG · GROUNDING</text>
+  <text x="260" y="104" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F4F7FF">Retrieval-Augmented Generation</text>
+  <text x="580" y="104" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#8796B7">PyMuPDF · ChromaDB · OpenAI/Gemini</text>
+  <text x="900" y="104" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#62E6FF">kausikhussain/devdocs-ai</text>
+  <text x="1168" y="104" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#5A8BFF" text-anchor="end">ORIGINAL</text>
+  <circle cx="36" cy="134" r="2.8" fill="#A7F3D0"/>
+  <text x="48" y="138" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#A7F3D0">AI · HEALTHCARE</text>
+  <text x="260" y="138" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F4F7FF">LLM-Assisted Telemedicine UI</text>
+  <text x="580" y="138" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#8796B7">Gemini API · i18next · Express/Spring</text>
+  <text x="900" y="138" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#62E6FF">kausikhussain/Jansehat</text>
+  <text x="1168" y="138" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#A7F3D0" text-anchor="end">SIH '25 TEAM</text>
+  <rect x="26" y="154" width="1148" height="28" rx="5" fill="#161D31" fill-opacity="0.45"/>
+  <circle cx="36" cy="168" r="2.8" fill="#9A7BFF"/>
+  <text x="48" y="172" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#9A7BFF">SSL · RESEARCH</text>
+  <text x="260" y="172" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F4F7FF">Device-Invariant Mean Teacher</text>
+  <text x="580" y="172" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#8796B7">Python · Semi-Supervised · IEEEtran</text>
+  <text x="900" y="172" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#62E6FF">kausikhussain/DI-UGMT</text>
+  <text x="1168" y="172" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#9A7BFF" text-anchor="end">STUDY PAPER</text>
+  <circle cx="36" cy="202" r="2.8" fill="#C4B5FD"/>
+  <text x="48" y="206" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#C4B5FD">DIST · PROTOTYPE</text>
+  <text x="260" y="206" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F4F7FF">Coordinated Training + ZK</text>
+  <text x="580" y="206" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#8796B7">PyTorch · Socket.io · Solidity · Circom</text>
+  <text x="900" y="206" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#62E6FF">kausikhussain/Victus</text>
+  <text x="1168" y="206" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#C4B5FD" text-anchor="end">TEAM FORK</text>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="242.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

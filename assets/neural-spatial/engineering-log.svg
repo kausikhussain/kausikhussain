@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 214" width="590" height="214" role="img" aria-labelledby="engineering-log-t engineering-log-d">
+  <title id="engineering-log-t">Engineering Log</title>
+  <desc id="engineering-log-d">Chronological milestones across education, SIH 2025, 3D web, and AI repositories.</desc>
+  <defs>
+    <linearGradient id="el-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="el-gl" cx="20%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="el-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="el-cl"><rect width="590" height="214" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#el-cl)">
+  <rect width="590" height="214" fill="url(#el-bg)"/>
+  <rect width="590" height="214" fill="url(#el-gr)"/>
+  <rect width="590" height="214" fill="url(#el-gl)"/>
+  <text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#A7F3D0" letter-spacing="1.4">ENGINEERING LOG // VERIFIED NOTES</text>
+  <text x="566" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#5B6B8E" text-anchor="end">2023 &#8211; 2027</text>
+  <line x1="24" y1="44" x2="566" y2="44" stroke="#1A2540"/>
+  <text x="24" y="70" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#62E6FF">2026-12</text>
+  <text x="106" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" fill="#CBD5E1">Built VERTERA &amp; RoyalEnfield 3D web studies</text>
+  <text x="24" y="94" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5A8BFF">2026-11</text>
+  <text x="106" y="94" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" fill="#CBD5E1">Shipped DevDocs AI RAG + pytest evals</text>
+  <text x="24" y="118" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#9A7BFF">2026-10</text>
+  <text x="106" y="118" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" fill="#CBD5E1">Authored DI-UGMT Wi-Fi localization paper</text>
+  <text x="24" y="142" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#62E6FF">2026-08</text>
+  <text x="106" y="142" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" fill="#CBD5E1">Launched VERON 3D commerce storefront</text>
+  <text x="24" y="166" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#A7F3D0">2025-12</text>
+  <text x="106" y="166" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" fill="#CBD5E1">SIH 2025 National Finalist — JanSehat</text>
+  <text x="24" y="190" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#8796B7">2023-08</text>
+  <text x="106" y="190" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" fill="#CBD5E1">Started B.Tech CSE @ SIT Sambalpur</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="212.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

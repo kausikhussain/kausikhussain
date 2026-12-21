@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-labelledby="capability-map-t capability-map-d">
+  <title id="capability-map-t">Capability Map</title>
+  <desc id="capability-map-d">Four technology clusters distinguishing regularly used tools, project experience, and active exploration.</desc>
+  <defs>
+    <linearGradient id="cm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="cm-gl" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#5A8BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5A8BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cm-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="cm-cl"><rect width="1200" height="344" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#cm-cl)">
+  <rect width="1200" height="344" fill="url(#cm-bg)"/>
+  <rect width="1200" height="344" fill="url(#cm-gr)"/>
+  <rect width="1200" height="344" fill="url(#cm-gl)"/>
+  <text x="32" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF" letter-spacing="1.6">CAPABILITY MAP // DISCIPLINES &amp; FAMILIARITY TIERS</text>
+  <text x="1168" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">NO SKILL PERCENTAGES</text>
+  <g transform="translate(32,54)">
+    <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#62E6FF"/>
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#62E6FF" letter-spacing="1.3">SPATIAL WEB &amp; 3D</text>
+    <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
+    <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">Three.js · React Three Fiber · GSAP · Lenis</text>
+    <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
+    <text x="148" y="78" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Drei · WebGL · Framer Motion · .glb assets</text>
+    <text x="20" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">EXPLORING</text>
+    <text x="148" y="102" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8796B7">GLSL Shaders · Procedural Materials</text>
+  </g>
+  <g transform="translate(612,54)">
+    <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#9A7BFF"/>
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#9A7BFF" letter-spacing="1.3">AI &amp; MACHINE LEARNING</text>
+    <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
+    <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">Python · LLM API Integrations</text>
+    <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
+    <text x="148" y="78" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">PyTorch · RAG · ChromaDB · PyMuPDF · Gemini/OpenAI</text>
+    <text x="20" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">EXPLORING</text>
+    <text x="148" y="102" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8796B7">Semi-Supervised ML · Eval Harnesses</text>
+  </g>
+  <g transform="translate(32,194)">
+    <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#5A8BFF"/>
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#5A8BFF" letter-spacing="1.3">FULL-STACK ENGINEERING</text>
+    <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
+    <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">TypeScript · JS · React · Next.js · Node · Express</text>
+    <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
+    <text x="148" y="78" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">FastAPI · Java · Spring Boot · Socket.io · Kotlin</text>
+    <text x="20" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">EXPLORING</text>
+    <text x="148" y="102" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8796B7">Event-Driven Architecture · Tracing</text>
+  </g>
+  <g transform="translate(612,194)">
+    <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
+    <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#A7F3D0"/>
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#A7F3D0" letter-spacing="1.3">DATA &amp; INFRASTRUCTURE</text>
+    <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
+    <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">Git · GitHub Actions · Vercel · Tailwind CSS</text>
+    <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
+    <text x="148" y="78" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">PostgreSQL · MongoDB · SQLite · Docker Compose</text>
+    <text x="20" y="102" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">EXPLORING</text>
+    <text x="148" y="102" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8796B7">Redis · Hardhat · CI Pipelines</text>
+  </g>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="342.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

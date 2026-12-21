@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 232" width="590" height="232" role="img" aria-labelledby="render-htop-t render-htop-d">
+  <title id="render-htop-t">Engineering Domain Focus</title>
+  <desc id="render-htop-d">Qualitative breakdown of active public repository domains.</desc>
+  <defs>
+    <linearGradient id="rh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="rh-gl" cx="80%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#62E6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#62E6FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rh-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="rh-cl"><rect width="590" height="232" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#rh-cl)">
+  <rect width="590" height="232" fill="url(#rh-bg)"/>
+  <rect width="590" height="232" fill="url(#rh-gr)"/>
+  <rect width="590" height="232" fill="url(#rh-gl)"/>
+  <text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#62E6FF" letter-spacing="1.4">DOMAIN ALLOCATION // FOCUS VIEW</text>
+  <text x="566" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#5B6B8E" text-anchor="end">PUBLIC REPO CATEGORIES</text>
+  <line x1="24" y1="44" x2="566" y2="44" stroke="#1A2540"/>
+  <text x="24" y="74" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Spatial Web &amp; 3D</text>
+  <rect x="196.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="202.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="209.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="215.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="222.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="228.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="235.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="241.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="248.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="254.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="261.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="267.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="274.0" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="280.5" y="64" width="4.6" height="11" rx="1" fill="#62E6FF" fill-opacity="0.82"/>
+  <rect x="287.0" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="293.5" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="300.0" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="306.5" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="313.0" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="319.5" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="326.0" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="332.5" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="339.0" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="345.5" y="64" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <text x="566" y="74" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="end">VERON · VERTERA · RE-3D</text>
+  <text x="24" y="105" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Motion &amp; Frontend</text>
+  <rect x="196.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="202.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="209.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="215.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="222.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="228.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="235.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="241.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="248.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="254.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="261.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="267.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="274.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="280.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="287.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="293.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="300.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="306.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="313.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="319.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="326.0" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="332.5" y="95" width="4.6" height="11" rx="1" fill="#5A8BFF" fill-opacity="0.82"/>
+  <rect x="339.0" y="95" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="345.5" y="95" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <text x="566" y="105" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="end">DriftX · VeRoNx2 · Portfolios</text>
+  <text x="24" y="136" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">AI / RAG / Research</text>
+  <rect x="196.0" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="202.5" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="209.0" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="215.5" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="222.0" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="228.5" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="235.0" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="241.5" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="248.0" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="254.5" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="261.0" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="267.5" y="126" width="4.6" height="11" rx="1" fill="#9A7BFF" fill-opacity="0.82"/>
+  <rect x="274.0" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="280.5" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="287.0" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="293.5" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="300.0" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="306.5" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="313.0" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="319.5" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="326.0" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="332.5" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="339.0" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="345.5" y="126" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <text x="566" y="136" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="end">DevDocs AI · JanSehat · DI-UGMT</text>
+  <text x="24" y="167" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Full-Stack Systems</text>
+  <rect x="196.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="202.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="209.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="215.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="222.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="228.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="235.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="241.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="248.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="254.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="261.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="267.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="274.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="280.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="287.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="293.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="300.0" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="306.5" y="157" width="4.6" height="11" rx="1" fill="#C4B5FD" fill-opacity="0.82"/>
+  <rect x="313.0" y="157" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="319.5" y="157" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="326.0" y="157" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="332.5" y="157" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="339.0" y="157" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="345.5" y="157" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <text x="566" y="167" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="end">FreshKart · AquaOMS · DueBook</text>
+  <text x="24" y="198" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Mobile / Kotlin</text>
+  <rect x="196.0" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="202.5" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="209.0" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="215.5" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="222.0" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="228.5" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="235.0" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="241.5" y="188" width="4.6" height="11" rx="1" fill="#A7F3D0" fill-opacity="0.82"/>
+  <rect x="248.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="254.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="261.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="267.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="274.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="280.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="287.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="293.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="300.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="306.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="313.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="319.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="326.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="332.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="339.0" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <rect x="345.5" y="188" width="4.6" height="11" rx="1" fill="#161D31" fill-opacity="0.7"/>
+  <text x="566" y="198" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="end">TechNova-S3 · VeloFinance</text>
+  <text x="24" y="218" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#5B6B8E">QUALITATIVE REPOSITORY FOCUS &#8212; NOT SYSTEM RESOURCE TELEMETRY</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="230.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

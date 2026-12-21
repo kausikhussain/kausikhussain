@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="neural-pipeline-t neural-pipeline-d">
+  <title id="neural-pipeline-t">Neural Engine Inference Pipeline</title>
+  <desc id="neural-pipeline-d">Six-stage AI/ML inference and retrieval pipeline connected to verified public projects.</desc>
+  <defs>
+    <linearGradient id="np-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="np-gl" cx="18%" cy="52%" r="45%">
+      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9A7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="np-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="np-cl"><rect width="1200" height="320" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#np-cl)">
+  <rect width="1200" height="320" fill="url(#np-bg)"/>
+  <rect width="1200" height="320" fill="url(#np-gr)"/>
+  <rect width="1200" height="320" fill="url(#np-gl)"/>
+  <text x="32" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#9A7BFF" letter-spacing="1.6">NEURAL ENGINE // INFERENCE &amp; RETRIEVAL PIPELINE</text>
+  <text x="1168" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#5B6B8E" text-anchor="end">APPLIED AI ARCHITECTURE</text>
+  <line x1="64" y1="96" x2="128" y2="84" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="96" x2="128" y2="120" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="96" x2="128" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="96" x2="128" y2="192" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="96" x2="128" y2="228" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="136" x2="128" y2="84" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="136" x2="128" y2="120" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="136" x2="128" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="136" x2="128" y2="192" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="136" x2="128" y2="228" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="176" x2="128" y2="84" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="176" x2="128" y2="120" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="176" x2="128" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="176" x2="128" y2="192" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="176" x2="128" y2="228" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="216" x2="128" y2="84" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="216" x2="128" y2="120" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="216" x2="128" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="216" x2="128" y2="192" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="64" y1="216" x2="128" y2="228" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="84" x2="192" y2="116" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="84" x2="192" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="84" x2="192" y2="196" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="120" x2="192" y2="116" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="120" x2="192" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="120" x2="192" y2="196" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="156" x2="192" y2="116" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="156" x2="192" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="156" x2="192" y2="196" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="192" x2="192" y2="116" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="192" x2="192" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="192" x2="192" y2="196" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="228" x2="192" y2="116" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="228" x2="192" y2="156" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <line x1="128" y1="228" x2="192" y2="196" stroke="#9A7BFF" stroke-opacity="0.28" stroke-width="0.8"/>
+  <circle cx="64" cy="96" r="5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.4"/>
+  <circle cx="64" cy="96" r="1.8" fill="#62E6FF"/>
+  <circle cx="64" cy="136" r="5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.4"/>
+  <circle cx="64" cy="136" r="1.8" fill="#62E6FF"/>
+  <circle cx="64" cy="176" r="5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.4"/>
+  <circle cx="64" cy="176" r="1.8" fill="#62E6FF"/>
+  <circle cx="64" cy="216" r="5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.4"/>
+  <circle cx="64" cy="216" r="1.8" fill="#62E6FF"/>
+  <circle cx="128" cy="84" r="5" fill="#0D1525" stroke="#9A7BFF" stroke-width="1.4"/>
+  <circle cx="128" cy="84" r="1.8" fill="#9A7BFF"/>
+  <circle cx="128" cy="120" r="5" fill="#0D1525" stroke="#9A7BFF" stroke-width="1.4"/>
+  <circle cx="128" cy="120" r="1.8" fill="#9A7BFF"/>
+  <circle cx="128" cy="156" r="5" fill="#0D1525" stroke="#9A7BFF" stroke-width="1.4"/>
+  <circle cx="128" cy="156" r="1.8" fill="#9A7BFF"/>
+  <circle cx="128" cy="192" r="5" fill="#0D1525" stroke="#9A7BFF" stroke-width="1.4"/>
+  <circle cx="128" cy="192" r="1.8" fill="#9A7BFF"/>
+  <circle cx="128" cy="228" r="5" fill="#0D1525" stroke="#9A7BFF" stroke-width="1.4"/>
+  <circle cx="128" cy="228" r="1.8" fill="#9A7BFF"/>
+  <circle cx="192" cy="116" r="5" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.4"/>
+  <circle cx="192" cy="116" r="1.8" fill="#5A8BFF"/>
+  <circle cx="192" cy="156" r="5" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.4"/>
+  <circle cx="192" cy="156" r="1.8" fill="#5A8BFF"/>
+  <circle cx="192" cy="196" r="5" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.4"/>
+  <circle cx="192" cy="196" r="1.8" fill="#5A8BFF"/>
+  <text x="128" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E" text-anchor="middle">REPRESENTATION GRAPH</text>
+  <line x1="198" y1="156" x2="236" y2="156" stroke="#9A7BFF" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <g transform="translate(238, 92)">
+    <rect width="142" height="128" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1.05"/>
+    <rect x="12" y="0" width="118" height="2.8" rx="1.4" fill="#62E6FF"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#62E6FF">STAGE 01</text>
+    <text x="14" y="54" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Data Input</text>
+    <line x1="14" y1="68" x2="128" y2="68" stroke="#1A2540" stroke-width="0.8"/>
+    <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">PDF · DOCX · MD</text>
+    <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">Prompts &amp; Sensors</text>
+  </g>
+  <path d="M 382 156 L 393 156 M 389 152 L 393 156 L 389 160" fill="none" stroke="#62E6FF" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(395, 92)">
+    <rect width="142" height="128" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1.05"/>
+    <rect x="12" y="0" width="118" height="2.8" rx="1.4" fill="#5A8BFF"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5A8BFF">STAGE 02</text>
+    <text x="14" y="54" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Feature Extract</text>
+    <line x1="14" y1="68" x2="128" y2="68" stroke="#1A2540" stroke-width="0.8"/>
+    <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">PyMuPDF · Chunks</text>
+    <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">Metadata Tagging</text>
+  </g>
+  <path d="M 539 156 L 550 156 M 546 152 L 550 156 L 546 160" fill="none" stroke="#5A8BFF" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(552, 92)">
+    <rect width="142" height="128" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1.05"/>
+    <rect x="12" y="0" width="118" height="2.8" rx="1.4" fill="#9A7BFF"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#9A7BFF">STAGE 03</text>
+    <text x="14" y="54" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Embed / Model</text>
+    <line x1="14" y1="68" x2="128" y2="68" stroke="#1A2540" stroke-width="0.8"/>
+    <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">Vector Encoding</text>
+    <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">PyTorch / OpenAI</text>
+  </g>
+  <path d="M 696 156 L 707 156 M 703 152 L 707 156 L 703 160" fill="none" stroke="#9A7BFF" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(709, 92)">
+    <rect width="142" height="128" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1.05"/>
+    <rect x="12" y="0" width="118" height="2.8" rx="1.4" fill="#C4B5FD"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#C4B5FD">STAGE 04</text>
+    <text x="14" y="54" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Retrieval</text>
+    <line x1="14" y1="68" x2="128" y2="68" stroke="#1A2540" stroke-width="0.8"/>
+    <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">ChromaDB Top-k</text>
+    <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">Tenant Filtering</text>
+  </g>
+  <path d="M 853 156 L 864 156 M 860 152 L 864 156 L 860 160" fill="none" stroke="#C4B5FD" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(866, 92)">
+    <rect width="142" height="128" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1.05"/>
+    <rect x="12" y="0" width="118" height="2.8" rx="1.4" fill="#5A8BFF"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5A8BFF">STAGE 05</text>
+    <text x="14" y="54" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Validation</text>
+    <line x1="14" y1="68" x2="128" y2="68" stroke="#1A2540" stroke-width="0.8"/>
+    <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">Page Provenance</text>
+    <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">Grounded Prompt</text>
+  </g>
+  <path d="M 1010 156 L 1021 156 M 1017 152 L 1021 156 L 1017 160" fill="none" stroke="#5A8BFF" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(1023, 92)">
+    <rect width="142" height="128" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1.05"/>
+    <rect x="12" y="0" width="118" height="2.8" rx="1.4" fill="#A7F3D0"/>
+    <text x="14" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#A7F3D0">STAGE 06</text>
+    <text x="14" y="54" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">App Output</text>
+    <line x1="14" y1="68" x2="128" y2="68" stroke="#1A2540" stroke-width="0.8"/>
+    <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">Cited Answer</text>
+    <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">Structured Action</text>
+  </g>
+  <rect x="238" y="246" width="927" height="44" rx="8" fill="#161D31" stroke="#1A2540" stroke-width="0.9"/>
+  <text x="258" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#CBD5E1">VERIFIED WORK:  <tspan fill="#62E6FF">DevDocs AI (RAG)</tspan>  &#183;  <tspan fill="#A7F3D0">JanSehat (Gemini AI)</tspan>  &#183;  <tspan fill="#9A7BFF">DI-UGMT (SSL ML)</tspan>  &#183;  <tspan fill="#5A8BFF">Victus (PyTorch)</tspan></text>
+  <text x="1146" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">NO SYNTHETIC BENCHMARKS</text>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

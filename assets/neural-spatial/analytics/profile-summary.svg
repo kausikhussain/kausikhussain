@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 260" width="590" height="260" role="img" aria-labelledby="profile-summary-t profile-summary-d">
+  <title id="profile-summary-t">GitHub Profile Summary</title>
+  <desc id="profile-summary-d">Live public GitHub metrics for kausikhussain generated 2026-12-21 18:52 UTC.</desc>
+  <defs>
+    <linearGradient id="ps-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="ps-glow" cx="85%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#62E6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#62E6FF" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ps-clip"><rect width="590" height="260" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#ps-clip)">
+  <rect width="590" height="260" fill="url(#ps-bg)"/>
+  <rect width="590" height="260" fill="url(#ps-glow)"/>
+  <text x="26" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF" letter-spacing="1.6">GITHUB TELEMETRY // PROFILE</text>
+  <text x="564" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">PUBLIC SCOPE</text>
+  <line x1="26" y1="48" x2="564" y2="48" stroke="#19243C" stroke-width="1"/>
+  <circle cx="32" cy="72" r="3" fill="#62E6FF"/>
+  <text x="46" y="76" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Public Repositories</text>
+  <text x="358" y="76" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#5B6B8E" text-anchor="end">63 original · 14 forks</text>
+  <text x="564" y="76" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F7FF" text-anchor="end">77</text>
+  <line x1="46" y1="87" x2="564" y2="87" stroke="#19243C" stroke-width="0.6"/>
+  <circle cx="32" cy="104" r="3" fill="#5A8BFF"/>
+  <text x="46" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Public Stars Received</text>
+  <text x="358" y="108" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#5B6B8E" text-anchor="end">Across public repos</text>
+  <text x="564" y="108" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F7FF" text-anchor="end">5</text>
+  <line x1="46" y1="119" x2="564" y2="119" stroke="#19243C" stroke-width="0.6"/>
+  <circle cx="32" cy="136" r="3" fill="#9A7BFF"/>
+  <text x="46" y="140" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Pull Requests (Public)</text>
+  <text x="358" y="140" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#5B6B8E" text-anchor="end">Authored all-time</text>
+  <text x="564" y="140" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F7FF" text-anchor="end">55</text>
+  <line x1="46" y1="151" x2="564" y2="151" stroke="#19243C" stroke-width="0.6"/>
+  <circle cx="32" cy="168" r="3" fill="#C4B5FD"/>
+  <text x="46" y="172" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Issues (Public)</text>
+  <text x="358" y="172" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#5B6B8E" text-anchor="end">Authored all-time</text>
+  <text x="564" y="172" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F7FF" text-anchor="end">0</text>
+  <line x1="46" y1="183" x2="564" y2="183" stroke="#19243C" stroke-width="0.6"/>
+  <circle cx="32" cy="200" r="3" fill="#A7F3D0"/>
+  <text x="46" y="204" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Followers / Following</text>
+  <text x="358" y="204" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#5B6B8E" text-anchor="end">Joined 2024-12-26</text>
+  <text x="564" y="204" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F7FF" text-anchor="end">7 / 9</text>
+  <rect x="26" y="224" width="538" height="22" rx="6" fill="#161D31" stroke="#19243C" stroke-width="0.8"/>
+  <text x="38" y="238.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#8796B7">DATA: PUBLIC_REST+CONTRIBUTIONS_HTML  &#183;  WINDOW: Dec 21, 2025 – Dec 21, 2026</text>
+  <text x="552" y="238.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E" text-anchor="end">2026-12-21 18:52 UTC</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="258.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

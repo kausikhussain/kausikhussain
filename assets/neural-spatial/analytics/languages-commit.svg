@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 260" width="590" height="260" role="img" aria-labelledby="languages-activity-t languages-activity-d">
+  <title id="languages-activity-t">LANGUAGES // COMMIT SHARE</title>
+  <desc id="languages-activity-d">Language distribution chart (REQUIRES GITHUB_TOKEN).</desc>
+  <defs>
+    <linearGradient id="languages-activity-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <clipPath id="languages-activity-clip"><rect width="590" height="260" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#languages-activity-clip)">
+  <rect width="590" height="260" fill="url(#languages-activity-bg)"/>
+  <text x="26" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF" letter-spacing="1.5">LANGUAGES // COMMIT SHARE</text>
+  <text x="564" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">REQUIRES GITHUB_TOKEN</text>
+  <line x1="26" y1="48" x2="564" y2="48" stroke="#19243C" stroke-width="1"/>
+  <text x="295.0" y="142" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#8796B7" text-anchor="middle">Populated automatically on GitHub Actions run (GraphQL commit scope).</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="258.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

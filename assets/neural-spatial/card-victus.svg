@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 294" width="590" height="294" role="img" aria-labelledby="card-victus-t card-victus-d">
+  <title id="card-victus-t">Victus — Distributed ML · ZK</title>
+  <desc id="card-victus-d">Victus: Collaborative PyTorch MNIST training prototype paired with Hardhat reward contracts and Circom ZK circuits.</desc>
+  <defs>
+    <linearGradient id="sc-victus-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="sc-victus-gl" cx="80%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9A7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sc-victus-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="sc-victus-cl"><rect width="590" height="294" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#sc-victus-cl)">
+  <rect width="590" height="294" fill="url(#sc-victus-bg)"/>
+  <rect width="590" height="294" fill="url(#sc-victus-gr)"/>
+  <rect width="590" height="294" fill="url(#sc-victus-gl)"/>
+  <rect x="0" y="22" width="3.5" height="250" rx="1.75" fill="#9A7BFF"/>
+  <text x="26" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#9A7BFF" letter-spacing="1.4">03  &#183;  DISTRIBUTED ML · ZK</text>
+  <rect x="488.0" y="19" width="78.0" height="21" rx="10.5" fill="#161D31" stroke="#22304D" stroke-width="0.8"/>
+  <text x="527.0" y="33" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.0" font-weight="600" fill="#8796B7" text-anchor="middle">TEAM FORK</text>
+  <rect x="24" y="48" width="542" height="98" rx="9" fill="#080D18" stroke="#1A2540" stroke-width="0.9"/>
+  <ellipse cx="219.12" cy="97.0" rx="86" ry="26" fill="none" stroke="#5A8BFF" stroke-opacity="0.35" stroke-dasharray="3,4"/>
+  <line x1="219.12" y1="97.0" x2="299.9" y2="105.9" stroke="#9A7BFF" stroke-opacity="0.45"/>
+  <circle cx="299.9" cy="105.9" r="5.5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.3"/>
+  <line x1="219.12" y1="97.0" x2="234.0" y2="122.6" stroke="#9A7BFF" stroke-opacity="0.45"/>
+  <circle cx="234.0" cy="122.6" r="5.5" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.3"/>
+  <line x1="219.12" y1="97.0" x2="153.2" y2="113.7" stroke="#9A7BFF" stroke-opacity="0.45"/>
+  <circle cx="153.2" cy="113.7" r="5.5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.3"/>
+  <line x1="219.12" y1="97.0" x2="138.3" y2="88.1" stroke="#9A7BFF" stroke-opacity="0.45"/>
+  <circle cx="138.3" cy="88.1" r="5.5" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.3"/>
+  <line x1="219.12" y1="97.0" x2="204.3" y2="71.4" stroke="#9A7BFF" stroke-opacity="0.45"/>
+  <circle cx="204.3" cy="71.4" r="5.5" fill="#0D1525" stroke="#62E6FF" stroke-width="1.3"/>
+  <line x1="219.12" y1="97.0" x2="285.1" y2="80.3" stroke="#9A7BFF" stroke-opacity="0.45"/>
+  <circle cx="285.1" cy="80.3" r="5.5" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.3"/>
+  <polygon points="219.12,83.0 231.12,90.0 231.12,104.0 219.12,111.0 207.12,104.0 207.12,90.0" fill="#0D1525" stroke="#9A7BFF" stroke-width="1.5"/>
+  <circle cx="219.12" cy="97.0" r="3" fill="#A7F3D0"/>
+  <line x1="305.12" y1="97.0" x2="393.34000000000003" y2="99.52" stroke="#A7F3D0" stroke-opacity="0.4" stroke-dasharray="3,3"/>
+  <line x1="441.34000000000003" y1="71.52" x2="403.34000000000003" y2="97.52" stroke="#5A8BFF" stroke-opacity="0.6"/>
+  <line x1="403.34000000000003" y1="97.52" x2="385.34000000000003" y2="123.52" stroke="#62E6FF" stroke-opacity="0.5"/>
+  <rect x="381.34000000000003" y="119.52" width="8" height="8" rx="1.5" fill="#62E6FF" fill-opacity="0.7"/>
+  <line x1="403.34000000000003" y1="97.52" x2="421.34000000000003" y2="123.52" stroke="#62E6FF" stroke-opacity="0.5"/>
+  <rect x="417.34000000000003" y="119.52" width="8" height="8" rx="1.5" fill="#62E6FF" fill-opacity="0.7"/>
+  <rect x="398.34000000000003" y="92.52" width="10" height="10" rx="2" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.2"/>
+  <line x1="441.34000000000003" y1="71.52" x2="479.34000000000003" y2="97.52" stroke="#5A8BFF" stroke-opacity="0.6"/>
+  <line x1="479.34000000000003" y1="97.52" x2="461.34000000000003" y2="123.52" stroke="#62E6FF" stroke-opacity="0.5"/>
+  <rect x="457.34000000000003" y="119.52" width="8" height="8" rx="1.5" fill="#62E6FF" fill-opacity="0.7"/>
+  <line x1="479.34000000000003" y1="97.52" x2="497.34000000000003" y2="123.52" stroke="#62E6FF" stroke-opacity="0.5"/>
+  <rect x="493.34000000000003" y="119.52" width="8" height="8" rx="1.5" fill="#62E6FF" fill-opacity="0.7"/>
+  <rect x="474.34000000000003" y="92.52" width="10" height="10" rx="2" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.2"/>
+  <rect x="435.34000000000003" y="65.52" width="12" height="12" rx="2" fill="#0D1525" stroke="#A7F3D0" stroke-width="1.3"/>
+  <text x="26" y="176" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F4F7FF">Victus</text>
+  <text x="26" y="202" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Collaborative PyTorch MNIST training prototype paired</text>
+  <text x="26" y="222" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">with Hardhat reward contracts and Circom ZK circuits.</text>
+  <line x1="26" y1="248" x2="564" y2="248" stroke="#1A2540" stroke-width="0.8"/>
+  <text x="26" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#9A7BFF">PyTorch · Socket.io · Express · Next.js · Solidity · Circom</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="292.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

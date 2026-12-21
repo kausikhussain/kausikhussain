@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="spatial-architecture-t spatial-architecture-d">
+  <title id="spatial-architecture-t">Dual Engine Architecture</title>
+  <desc id="spatial-architecture-d">Architecture linking Engine 01 Spatial Rendering and Engine 02 Neural Intelligence through a shared Experience API.</desc>
+  <defs>
+    <linearGradient id="sa-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="sa-gl" cx="50%" cy="52%" r="45%">
+      <stop offset="0%" stop-color="#5A8BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5A8BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sa-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="sa-cl"><rect width="1200" height="430" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#sa-cl)">
+  <rect width="1200" height="430" fill="url(#sa-bg)"/>
+  <rect width="1200" height="430" fill="url(#sa-gr)"/>
+  <rect width="1200" height="430" fill="url(#sa-gl)"/>
+  <text x="32" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF" letter-spacing="1.6">DUAL ENGINE ARCHITECTURE // TWO ENGINES, ONE ENGINEER</text>
+  <text x="1168" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#5B6B8E" text-anchor="end">ENGINEERING DIRECTION MODEL</text>
+  <text x="205" y="64" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF" text-anchor="middle" letter-spacing="1.4">ENGINE 01  &#183;  SPATIAL RENDERING</text>
+  <text x="995" y="64" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#9A7BFF" text-anchor="middle" letter-spacing="1.4">ENGINE 02  &#183;  NEURAL INTELLIGENCE</text>
+  <rect x="65" y="82" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="65" y="90" width="3" height="20" rx="1.5" fill="#62E6FF"/>
+  <text x="82" y="104" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#62E6FF">01</text>
+  <text x="108" y="104.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">User Input</text>
+  <rect x="855" y="82" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="1132" y="90" width="3" height="20" rx="1.5" fill="#9A7BFF"/>
+  <text x="872" y="104" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#9A7BFF">01</text>
+  <text x="898" y="104.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Raw Data</text>
+  <line x1="205" y1="118" x2="205" y2="134" stroke="#62E6FF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <line x1="995" y1="118" x2="995" y2="134" stroke="#9A7BFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="65" y="134" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="65" y="142" width="3" height="20" rx="1.5" fill="#62E6FF"/>
+  <text x="82" y="156" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#62E6FF">02</text>
+  <text x="108" y="156.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Interaction System</text>
+  <rect x="855" y="134" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="1132" y="142" width="3" height="20" rx="1.5" fill="#9A7BFF"/>
+  <text x="872" y="156" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#9A7BFF">02</text>
+  <text x="898" y="156.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Preprocessing</text>
+  <line x1="205" y1="170" x2="205" y2="186" stroke="#62E6FF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <line x1="995" y1="170" x2="995" y2="186" stroke="#9A7BFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="65" y="186" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="65" y="194" width="3" height="20" rx="1.5" fill="#62E6FF"/>
+  <text x="82" y="208" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#62E6FF">03</text>
+  <text x="108" y="208.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Camera / Geometry</text>
+  <rect x="855" y="186" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="1132" y="194" width="3" height="20" rx="1.5" fill="#9A7BFF"/>
+  <text x="872" y="208" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#9A7BFF">03</text>
+  <text x="898" y="208.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Embeddings / Features</text>
+  <line x1="205" y1="222" x2="205" y2="238" stroke="#62E6FF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <line x1="995" y1="222" x2="995" y2="238" stroke="#9A7BFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="65" y="238" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="65" y="246" width="3" height="20" rx="1.5" fill="#62E6FF"/>
+  <text x="82" y="260" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#62E6FF">04</text>
+  <text x="108" y="260.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Materials / Shaders</text>
+  <rect x="855" y="238" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="1132" y="246" width="3" height="20" rx="1.5" fill="#9A7BFF"/>
+  <text x="872" y="260" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#9A7BFF">04</text>
+  <text x="898" y="260.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Model / Retrieval</text>
+  <line x1="205" y1="274" x2="205" y2="290" stroke="#62E6FF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <line x1="995" y1="274" x2="995" y2="290" stroke="#9A7BFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="65" y="290" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="65" y="298" width="3" height="20" rx="1.5" fill="#62E6FF"/>
+  <text x="82" y="312" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#62E6FF">05</text>
+  <text x="108" y="312.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Render Pipeline</text>
+  <rect x="855" y="290" width="280" height="36" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <rect x="1132" y="298" width="3" height="20" rx="1.5" fill="#9A7BFF"/>
+  <text x="872" y="312" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#9A7BFF">05</text>
+  <text x="898" y="312.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Inference</text>
+  <line x1="205" y1="326" x2="205" y2="342" stroke="#62E6FF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <line x1="995" y1="326" x2="995" y2="342" stroke="#9A7BFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <rect x="65" y="342" width="280" height="36" rx="8" fill="#0D1525" stroke="#A7F3D0" stroke-width="1.2"/>
+  <rect x="65" y="350" width="3" height="20" rx="1.5" fill="#A7F3D0"/>
+  <text x="82" y="364" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#A7F3D0">06</text>
+  <text x="108" y="364.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Spatial Experience</text>
+  <rect x="855" y="342" width="280" height="36" rx="8" fill="#0D1525" stroke="#A7F3D0" stroke-width="1.2"/>
+  <rect x="1132" y="350" width="3" height="20" rx="1.5" fill="#A7F3D0"/>
+  <text x="872" y="364" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#A7F3D0">06</text>
+  <text x="898" y="364.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F7FF">Intelligent Output</text>
+  <path d="M 345 152 C 430 152, 445 224, 524 224" fill="none" stroke="#62E6FF" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 345 204 C 430 204, 445 224, 524 224" fill="none" stroke="#62E6FF" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 345 256 C 430 256, 445 224, 524 224" fill="none" stroke="#5A8BFF" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 345 360 C 430 360, 445 224, 524 224" fill="none" stroke="#A7F3D0" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 855 152 C 770 152, 755 224, 676 224" fill="none" stroke="#9A7BFF" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 855 204 C 770 204, 755 224, 676 224" fill="none" stroke="#9A7BFF" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 855 256 C 770 256, 755 224, 676 224" fill="none" stroke="#5A8BFF" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <path d="M 855 360 C 770 360, 755 224, 676 224" fill="none" stroke="#A7F3D0" stroke-width="1.1" stroke-dasharray="4,4" stroke-opacity="0.48"/>
+  <g transform="translate(600,224)">
+    <circle r="86" fill="none" stroke="#22304D" stroke-width="0.9" stroke-dasharray="3,6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="72" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.5"/>
+    <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="#161D31" stroke="#62E6FF" stroke-width="1.2"/>
+    <path d="M 0,0 L 36,-21 M 0,0 L -36,-21 M 0,0 L 0,42" stroke="#9A7BFF" stroke-width="1" stroke-opacity="0.7"/>
+    <circle r="5" fill="#A7F3D0"/>
+    <text y="108" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#F4F7FF" text-anchor="middle" letter-spacing="1.6">EXPERIENCE API</text>
+    <text y="125" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.8" fill="#8796B7" text-anchor="middle">Shared Convergence Layer</text>
+  </g>
+  <text x="600.0" y="412" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="middle">NOTE: CONCEPTUAL ENGINEERING DIRECTION &#8212; INDIVIDUAL REPOSITORIES FOCUS ON SPATIAL, AI, OR FULL-STACK SUBSETS</text>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="428.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

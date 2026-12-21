@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 294" width="590" height="294" role="img" aria-labelledby="card-devdocs-t card-devdocs-d">
+  <title id="card-devdocs-t">DevDocs AI — Applied AI · RAG</title>
+  <desc id="card-devdocs-d">DevDocs AI: Grounded documentation assistant with page-preserving chunking, tenant-isolated ChromaDB &amp; cited answers.</desc>
+  <defs>
+    <linearGradient id="sc-devdocs-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+    </linearGradient>
+    <radialGradient id="sc-devdocs-gl" cx="80%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#5A8BFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5A8BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sc-devdocs-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="sc-devdocs-cl"><rect width="590" height="294" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#sc-devdocs-cl)">
+  <rect width="590" height="294" fill="url(#sc-devdocs-bg)"/>
+  <rect width="590" height="294" fill="url(#sc-devdocs-gr)"/>
+  <rect width="590" height="294" fill="url(#sc-devdocs-gl)"/>
+  <rect x="0" y="22" width="3.5" height="250" rx="1.75" fill="#5A8BFF"/>
+  <text x="26" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#5A8BFF" letter-spacing="1.4">04  &#183;  APPLIED AI · RAG</text>
+  <rect x="488.0" y="19" width="78.0" height="21" rx="10.5" fill="#161D31" stroke="#22304D" stroke-width="0.8"/>
+  <text x="527.0" y="33" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.0" font-weight="600" fill="#8796B7" text-anchor="middle">ORIGINAL</text>
+  <rect x="24" y="48" width="542" height="98" rx="9" fill="#080D18" stroke="#1A2540" stroke-width="0.9"/>
+  <polygon points="92,70 184,54 218,72 126,88" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <line x1="118" y1="72" x2="176" y2="62" stroke="#5B6B8E" stroke-opacity="0.45"/>
+  <polygon points="102,88 194,72 228,90 136,106" fill="#0D1525" stroke="#22304D" stroke-width="1.0"/>
+  <line x1="128" y1="90" x2="186" y2="80" stroke="#5B6B8E" stroke-opacity="0.45"/>
+  <polygon points="112,106 204,90 238,108 146,124" fill="#0D1525" stroke="#5A8BFF" stroke-width="1.4"/>
+  <line x1="138" y1="108" x2="196" y2="98" stroke="#5B6B8E" stroke-opacity="0.45"/>
+  <circle cx="425.08" cy="97.0" r="36" fill="none" stroke="#9A7BFF" stroke-opacity="0.28" stroke-dasharray="3,4"/>
+  <line x1="238" y1="108" x2="411.08" y2="87.0" stroke="#62E6FF" stroke-dasharray="4,3" stroke-opacity="0.7"/>
+  <circle cx="411.08" cy="87.0" r="4.5" fill="#62E6FF"/>
+  <line x1="238" y1="108" x2="443.08" y2="103.0" stroke="#A7F3D0" stroke-dasharray="4,3" stroke-opacity="0.7"/>
+  <circle cx="443.08" cy="103.0" r="4.5" fill="#A7F3D0"/>
+  <line x1="238" y1="108" x2="427.08" y2="81.0" stroke="#9A7BFF" stroke-dasharray="4,3" stroke-opacity="0.7"/>
+  <circle cx="427.08" cy="81.0" r="4.5" fill="#9A7BFF"/>
+  <circle cx="401.08" cy="111.0" r="2.5" fill="#5B6B8E" fill-opacity="0.5"/>
+  <circle cx="451.08" cy="81.0" r="2.5" fill="#5B6B8E" fill-opacity="0.5"/>
+  <circle cx="421.08" cy="117.0" r="2.5" fill="#5B6B8E" fill-opacity="0.5"/>
+  <text x="26" y="176" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#F4F7FF">DevDocs AI</text>
+  <text x="26" y="202" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Grounded documentation assistant with page-preserving</text>
+  <text x="26" y="222" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">chunking, tenant-isolated ChromaDB &amp; cited answers.</text>
+  <line x1="26" y1="248" x2="564" y2="248" stroke="#1A2540" stroke-width="0.8"/>
+  <text x="26" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5A8BFF">FastAPI · Python · ChromaDB · PyMuPDF · OpenAI · Docker</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="292.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>
