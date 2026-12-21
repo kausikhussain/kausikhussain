@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 450" width="1080" height="450" role="img" aria-labelledby="ai-3d-convergence-dark-title ai-3d-convergence-dark-desc">
+  <title id="ai-3d-convergence-dark-title">AI × 3D Convergence Architecture</title>
+  <desc id="ai-3d-convergence-dark-desc">Layered system architecture illustrating how neural graphs feed intelligence, computation, spatial experience, and human interaction into a projected 3D viewport.</desc>
+  <defs>
+    <linearGradient id="cv-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="50%" stop-color="#0E1626"/>
+      <stop offset="100%" stop-color="#161D31"/>
+    </linearGradient>
+    <radialGradient id="cv-halo-l-dark" cx="15%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#9A7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cv-halo-r-dark" cx="85%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#62E6FF" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#62E6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cv-beam-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A7BFF"/>
+      <stop offset="40%" stop-color="#5A8BFF"/>
+      <stop offset="75%" stop-color="#62E6FF"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+    <pattern id="cv-grid-dark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1B2844" stroke-width="0.55" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="cv-clip-dark">
+      <rect width="1080" height="450" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cv-clip-dark)">
+    <rect width="1080" height="450" fill="url(#cv-bg-dark)"/>
+    <rect width="1080" height="450" fill="url(#cv-grid-dark)"/>
+    <rect width="1080" height="450" fill="url(#cv-halo-l-dark)"/>
+    <rect width="1080" height="450" fill="url(#cv-halo-r-dark)"/>
+    <text x="36" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#62E6FF" letter-spacing="1.6">03  /  SIGNATURE CONVERGENCE: AI &#215; 3D</text>
+    <text x="1044" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#5B6B8E" text-anchor="end" letter-spacing="1.2">SYSTEM ARCHITECTURE</text>
+    <text x="148" y="82" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#C4B5FD" text-anchor="middle" letter-spacing="1.3">NEURAL GRAPH</text>
+    <line x1="74" y1="124" x2="148" y2="104" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="124" x2="148" y2="148" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="74" y1="124" x2="148" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="74" y1="124" x2="148" y2="236" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="124" x2="148" y2="280" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="74" y1="174" x2="148" y2="104" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="74" y1="174" x2="148" y2="148" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="74" y1="174" x2="148" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="174" x2="148" y2="236" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="74" y1="174" x2="148" y2="280" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="74" y1="224" x2="148" y2="104" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="74" y1="224" x2="148" y2="148" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="224" x2="148" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="74" y1="224" x2="148" y2="236" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="74" y1="224" x2="148" y2="280" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="274" x2="148" y2="104" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="274" x2="148" y2="148" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="74" y1="274" x2="148" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="74" y1="274" x2="148" y2="236" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="74" y1="274" x2="148" y2="280" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="148" y1="104" x2="222" y2="136" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="148" y1="104" x2="222" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="148" y1="104" x2="222" y2="248" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="148" y1="148" x2="222" y2="136" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="148" y1="148" x2="222" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="148" y1="148" x2="222" y2="248" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="148" y1="192" x2="222" y2="136" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="148" y1="192" x2="222" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="148" y1="192" x2="222" y2="248" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="148" y1="236" x2="222" y2="136" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <line x1="148" y1="236" x2="222" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="148" y1="236" x2="222" y2="248" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="148" y1="280" x2="222" y2="136" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.38"/>
+    <line x1="148" y1="280" x2="222" y2="192" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.30"/>
+    <line x1="148" y1="280" x2="222" y2="248" stroke="#9A7BFF" stroke-width="0.75" stroke-opacity="0.22"/>
+    <circle cx="74" cy="124" r="5.2" fill="#0F172A" stroke="#C4B5FD" stroke-width="1.4"/>
+    <circle cx="74" cy="124" r="1.8" fill="#C4B5FD"/>
+    <circle cx="74" cy="174" r="5.2" fill="#0F172A" stroke="#C4B5FD" stroke-width="1.4"/>
+    <circle cx="74" cy="174" r="1.8" fill="#C4B5FD"/>
+    <circle cx="74" cy="224" r="5.2" fill="#0F172A" stroke="#C4B5FD" stroke-width="1.4"/>
+    <circle cx="74" cy="224" r="1.8" fill="#C4B5FD"/>
+    <circle cx="74" cy="274" r="5.2" fill="#0F172A" stroke="#C4B5FD" stroke-width="1.4"/>
+    <circle cx="74" cy="274" r="1.8" fill="#C4B5FD"/>
+    <circle cx="148" cy="104" r="5.2" fill="#0F172A" stroke="#9A7BFF" stroke-width="1.4"/>
+    <circle cx="148" cy="104" r="1.8" fill="#9A7BFF"/>
+    <circle cx="148" cy="148" r="5.2" fill="#0F172A" stroke="#9A7BFF" stroke-width="1.4"/>
+    <circle cx="148" cy="148" r="1.8" fill="#9A7BFF"/>
+    <circle cx="148" cy="192" r="5.2" fill="#0F172A" stroke="#9A7BFF" stroke-width="1.4"/>
+    <circle cx="148" cy="192" r="1.8" fill="#9A7BFF"/>
+    <circle cx="148" cy="236" r="5.2" fill="#0F172A" stroke="#9A7BFF" stroke-width="1.4"/>
+    <circle cx="148" cy="236" r="1.8" fill="#9A7BFF"/>
+    <circle cx="148" cy="280" r="5.2" fill="#0F172A" stroke="#9A7BFF" stroke-width="1.4"/>
+    <circle cx="148" cy="280" r="1.8" fill="#9A7BFF"/>
+    <circle cx="222" cy="136" r="5.2" fill="#0F172A" stroke="#5A8BFF" stroke-width="1.4"/>
+    <circle cx="222" cy="136" r="1.8" fill="#5A8BFF"/>
+    <circle cx="222" cy="192" r="5.2" fill="#0F172A" stroke="#5A8BFF" stroke-width="1.4"/>
+    <circle cx="222" cy="192" r="1.8" fill="#5A8BFF"/>
+    <circle cx="222" cy="248" r="5.2" fill="#0F172A" stroke="#5A8BFF" stroke-width="1.4"/>
+    <circle cx="222" cy="248" r="1.8" fill="#5A8BFF"/>
+    <path d="M 230 192 C 275 192, 278 118, 326 118" fill="none" stroke="#9A7BFF" stroke-width="1.25" stroke-dasharray="4,4" stroke-opacity="0.7"/>
+    <path d="M 230 248 C 275 248, 285 195, 326 195" fill="none" stroke="#5A8BFF" stroke-width="1.25" stroke-dasharray="4,4" stroke-opacity="0.6"/>
+    <line x1="540" y1="100" x2="540" y2="356" stroke="url(#cv-beam-dark)" stroke-width="2" stroke-opacity="0.75"/>
+    <g transform="translate(326, 78)">
+      <rect width="428" height="60" rx="10" fill="#0F172A" stroke="#22304D" stroke-width="1.15"/>
+      <rect x="0" y="10" width="3.2" height="40" rx="1.6" fill="#9A7BFF"/>
+      <text x="20" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#9A7BFF" letter-spacing="1.4">01  &#183;  INTELLIGENCE LAYER</text>
+      <text x="410" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">PyTorch · RAG · LLM APIs</text>
+      <text x="20" y="45" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Data  ·  Models  ·  Embeddings  ·  Inference</text>
+    </g>
+    <circle cx="540" cy="148" r="5.5" fill="#080D18" stroke="#9A7BFF" stroke-width="1.2"/>
+    <path d="M 537.5 146.5 L 540 149.5 L 542.5 146.5" fill="none" stroke="#9A7BFF" stroke-width="1.15" stroke-linecap="round"/>
+    <g transform="translate(326, 158)">
+      <rect width="428" height="60" rx="10" fill="#0F172A" stroke="#22304D" stroke-width="1.15"/>
+      <rect x="0" y="10" width="3.2" height="40" rx="1.6" fill="#5A8BFF"/>
+      <text x="20" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5A8BFF" letter-spacing="1.4">02  &#183;  COMPUTATION LAYER</text>
+      <text x="410" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">FastAPI · Node.js · PostgreSQL · ChromaDB</text>
+      <text x="20" y="45" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Processing  ·  APIs  ·  State  ·  Provenance</text>
+    </g>
+    <circle cx="540" cy="228" r="5.5" fill="#080D18" stroke="#5A8BFF" stroke-width="1.2"/>
+    <path d="M 537.5 226.5 L 540 229.5 L 542.5 226.5" fill="none" stroke="#5A8BFF" stroke-width="1.15" stroke-linecap="round"/>
+    <g transform="translate(326, 238)">
+      <rect width="428" height="60" rx="10" fill="#0F172A" stroke="#22304D" stroke-width="1.15"/>
+      <rect x="0" y="10" width="3.2" height="40" rx="1.6" fill="#62E6FF"/>
+      <text x="20" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#62E6FF" letter-spacing="1.4">03  &#183;  SPATIAL EXPERIENCE</text>
+      <text x="410" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">Three.js · R3F · WebGL · GSAP</text>
+      <text x="20" y="45" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Geometry  ·  Materials  ·  Cameras  ·  Motion</text>
+    </g>
+    <circle cx="540" cy="308" r="5.5" fill="#080D18" stroke="#62E6FF" stroke-width="1.2"/>
+    <path d="M 537.5 306.5 L 540 309.5 L 542.5 306.5" fill="none" stroke="#62E6FF" stroke-width="1.15" stroke-linecap="round"/>
+    <g transform="translate(326, 318)">
+      <rect width="428" height="60" rx="10" fill="#0F172A" stroke="#22304D" stroke-width="1.15"/>
+      <rect x="0" y="10" width="3.2" height="40" rx="1.6" fill="#A7F3D0"/>
+      <text x="20" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#A7F3D0" letter-spacing="1.4">04  &#183;  HUMAN INTERACTION</text>
+      <text x="410" y="24" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">Responsive UI · Accessible Fallbacks</text>
+      <text x="20" y="45" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Explore  ·  Inspect  ·  Understand  ·  Respond</text>
+    </g>
+    <path d="M 754 268 C 792 268, 796 205, 830 205" fill="none" stroke="#62E6FF" stroke-width="1.25" stroke-dasharray="4,4" stroke-opacity="0.7"/>
+    <path d="M 754 348 C 805 348, 825 270, 860 250" fill="none" stroke="#A7F3D0" stroke-width="1.15" stroke-dasharray="4,4" stroke-opacity="0.55"/>
+    <text x="932" y="82" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#62E6FF" text-anchor="middle" letter-spacing="1.3">SPATIAL VIEWPORT</text>
+    <line x1="842" y1="208" x2="905" y2="138" stroke="#62E6FF" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="3,3"/>
+    <line x1="842" y1="208" x2="1026" y2="152" stroke="#62E6FF" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="3,3"/>
+    <line x1="842" y1="208" x2="1026" y2="266" stroke="#62E6FF" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="3,3"/>
+    <line x1="842" y1="208" x2="905" y2="254" stroke="#62E6FF" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="3,3"/>
+    <polygon points="905,138 1026,152 1026,266 905,254" fill="#62E6FF" fill-opacity="0.06" stroke="#62E6FF" stroke-width="1.25" stroke-opacity="0.8"/>
+    <polygon points="991.5,195.2 966.0,166.0 991.4,213.8" fill="#62E6FF" fill-opacity="0.14" stroke="#62E6FF" stroke-width="0.85" stroke-opacity="0.82"/>
+    <polygon points="966.0,166.0 933.9,210.6 991.4,213.8" fill="#62E6FF" fill-opacity="0.14" stroke="#62E6FF" stroke-width="0.85" stroke-opacity="0.82"/>
+    <polygon points="933.9,210.6 966.0,233.2 991.4,213.8" fill="#62E6FF" fill-opacity="0.14" stroke="#62E6FF" stroke-width="0.85" stroke-opacity="0.82"/>
+    <polygon points="966.0,233.2 991.5,195.2 991.4,213.8" fill="#9A7BFF" fill-opacity="0.04" stroke="#9A7BFF" stroke-width="0.85" stroke-opacity="0.30"/>
+    <polygon points="966.0,166.0 991.5,195.2 947.2,193.3" fill="#9A7BFF" fill-opacity="0.04" stroke="#9A7BFF" stroke-width="0.85" stroke-opacity="0.30"/>
+    <polygon points="933.9,210.6 966.0,166.0 947.2,193.3" fill="#62E6FF" fill-opacity="0.14" stroke="#62E6FF" stroke-width="0.85" stroke-opacity="0.82"/>
+    <polygon points="966.0,233.2 933.9,210.6 947.2,193.3" fill="#9A7BFF" fill-opacity="0.04" stroke="#9A7BFF" stroke-width="0.85" stroke-opacity="0.30"/>
+    <polygon points="991.5,195.2 966.0,233.2 947.2,193.3" fill="#9A7BFF" fill-opacity="0.04" stroke="#9A7BFF" stroke-width="0.85" stroke-opacity="0.30"/>
+    <circle cx="842" cy="208" r="5.5" fill="#0F172A" stroke="#A7F3D0" stroke-width="1.4"/>
+    <circle cx="842" cy="208" r="2" fill="#A7F3D0">
+      <animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="842" y="230" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="middle">CAMERA</text>
+    <text x="966" y="286" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#5B6B8E" text-anchor="middle">PROJECTED MESH</text>
+    <line x1="60" y1="398" x2="1020" y2="398" stroke="#19243C" stroke-width="0.8"/>
+    <text x="540.0" y="424" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="500" fill="#5B6B8E" text-anchor="middle" letter-spacing="1.8">INPUT FEATURES  <tspan fill="#9A7BFF">&#8594;</tspan>  CONTEXT &amp; APIS  <tspan fill="#5A8BFF">&#8594;</tspan>  3D GEOMETRY  <tspan fill="#62E6FF">&#8594;</tspan>  VIEWPORT INTERACTION</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1078.5" height="448.5" rx="15.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 360" width="1080" height="360" role="img" aria-labelledby="about-nexus-dark-title about-nexus-dark-desc">
+  <title id="about-nexus-dark-title">Discipline Nexus — Spatial Interfaces, Computational Intelligence, Software Engineering, Human Interaction</title>
+  <desc id="about-nexus-dark-desc">Architectural diagram showing how spatial interfaces, computational intelligence, software engineering, and human interaction connect at the center of SK Kausik Hussain's engineering practice.</desc>
+  <defs>
+    <linearGradient id="ab-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#0E1626"/>
+    </linearGradient>
+    <radialGradient id="ab-halo-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5A8BFF" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#9A7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ab-grid-dark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1B2844" stroke-width="0.55" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="ab-clip-dark">
+      <rect width="1080" height="360" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ab-clip-dark)">
+    <rect width="1080" height="360" fill="url(#ab-bg-dark)"/>
+    <rect width="1080" height="360" fill="url(#ab-grid-dark)"/>
+    <circle cx="540.0" cy="166" r="180" fill="url(#ab-halo-dark)"/>
+    <text x="36" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#62E6FF" letter-spacing="1.6">01  /  DISCIPLINE NEXUS</text>
+    <text x="1044" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#5B6B8E" text-anchor="end" letter-spacing="1.2">INTERSECTION MODEL</text>
+    <path d="M 340 112 C 420 112, 435 154, 482.0 160" fill="none" stroke="#62E6FF" stroke-width="1.35" stroke-opacity="0.55" stroke-dasharray="4,4"/>
+    <path d="M 740 112 C 660 112, 645 154, 598.0 160" fill="none" stroke="#9A7BFF" stroke-width="1.35" stroke-opacity="0.55" stroke-dasharray="4,4"/>
+    <path d="M 340 228 C 420 228, 435 178, 482.0 172" fill="none" stroke="#5A8BFF" stroke-width="1.35" stroke-opacity="0.55" stroke-dasharray="4,4"/>
+    <path d="M 740 228 C 660 228, 645 178, 598.0 172" fill="none" stroke="#A7F3D0" stroke-width="1.35" stroke-opacity="0.55" stroke-dasharray="4,4"/>
+    <g transform="translate(36, 62)">
+      <rect width="304" height="100" rx="12" fill="#0F172A" stroke="#22304D" stroke-width="1.1"/>
+      <rect x="0" y="18" width="3" height="64" rx="1.5" fill="#62E6FF" fill-opacity="0.9"/>
+      <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#62E6FF" letter-spacing="1.4">01</text>
+      <text x="20" y="50" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F7FF">Spatial Interfaces</text>
+      <text x="20" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">Three.js, WebGL, React Three Fiber,</text>
+      <text x="20" y="86" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">cameras, geometry &amp; material craft</text>
+    </g>
+    <g transform="translate(740, 62)">
+      <rect width="304" height="100" rx="12" fill="#0F172A" stroke="#22304D" stroke-width="1.1"/>
+      <rect x="0" y="18" width="3" height="64" rx="1.5" fill="#9A7BFF" fill-opacity="0.9"/>
+      <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#9A7BFF" letter-spacing="1.4">02</text>
+      <text x="20" y="50" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F7FF">Computational Intelligence</text>
+      <text x="20" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">Python, PyTorch, RAG pipelines,</text>
+      <text x="20" y="86" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">embeddings &amp; LLM integrations</text>
+    </g>
+    <g transform="translate(36, 178)">
+      <rect width="304" height="100" rx="12" fill="#0F172A" stroke="#22304D" stroke-width="1.1"/>
+      <rect x="0" y="18" width="3" height="64" rx="1.5" fill="#5A8BFF" fill-opacity="0.9"/>
+      <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#5A8BFF" letter-spacing="1.4">03</text>
+      <text x="20" y="50" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F7FF">Software Engineering</text>
+      <text x="20" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">TypeScript, React, Next.js, Node.js,</text>
+      <text x="20" y="86" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">FastAPI, REST APIs &amp; data systems</text>
+    </g>
+    <g transform="translate(740, 178)">
+      <rect width="304" height="100" rx="12" fill="#0F172A" stroke="#22304D" stroke-width="1.1"/>
+      <rect x="0" y="18" width="3" height="64" rx="1.5" fill="#A7F3D0" fill-opacity="0.9"/>
+      <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#A7F3D0" letter-spacing="1.4">04</text>
+      <text x="20" y="50" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F7FF">Human Interaction</text>
+      <text x="20" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">GSAP, Lenis, Framer Motion,</text>
+      <text x="20" y="86" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" fill="#8796B7">clarity, responsiveness &amp; pacing</text>
+    </g>
+    <g transform="translate(540.0, 166)">
+      <circle r="72" fill="none" stroke="#22304D" stroke-width="0.9" stroke-dasharray="3,6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="56" fill="#0F172A" stroke="#5A8BFF" stroke-opacity="0.55" stroke-width="1.3"/>
+      <line x1="-29.0" y1="16.9" x2="-2.3" y2="38.3" stroke="#62E6FF" stroke-width="1.1" stroke-opacity="0.85"/>
+      <line x1="-29.0" y1="16.9" x2="-33.0" y2="-21.4" stroke="#9A7BFF" stroke-width="1.1" stroke-opacity="0.38"/>
+      <line x1="-29.0" y1="16.9" x2="1.7" y2="3.0" stroke="#9A7BFF" stroke-width="1.1" stroke-opacity="0.38"/>
+      <line x1="-2.3" y1="38.3" x2="-2.6" y2="-4.7" stroke="#62E6FF" stroke-width="1.1" stroke-opacity="0.85"/>
+      <line x1="-2.3" y1="38.3" x2="29.6" y2="19.2" stroke="#62E6FF" stroke-width="1.1" stroke-opacity="0.85"/>
+      <line x1="-33.0" y1="-21.4" x2="-2.6" y2="-4.7" stroke="#62E6FF" stroke-width="1.1" stroke-opacity="0.85"/>
+      <line x1="-33.0" y1="-21.4" x2="1.9" y2="-31.7" stroke="#9A7BFF" stroke-width="1.1" stroke-opacity="0.38"/>
+      <line x1="-2.6" y1="-4.7" x2="33.7" y2="-19.6" stroke="#62E6FF" stroke-width="1.1" stroke-opacity="0.85"/>
+      <line x1="1.7" y1="3.0" x2="29.6" y2="19.2" stroke="#9A7BFF" stroke-width="1.1" stroke-opacity="0.38"/>
+      <line x1="1.7" y1="3.0" x2="1.9" y2="-31.7" stroke="#9A7BFF" stroke-width="1.1" stroke-opacity="0.38"/>
+      <line x1="29.6" y1="19.2" x2="33.7" y2="-19.6" stroke="#62E6FF" stroke-width="1.1" stroke-opacity="0.85"/>
+      <line x1="1.9" y1="-31.7" x2="33.7" y2="-19.6" stroke="#9A7BFF" stroke-width="1.1" stroke-opacity="0.38"/>
+      <circle cx="-29.0" cy="16.9" r="2.2" fill="#C4B5FD"/>
+      <circle cx="-2.3" cy="38.3" r="2.2" fill="#62E6FF"/>
+      <circle cx="-33.0" cy="-21.4" r="2.2" fill="#62E6FF"/>
+      <circle cx="-2.6" cy="-4.7" r="2.2" fill="#62E6FF"/>
+      <circle cx="1.7" cy="3.0" r="2.2" fill="#C4B5FD"/>
+      <circle cx="29.6" cy="19.2" r="2.2" fill="#C4B5FD"/>
+      <circle cx="1.9" cy="-31.7" r="2.2" fill="#C4B5FD"/>
+      <circle cx="33.7" cy="-19.6" r="2.2" fill="#62E6FF"/>
+      <circle cx="0" cy="0" r="4" fill="#F4F7FF"/>
+      <text y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#8796B7" text-anchor="middle" letter-spacing="1.4">SYNTHESIS</text>
+    </g>
+    <rect x="36" y="302" width="1008" height="38" rx="9" fill="#131C31" stroke="#19243C" stroke-width="1"/>
+    <text x="56" y="325" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#CBD5E1">B.Tech CSE  <tspan fill="#5B6B8E">&#183;</tspan>  Silicon Institute of Technology, Sambalpur  <tspan fill="#5B6B8E">&#183;</tspan>  2023&#8211;2027</text>
+    <text x="1024" y="325" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#A7F3D0" text-anchor="end">SIH 2025 Finalist</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1078.5" height="358.5" rx="15.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>
