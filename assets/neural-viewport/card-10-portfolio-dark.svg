@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 290" width="590" height="290" role="img" aria-labelledby="card-10-portfolio-dark-t card-10-portfolio-dark-d">
+  <title id="card-10-portfolio-dark-t">Personal Portfolio — 3D Web · Identity</title>
+  <desc id="card-10-portfolio-dark-d">Personal Portfolio: Interactive portfolio powered by Next.js 16, React 19, Three.js / React Three Fiber, Drei, and Framer Motion.</desc>
+  <defs>
+    <linearGradient id="c-portfolio-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#090C15"/><stop offset="100%" stop-color="#151A29"/></linearGradient>
+    <clipPath id="cl-portfolio-dark"><rect width="590" height="290" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#cl-portfolio-dark)">
+  <rect width="590" height="290" fill="url(#c-portfolio-dark)"/>
+  <rect x="0" y="20" width="3.5" height="250" rx="1.75" fill="#62D9FF"/>
+  <text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#62D9FF" letter-spacing="1.3">10  &#183;  3D WEB · IDENTITY</text>
+  <rect x="482.0" y="17" width="86.0" height="21" rx="10.5" fill="#101422" stroke="#26304A"/>
+  <text x="525.0" y="30.8" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" font-weight="600" fill="#AEB8CE" text-anchor="middle">Deployed</text>
+
+  <rect x="22" y="46" width="546" height="122" rx="10" fill="#101422" stroke="#1C2438"/>
+  <polygon points="295.0,123.9 307.0,121.7 318.1,118.4 327.9,114.1 335.7,109.3 341.6,104.4 345.5,99.5 346.7,94.6 344.6,90.0 338.9,86.0 330.1,83.1 319.1,82.0 307.4,82.9 296.9,85.5 288.9,89.4 283.9,94.3 281.3,99.7 280.5,105.3 281.1,111.2 282.5,117.3 284.4,123.7 286.6,130.3 289.2,137.0 291.9,143.5 294.9,149.5 298.4,154.3 302.1,156.7 305.6,155.9 308.9,151.3 311.4,142.7 312.6,130.8 311.9,117.3 309.6,103.7 305.7,91.4 300.1,81.6 293.5,74.4 286.0,70.2 277.8,68.9 269.4,70.3 261.3,74.2 254.2,80.3 248.9,88.3 246.3,97.1 247.3,105.9 251.9,113.6 259.8,119.7 270.4,123.5 282.5,124.7" fill="none" stroke="#62D9FF" stroke-width="1.8"/><ellipse cx="295.0" cy="109.44" rx="86" ry="30" fill="none" stroke="#AB96FF" stroke-opacity="0.45" stroke-dasharray="3,4"/><circle r="4" fill="#FF885F"><animateMotion dur="7s" repeatCount="indefinite" path="M 209,109 A 86 30 0 1 1 381,109 A 86 30 0 1 1 209,109"/></circle>
+
+  <text x="24" y="198" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F4F6FF">Personal Portfolio</text>
+  <text x="24" y="222" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">Interactive portfolio powered by Next.js 16, React 19, Three.js /</text>
+  <text x="24" y="240" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">React Three Fiber, Drei, and Framer Motion.</text>
+  <line x1="24" y1="254" x2="566" y2="254" stroke="#1C2438"/>
+  <text x="24" y="274" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="600" fill="#62D9FF">Next.js 16  ·  R3F  ·  Framer Motion</text>
+  <text x="566" y="274" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#7C87A2" text-anchor="end">LIVE DEMO &#8599;</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="288.5" rx="13.5" fill="none" stroke="#26304A" stroke-width="1.1"/>
+</svg>

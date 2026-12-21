@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 216" width="590" height="216" role="img" aria-labelledby="panel-01-contributions-t panel-01-contributions-d">
+  <title id="panel-01-contributions-t">01 // CONTRIBUTIONS &amp; ACTIVE DAYS</title>
+  <desc id="panel-01-contributions-d">01 // CONTRIBUTIONS &amp; ACTIVE DAYS (GRAPHQL 365D)</desc>
+  <defs>
+
+  </defs>
+<rect x="0.75" y="0.75" width="588.5" height="214.5" rx="14" fill="#151A29" stroke="#26304A"/>
+<text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#62D9FF" letter-spacing="1.4">01 // CONTRIBUTIONS &amp; ACTIVE DAYS</text>
+<text x="566" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#7C87A2" text-anchor="end">GRAPHQL 365D</text>
+<line x1="24" y1="44" x2="566" y2="44" stroke="#1C2438"/>
+<text x="28" y="88" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F4F6FF">1,391</text><text x="28" y="110" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#62D9FF">CONTRIBUTIONS (LAST 365 DAYS)</text><text x="330" y="88" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#AB96FF">261</text><text x="330" y="110" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#AB96FF">ACTIVE DAYS / 366</text><line x1="28" y1="132" x2="562" y2="132" stroke="#1C2438"/><text x="28" y="158" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#AEB8CE">Commits (GraphQL 365d): <tspan font-weight="700" fill="#F4F6FF">1,212</tspan> across <tspan font-weight="700" fill="#F4F6FF">74</tspan> repos</text><text x="28" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7C87A2">WINDOW: Dec 21, 2025 &#8211; Dec 21, 2026</text>
+</svg>

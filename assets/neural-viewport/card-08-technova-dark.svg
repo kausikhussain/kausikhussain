@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 290" width="590" height="290" role="img" aria-labelledby="card-08-technova-dark-t card-08-technova-dark-d">
+  <title id="card-08-technova-dark-t">TechNova-S3 — Spatial Risk · Prototype</title>
+  <desc id="card-08-technova-dark-d">TechNova-S3: Kotlin CrowdShield prototype exploring venue density scoring and rule-based trend-extrapolation alerts (CV layer placeholder).</desc>
+  <defs>
+    <linearGradient id="c-technova-dark" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#090C15"/><stop offset="100%" stop-color="#151A29"/></linearGradient>
+    <clipPath id="cl-technova-dark"><rect width="590" height="290" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#cl-technova-dark)">
+  <rect width="590" height="290" fill="url(#c-technova-dark)"/>
+  <rect x="0" y="20" width="3.5" height="250" rx="1.75" fill="#FF885F"/>
+  <text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FF885F" letter-spacing="1.3">08  &#183;  SPATIAL RISK · PROTOTYPE</text>
+  <rect x="436.0" y="17" width="132.0" height="21" rx="10.5" fill="#101422" stroke="#26304A"/>
+  <text x="502.0" y="30.8" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" font-weight="600" fill="#AEB8CE" text-anchor="middle">Prototype (Android)</text>
+
+  <rect x="22" y="46" width="546" height="122" rx="10" fill="#101422" stroke="#1C2438"/>
+  <ellipse cx="265.0" cy="109.44" rx="46" ry="26" fill="#FF885F" fill-opacity="0.18" stroke="#FF885F" stroke-width="1.2"><animate attributeName="rx" values="42;52;42" dur="6s" repeatCount="indefinite"/></ellipse><ellipse cx="347.0" cy="105.44" rx="34" ry="20" fill="#62D9FF" fill-opacity="0.16" stroke="#62D9FF" stroke-width="1.1"/><circle cx="265.0" cy="109.44" r="5" fill="#FF885F"/><circle cx="347.0" cy="105.44" r="4" fill="#62D9FF"/><text x="548" y="70" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#7C87A2" text-anchor="end">RULE-BASED PROTOTYPE</text>
+
+  <text x="24" y="198" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F4F6FF">TechNova-S3</text>
+  <text x="24" y="222" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">Kotlin CrowdShield prototype exploring venue density scoring and rule-</text>
+  <text x="24" y="240" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">based trend-extrapolation alerts (CV layer placeholder).</text>
+  <line x1="24" y1="254" x2="566" y2="254" stroke="#1C2438"/>
+  <text x="24" y="274" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="600" fill="#FF885F">Kotlin  ·  Compose  ·  Spatial Grid</text>
+  <text x="566" y="274" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#7C87A2" text-anchor="end">SOURCE &#8599;</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="288.5" rx="13.5" fill="none" stroke="#26304A" stroke-width="1.1"/>
+</svg>

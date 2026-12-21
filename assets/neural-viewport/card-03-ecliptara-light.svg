@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 290" width="590" height="290" role="img" aria-labelledby="card-03-ecliptara-light-t card-03-ecliptara-light-d">
+  <title id="card-03-ecliptara-light-t">Ecliptara — 3D Web · Observatory</title>
+  <desc id="card-03-ecliptara-light-d">Ecliptara: Zero-bundler Three.js orbital observatory integrating NASA NeoWs/APOD APIs and CelesTrak SGP4 encounter tracking.</desc>
+  <defs>
+    <linearGradient id="c-ecliptara-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F6F8FC"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+    <clipPath id="cl-ecliptara-light"><rect width="590" height="290" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#cl-ecliptara-light)">
+  <rect width="590" height="290" fill="url(#c-ecliptara-light)"/>
+  <rect x="0" y="20" width="3.5" height="250" rx="1.75" fill="#0284C7"/>
+  <text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#0284C7" letter-spacing="1.3">03  &#183;  3D WEB · OBSERVATORY</text>
+  <rect x="482.0" y="17" width="86.0" height="21" rx="10.5" fill="#EDF1F8" stroke="#CDD7E7"/>
+  <text x="525.0" y="30.8" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" font-weight="600" fill="#3D4963" text-anchor="middle">Deployed</text>
+
+  <rect x="22" y="46" width="546" height="122" rx="10" fill="#EDF1F8" stroke="#DEE5F0"/>
+  <circle cx="295.0" cy="109.44" r="30" fill="#0284C7" fill-opacity="0.18" stroke="#0284C7" stroke-width="1.2"/><path d="M 271.0 91.44 A 30 30 0 0 1 319.0 127.44" fill="#6D28D9" fill-opacity="0.22"/><ellipse cx="295.0" cy="109.44" rx="98" ry="28" transform="rotate(-16 295.0 109.44)" fill="none" stroke="#3D4963" stroke-opacity="0.4" stroke-dasharray="4,4"/><circle r="4.5" fill="#D9552C"><animateMotion dur="7s" repeatCount="indefinite" path="M 201,135 A 98 28 -16 1 1 389,83 A 98 28 -16 1 1 201,135"/></circle>
+
+  <text x="24" y="198" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0D1322">Ecliptara</text>
+  <text x="24" y="222" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#3D4963">Zero-bundler Three.js orbital observatory integrating NASA NeoWs/APOD</text>
+  <text x="24" y="240" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#3D4963">APIs and CelesTrak SGP4 encounter tracking.</text>
+  <line x1="24" y1="254" x2="566" y2="254" stroke="#DEE5F0"/>
+  <text x="24" y="274" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="600" fill="#0284C7">Three.js r164  ·  ES2024  ·  SGP4 / NASA</text>
+  <text x="566" y="274" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#61708F" text-anchor="end">LIVE DEMO &#8599;</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="288.5" rx="13.5" fill="none" stroke="#CDD7E7" stroke-width="1.1"/>
+</svg>

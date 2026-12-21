@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 224" width="1200" height="224" role="img" aria-labelledby="stack-overview-dark-t stack-overview-dark-d">
+  <title id="stack-overview-dark-t">Technical Stack Overview</title>
+  <desc id="stack-overview-dark-d">Verified technical tools grouped into 3D &amp; Motion, Machine Learning, and secondary Product Engineering.</desc>
+  <defs>
+
+  </defs>
+<rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="14" fill="#151A29" stroke="#26304A"/>
+  <text x="28" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#62D9FF" letter-spacing="1.5">TECHNICAL STACK BY PURPOSE</text>
+  <text x="1172" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#7C87A2" text-anchor="end">*GLSL: active exploration &#183; NO OPENCV IN REPOS</text>
+  <g transform="translate(28,52)">
+    <rect width="492" height="148" rx="11" fill="#101422" stroke="#26304A"/>
+    <rect x="0" y="16" width="3.5" height="116" rx="1.75" fill="#62D9FF"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62D9FF" letter-spacing="1.3">3D &amp; MOTION</text>
+    <text x="18" y="66" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#F4F6FF">Three.js · React Three Fiber · WebGL · GLSL*</text>
+    <text x="18" y="92" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">GSAP · ScrollTrigger · Lenis · Blender (assets)</text>
+    <line x1="18" y1="112" x2="474" y2="112" stroke="#1C2438"/>
+    <text x="18" y="132" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#7C87A2">Linked: VERTERA, Ecliptara, VERON, RaceCraft, DriftX</text>
+  </g>
+  <g transform="translate(540,52)">
+    <rect width="396" height="148" rx="11" fill="#101422" stroke="#26304A"/>
+    <rect x="0" y="16" width="3.5" height="116" rx="1.75" fill="#AB96FF"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#AB96FF" letter-spacing="1.3">MACHINE LEARNING</text>
+    <text x="18" y="66" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#F4F6FF">Python · NumPy · PyTorch</text>
+    <text x="18" y="92" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">scikit-learn · Embeddings · RAG · ChromaDB</text>
+    <line x1="18" y1="112" x2="378" y2="112" stroke="#1C2438"/>
+    <text x="18" y="132" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#7C87A2">Linked: DI-UGMT, DevDocs AI, Learned Knot</text>
+  </g>
+  <g transform="translate(956,52)">
+    <rect width="216" height="148" rx="11" fill="#101422" stroke="#26304A"/>
+    <rect x="0" y="16" width="3.5" height="116" rx="1.75" fill="#FF885F"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#FF885F" letter-spacing="1.3">PRODUCT ENG.</text>
+    <text x="18" y="66" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#F4F6FF">TypeScript · React · Next.js</text>
+    <text x="18" y="92" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#AEB8CE">FastAPI · Node.js · SQL · Deploy</text>
+    <line x1="18" y1="112" x2="198" y2="112" stroke="#1C2438"/>
+    <text x="18" y="132" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#7C87A2">Secondary support stack</text>
+  </g>
+</svg>

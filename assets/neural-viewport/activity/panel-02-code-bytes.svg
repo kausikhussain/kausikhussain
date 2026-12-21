@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 216" width="590" height="216" role="img" aria-labelledby="panel-02-code-bytes-t panel-02-code-bytes-d">
+  <title id="panel-02-code-bytes-t">02 // CODE SHARE BY LANGUAGE</title>
+  <desc id="panel-02-code-bytes-d">02 // CODE SHARE BY LANGUAGE (BYTES · ORIG PUBLIC REPOS)</desc>
+  <defs>
+
+  </defs>
+<rect x="0.75" y="0.75" width="588.5" height="214.5" rx="14" fill="#151A29" stroke="#26304A"/>
+<text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#62D9FF" letter-spacing="1.4">02 // CODE SHARE BY LANGUAGE</text>
+<text x="566" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#7C87A2" text-anchor="end">BYTES · ORIG PUBLIC REPOS</text>
+<line x1="24" y1="44" x2="566" y2="44" stroke="#1C2438"/>
+<circle cx="30" cy="68" r="3.5" fill="#62D9FF"/>
+<text x="44" y="72" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F6FF">TypeScript</text>
+<rect x="160" y="64" width="220" height="6" rx="3" fill="#101422"/>
+<rect x="160" y="64" width="130.1" height="6" rx="3" fill="#62D9FF"/>
+<text x="444" y="72" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#AEB8CE" text-anchor="end">59.1%</text>
+<text x="566" y="72" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C87A2" text-anchor="end">9559 KB</text>
+<circle cx="30" cy="92" r="3.5" fill="#8AB4FF"/>
+<text x="44" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F6FF">JavaScript</text>
+<rect x="160" y="88" width="220" height="6" rx="3" fill="#101422"/>
+<rect x="160" y="88" width="33.4" height="6" rx="3" fill="#8AB4FF"/>
+<text x="444" y="96" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#AEB8CE" text-anchor="end">15.2%</text>
+<text x="566" y="96" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C87A2" text-anchor="end">2455 KB</text>
+<circle cx="30" cy="116" r="3.5" fill="#93C5FD"/>
+<text x="44" y="120" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F6FF">CSS</text>
+<rect x="160" y="112" width="220" height="6" rx="3" fill="#101422"/>
+<rect x="160" y="112" width="18.1" height="6" rx="3" fill="#93C5FD"/>
+<text x="444" y="120" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#AEB8CE" text-anchor="end">8.2%</text>
+<text x="566" y="120" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C87A2" text-anchor="end">1332 KB</text>
+<circle cx="30" cy="140" r="3.5" fill="#C4B5FD"/>
+<text x="44" y="144" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F6FF">Kotlin</text>
+<rect x="160" y="136" width="220" height="6" rx="3" fill="#101422"/>
+<rect x="160" y="136" width="10.3" height="6" rx="3" fill="#C4B5FD"/>
+<text x="444" y="144" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#AEB8CE" text-anchor="end">4.7%</text>
+<text x="566" y="144" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C87A2" text-anchor="end">758 KB</text>
+<circle cx="30" cy="164" r="3.5" fill="#AB96FF"/>
+<text x="44" y="168" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F6FF">Java</text>
+<rect x="160" y="160" width="220" height="6" rx="3" fill="#101422"/>
+<rect x="160" y="160" width="10.0" height="6" rx="3" fill="#AB96FF"/>
+<text x="444" y="168" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#AEB8CE" text-anchor="end">4.5%</text>
+<text x="566" y="168" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C87A2" text-anchor="end">735 KB</text>
+<circle cx="30" cy="188" r="3.5" fill="#7DD3FC"/>
+<text x="44" y="192" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#F4F6FF">HTML</text>
+<rect x="160" y="184" width="220" height="6" rx="3" fill="#101422"/>
+<rect x="160" y="184" width="8.5" height="6" rx="3" fill="#7DD3FC"/>
+<text x="444" y="192" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#AEB8CE" text-anchor="end">3.9%</text>
+<text x="566" y="192" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C87A2" text-anchor="end">623 KB</text>
+</svg>

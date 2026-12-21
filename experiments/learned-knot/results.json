@@ -1,0 +1,106 @@
+{
+  "architecture": [
+    2,
+    32,
+    32,
+    3
+  ],
+  "parameter_count": 1251,
+  "seed": 42,
+  "epochs": 2400,
+  "n_train": 128,
+  "n_val": 128,
+  "checkpoints": [
+    {
+      "epoch": 0,
+      "train": {
+        "coordinate_rmse": 1.41716,
+        "rmse_xyz": [
+          1.666025,
+          1.581309,
+          0.865359
+        ],
+        "max_point_error": 3.229017
+      },
+      "val": {
+        "coordinate_rmse": 1.41716,
+        "rmse_xyz": [
+          1.666025,
+          1.581309,
+          0.865359
+        ],
+        "max_point_error": 3.228932
+      }
+    },
+    {
+      "epoch": 80,
+      "train": {
+        "coordinate_rmse": 0.052082,
+        "rmse_xyz": [
+          0.04696,
+          0.064721,
+          0.041758
+        ],
+        "max_point_error": 0.208874
+      },
+      "val": {
+        "coordinate_rmse": 0.052082,
+        "rmse_xyz": [
+          0.04696,
+          0.064721,
+          0.041758
+        ],
+        "max_point_error": 0.207373
+      }
+    },
+    {
+      "epoch": 320,
+      "train": {
+        "coordinate_rmse": 0.011291,
+        "rmse_xyz": [
+          0.013316,
+          0.009708,
+          0.010533
+        ],
+        "max_point_error": 0.039627
+      },
+      "val": {
+        "coordinate_rmse": 0.011291,
+        "rmse_xyz": [
+          0.013316,
+          0.009708,
+          0.010533
+        ],
+        "max_point_error": 0.039577
+      }
+    },
+    {
+      "epoch": 2400,
+      "train": {
+        "coordinate_rmse": 0.0028,
+        "rmse_xyz": [
+          0.002697,
+          0.002695,
+          0.002997
+        ],
+        "max_point_error": 0.008167
+      },
+      "val": {
+        "coordinate_rmse": 0.0028,
+        "rmse_xyz": [
+          0.002697,
+          0.002695,
+          0.002997
+        ],
+        "max_point_error": 0.008216
+      }
+    }
+  ],
+  "final_val_rmse": 0.0028,
+  "final_val_rmse_xyz": [
+    0.002697,
+    0.002695,
+    0.002997
+  ],
+  "final_max_point_error": 0.008216
+}
