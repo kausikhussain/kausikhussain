@@ -136,6 +136,31 @@ def main() -> None:
         )
     write_out("languages-commit.svg", card)
 
+    # Also emit dedicated code-share-by-bytes card when byte data is available (6-panel telemetry!)
+    if by_bytes:
+        total_kb = sum(v for _, v in by_bytes) / 1024.0
+        lbl = f"{total_kb/1024:.1f}M" if total_kb >= 1024 else f"{total_kb:.0f}K"
+        bytes_card = build_lang_card(
+            "languages-bytes",
+            "LANGUAGES // BY CODE BYTES",
+            "ORIG PUBLIC REPOS (EXCL. FORKS)",
+            by_bytes,
+            lbl,
+            "TOTAL BYTES",
+            "Byte-size breakdown populated by GitHub GraphQL.",
+        )
+    else:
+        bytes_card = build_lang_card(
+            "languages-bytes",
+            "LANGUAGES // BY CODE BYTES",
+            "REQUIRES GITHUB_TOKEN",
+            [],
+            "—",
+            "PENDING",
+            "Populated automatically on GitHub Actions run.",
+        )
+    write_out("languages-bytes.svg", bytes_card)
+
 
 if __name__ == "__main__":
     main()

@@ -140,6 +140,7 @@
     <text x="14" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#CBD5E1">Cited Answer</text>
     <text x="14" y="106" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" fill="#8796B7">Structured Action</text>
   </g>
+  <g id="np-flow-pulse"><circle r="3" fill="#61E7FF" fill-opacity="0.88"><animateMotion dur="6.5s" repeatCount="indefinite" path="M 198 156 L 1021 156"/></circle><circle r="6" fill="#9B83FF" fill-opacity="0.22"><animateMotion dur="6.5s" repeatCount="indefinite" path="M 198 156 L 1021 156"/></circle></g>
   <rect x="238" y="246" width="927" height="44" rx="8" fill="#161D31" stroke="#1A2540" stroke-width="0.9"/>
   <text x="258" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#CBD5E1">VERIFIED WORK:  <tspan fill="#62E6FF">DevDocs AI (RAG)</tspan>  &#183;  <tspan fill="#A7F3D0">JanSehat (Gemini AI)</tspan>  &#183;  <tspan fill="#9A7BFF">DI-UGMT (SSL ML)</tspan>  &#183;  <tspan fill="#5A8BFF">Victus (PyTorch)</tspan></text>
   <text x="1146" y="272" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">NO SYNTHETIC BENCHMARKS</text>

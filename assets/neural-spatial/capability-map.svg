@@ -24,6 +24,7 @@
     <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
     <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#62E6FF"/>
     <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#62E6FF" letter-spacing="1.3">SPATIAL WEB &amp; 3D</text>
+    <g id="cm-gly-0" transform="translate(520,14)" fill="none" stroke="#61E7FF" stroke-width="1.2"><polygon points="9,1 17,5.5 17,14.5 9,19 1,14.5 1,5.5"/><circle cx="9" cy="10" r="1.8" fill="#61E7FF"/></g>
     <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
     <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">Three.js · React Three Fiber · GSAP · Lenis</text>
     <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
@@ -35,6 +36,7 @@
     <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
     <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#9A7BFF"/>
     <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#9A7BFF" letter-spacing="1.3">AI &amp; MACHINE LEARNING</text>
+    <g id="cm-gly-1" transform="translate(520,14)" fill="none" stroke="#9B83FF" stroke-width="1.2"><circle cx="3" cy="10" r="2"/><circle cx="9" cy="4" r="2"/><circle cx="9" cy="16" r="2"/><circle cx="15" cy="10" r="2"/><path d="M4.6,8.6 L7.4,5.4 M4.6,11.4 L7.4,14.6 M10.6,5.4 L13.4,8.6 M10.6,14.6 L13.4,11.4"/></g>
     <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
     <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">Python · LLM API Integrations</text>
     <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
@@ -46,6 +48,7 @@
     <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
     <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#5A8BFF"/>
     <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#5A8BFF" letter-spacing="1.3">FULL-STACK ENGINEERING</text>
+    <g id="cm-gly-2" transform="translate(520,14)" fill="none" stroke="#5B8DFF" stroke-width="1.2"><path d="M2,6 L9,2 L16,6 L9,10 Z M2,10.5 L9,14.5 L16,10.5 M2,15 L9,19 L16,15"/></g>
     <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
     <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">TypeScript · JS · React · Next.js · Node · Express</text>
     <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>
@@ -57,6 +60,7 @@
     <rect width="556" height="122" rx="11" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
     <rect x="0" y="18" width="3.2" height="86" rx="1.6" fill="#A7F3D0"/>
     <text x="20" y="28" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#A7F3D0" letter-spacing="1.3">DATA &amp; INFRASTRUCTURE</text>
+    <g id="cm-gly-3" transform="translate(520,14)" fill="none" stroke="#9EF0D0" stroke-width="1.2"><ellipse cx="9" cy="4.5" rx="7" ry="2.6"/><path d="M2,4.5 L2,14.5 C2,16.5 16,16.5 16,14.5 L16,4.5 M2,9.5 C2,11.5 16,11.5 16,9.5"/></g>
     <text x="20" y="54" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">REGULARLY USED</text>
     <text x="148" y="54" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F4F7FF">Git · GitHub Actions · Vercel · Tailwind CSS</text>
     <text x="20" y="78" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#5B6B8E">PROJECT EXP.</text>

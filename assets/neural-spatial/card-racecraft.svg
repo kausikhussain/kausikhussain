@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 212" width="590" height="212" role="img" aria-labelledby="card-racecraft-t card-racecraft-d">
+  <title id="card-racecraft-t">RaceCraft — KTM Bikeville 3D Showroom</title>
+  <desc id="card-racecraft-d">RaceCraft: Next.js 16 and Three.js 3D motorcycle showroom with GSAP ScrollTrigger chapters, Lenis smooth scroll, and Playwright E2E tests.</desc>
+  <defs>
+    <linearGradient id="sp-rc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/><stop offset="100%" stop-color="#111B30"/>
+    </linearGradient>
+    <radialGradient id="sp-rc-gl" cx="84%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#9EF0D0" stop-opacity="0.14"/><stop offset="100%" stop-color="#9EF0D0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sp-rc-gr" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
+    </pattern>
+    <clipPath id="sp-rc-cl"><rect width="590" height="212" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#sp-rc-cl)">
+  <rect width="590" height="212" fill="url(#sp-rc-bg)"/>
+  <rect width="590" height="212" fill="url(#sp-rc-gr)"/>
+  <rect width="590" height="212" fill="url(#sp-rc-gl)"/>
+  <rect x="0" y="24" width="3.2" height="164" rx="1.6" fill="#9EF0D0"/>
+  <line x1="398" y1="22" x2="398" y2="190" stroke="#1A2540" stroke-dasharray="3,5"/>
+  <text x="26" y="38" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#9EF0D0" letter-spacing="1.4">10  &#183;  3D SHOWROOM</text>
+  <text x="26" y="76" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F2F6FF">RaceCraft</text>
+  <text x="26" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">KTM Bikeville 3D showroom stepping from dusk facade</text>
+  <text x="26" y="128" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">onto a Three.js plinth hall w/ Playwright E2E.</text>
+  <line x1="26" y1="158" x2="378" y2="158" stroke="#1A2540" stroke-width="0.8"/>
+  <text x="26" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#9EF0D0">Next.js 16 · Three.js · GSAP · Playwright</text>
+  <!-- Plinth hall + spotlight + procedural bike silhouette -->
+  <polygon points="434,132 554,132 572,148 416,148" fill="#0B1220" stroke="#22304D" stroke-width="1"/>
+  <polygon points="476,42 512,42 544,132 444,132" fill="#9EF0D0" fill-opacity="0.07"><animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/></polygon>
+  <circle cx="458" cy="116" r="19" fill="none" stroke="#61E7FF" stroke-width="1.6"/>
+  <circle cx="530" cy="116" r="19" fill="none" stroke="#61E7FF" stroke-width="1.6"/>
+  <path d="M 458 116 L 484 90 L 514 90 L 530 116 M 484 90 L 494 116 L 530 116" fill="none" stroke="#F2F6FF" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="458" cy="116" r="3" fill="#9EF0D0"/><circle cx="530" cy="116" r="3" fill="#9EF0D0"/>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="210.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

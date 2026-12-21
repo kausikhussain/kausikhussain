@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 236" width="590" height="236" role="img" aria-labelledby="activity-mix-t activity-mix-d">
+  <title id="activity-mix-t">Engineering Activity Mix</title>
+  <desc id="activity-mix-d">Original vs forked public repos, active-day ratio, 365-day commits, and repos contributed to.</desc>
+  <defs>
+    <linearGradient id="am-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/><stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <clipPath id="am-clip"><rect width="590" height="236" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#am-clip)">
+  <rect width="590" height="236" fill="url(#am-bg)"/>
+  <text x="24" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#9B83FF" letter-spacing="1.4">ENGINEERING MIX // VERIFIED SCOPE</text>
+  <text x="566" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="end">GRAPHQL+REST</text>
+  <line x1="24" y1="48" x2="566" y2="48" stroke="#19243C" stroke-width="0.9"/>
+  <text x="24" y="76" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Original vs Forked Public Repos</text>
+  <text x="566" y="76" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#61E7FF" text-anchor="end">63 orig (82%) · 14 forks</text>
+  <rect x="24" y="86" width="542" height="10" rx="5" fill="#17233B"/>
+  <rect x="24" y="86" width="443.5" height="10" rx="5" fill="#61E7FF"/>
+  <text x="24" y="124" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#CBD5E1">Active Calendar Days (Last Year)</text>
+  <text x="566" y="124" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#9EF0D0" text-anchor="end">261 / 366 days (71%)</text>
+  <rect x="24" y="134" width="542" height="10" rx="5" fill="#17233B"/>
+  <rect x="24" y="134" width="386.5" height="10" rx="5" fill="#9EF0D0"/>
+  <rect x="24" y="162" width="262" height="52" rx="9" fill="#111B30" stroke="#19243C"/>
+  <text x="38" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#586982" letter-spacing="1.1">COMMITS (365D GRAPHQL)</text>
+  <text x="38" y="204" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F2F6FF">1,212</text>
+  <rect x="304" y="162" width="262" height="52" rx="9" fill="#111B30" stroke="#19243C"/>
+  <text x="318" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#586982" letter-spacing="1.1">REPOS CONTRIBUTED (365D)</text>
+  <text x="318" y="204" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#9B83FF">74</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="234.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>

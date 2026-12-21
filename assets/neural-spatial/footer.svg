@@ -104,6 +104,7 @@
   <text x="600.0" y="118" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8796B7" text-anchor="middle">Spatial interfaces.  Intelligent systems.  Thoughtful engineering.</text>
   <text x="600.0" y="158" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#62E6FF" text-anchor="middle" letter-spacing="3.2">RENDER <tspan fill="#5B6B8E">/</tspan> <tspan fill="#C4B5FD">INFER</tspan> <tspan fill="#5B6B8E">/</tspan> <tspan fill="#CBD5E1">ENGINEER</tspan></text>
   <text x="600.0" y="182" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="middle" letter-spacing="1.4">SK KAUSIK HUSSAIN  &#183;  NEURAL &#215; SPATIAL ENGINEERING</text>
+  <g id="ft-pulse"><circle cx="600" cy="30" r="3" fill="#61E7FF" fill-opacity="0.7"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.4s" repeatCount="indefinite"/></circle></g>
 </g>
 <rect x="0.75" y="0.75" width="1198.5" height="202.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
 </svg>

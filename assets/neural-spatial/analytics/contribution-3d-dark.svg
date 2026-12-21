@@ -3,19 +3,19 @@
   <desc id="contribution-3d-dark-d">Height-extruded 3D isometric visualization of real GitHub contribution activity over the past year.</desc>
   <defs>
     <linearGradient id="iso-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+      <stop offset="0%" stop-color="#070B14"/><stop offset="100%" stop-color="#0B1220"/>
     </linearGradient>
     <radialGradient id="iso-glow-dark" cx="50%" cy="54%" r="48%">
-      <stop offset="0%" stop-color="#9A7BFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#62E6FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#9B83FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#61E7FF" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="iso-clip-dark"><rect width="1200" height="396" rx="16"/></clipPath>
   </defs>
 <g clip-path="url(#iso-clip-dark)">
   <rect width="1200" height="396" fill="url(#iso-bg-dark)"/>
   <rect width="1200" height="396" fill="url(#iso-glow-dark)"/>
-  <text x="34" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#62E6FF" letter-spacing="1.6">SPATIAL CONTRIBUTION FIELD // 3D ISOMETRIC</text>
-  <text x="1166" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#8796B7" text-anchor="end">1,391 contributions  &#183;  Dec 21, 2025 &#8211; Dec 21, 2026</text>
+  <text x="34" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#61E7FF" letter-spacing="1.6">SPATIAL CONTRIBUTION FIELD // 3D ISOMETRIC</text>
+  <text x="1166" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#93A2BF" text-anchor="end">1,391 contributions  &#183;  Dec 21, 2025 &#8211; Dec 21, 2026</text>
   <polygon points="349.9,61.5 358.8,66.0 358.8,69.5 349.9,65.0" fill="#101727"/>
   <polygon points="358.8,66.0 368.5,61.1 368.5,64.6 358.8,69.5" fill="#0C1220"/>
   <polygon points="359.6,56.6 368.5,61.1 358.8,66.0 349.9,61.5" fill="#151E31"/>
@@ -358,6 +358,7 @@
   <polygon points="507.9,91.1 516.8,95.6 516.8,160.1 507.9,155.6" fill="#2FB4D4"/>
   <polygon points="516.8,95.6 526.5,90.7 526.5,155.2 516.8,160.1" fill="#1E8CA8"/>
   <polygon points="517.6,86.2 526.5,90.7 516.8,95.6 507.9,91.1" fill="#62E6FF"/>
+  <circle cx="517.2" cy="82.9" r="3.6" fill="#9EF0D0"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
   <polygon points="496.3,122.4 505.2,126.8 505.2,165.9 496.3,161.4" fill="#6244C0"/>
   <polygon points="505.2,126.8 514.9,122.0 514.9,161.0 505.2,165.9" fill="#4D3399"/>
   <polygon points="506.0,117.5 514.9,122.0 505.2,126.8 496.3,122.4" fill="#7E5CE6"/>
@@ -1114,14 +1115,16 @@
   <polygon points="889.5,337.1 898.4,341.5 898.4,350.9 889.5,346.4" fill="#163350"/>
   <polygon points="898.4,341.5 908.1,336.7 908.1,346.0 898.4,350.9" fill="#11263D"/>
   <polygon points="899.2,332.2 908.1,336.7 898.4,341.5 889.5,337.1" fill="#1E4468"/>
-  <text x="34" y="374" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E">HEIGHT = DAILY CONTRIBUTION COUNT  &#183;  SOURCE: GITHUB_PUBLIC_CONTRIBUTIONS_HTML</text>
-  <text x="982" y="374" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">Less</text>
+  <text x="190" y="338" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#586982" letter-spacing="1.2">SUN &#8211; SAT</text>
+  <text x="980" y="94" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#586982" letter-spacing="1.2">WEEKS &#8594;</text>
+  <text x="34" y="374" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982">HEIGHT = DAILY CONTRIBUTION COUNT  &#183;  SOURCE: GITHUB_GRAPHQL_API</text>
+  <text x="982" y="374" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982" text-anchor="end">Less</text>
   <rect x="992" y="365" width="11" height="11" rx="2" fill="#151E31"/>
   <rect x="1008" y="365" width="11" height="11" rx="2" fill="#1E4468"/>
   <rect x="1024" y="365" width="11" height="11" rx="2" fill="#3B66C9"/>
   <rect x="1040" y="365" width="11" height="11" rx="2" fill="#7E5CE6"/>
   <rect x="1056" y="365" width="11" height="11" rx="2" fill="#62E6FF"/>
-  <text x="1078" y="374" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E">More</text>
+  <text x="1078" y="374" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982">More</text>
 </g>
 <rect x="0.75" y="0.75" width="1198.5" height="394.5" rx="15.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
 </svg>

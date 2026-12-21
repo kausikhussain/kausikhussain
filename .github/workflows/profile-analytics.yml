@@ -62,6 +62,7 @@ jobs:
           python scripts/build_profile_stats.py
           python scripts/build_language_stats.py
           python scripts/build_activity_graph.py
+          python scripts/build_activity_mix.py
           python scripts/build_commit_hours.py
           python scripts/build_spatial_activity.py
 

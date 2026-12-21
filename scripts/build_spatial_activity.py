@@ -120,6 +120,15 @@ def build_iso(data: dict, mode: str) -> str:
                 p.append(f'  <polygon points="{ts[0]:.1f},{ts[1]:.1f} {te[0]:.1f},{te[1]:.1f} {e_pt[0]:.1f},{e_pt[1]:.1f} {s_pt[0]:.1f},{s_pt[1]:.1f}" fill="{right_c}"/>')
                 # Top face
                 p.append(f'  <polygon points="{tn[0]:.1f},{tn[1]:.1f} {te[0]:.1f},{te[1]:.1f} {ts[0]:.1f},{ts[1]:.1f} {tw[0]:.1f},{tw[1]:.1f}" fill="{top_c}"/>')
+                # Subtle SMIL beacon above peak active day(s)
+                if isinstance(cnt, int) and cnt == max_cnt and cnt > 0:
+                    px_b = (tn[0] + ts[0]) * 0.5
+                    py_b = (tn[1] + ts[1]) * 0.5 - 8.0
+                    p.append(f'  <circle cx="{px_b:.1f}" cy="{py_b:.1f}" r="3.6" fill="{t["mint"]}"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>')
+
+        # Coordinate axis annotation labels
+        p.append(f'  <text x="190" y="{H - 58}" font-family="{FONT_MONO}" font-size="8.2" fill="{t["fg3"]}" letter-spacing="1.2">SUN &#8211; SAT</text>')
+        p.append(f'  <text x="{W - 220}" y="94" font-family="{FONT_MONO}" font-size="8.2" fill="{t["fg3"]}" letter-spacing="1.2">WEEKS &#8594;</text>')
 
         # Legend at bottom-right
         p.append(f'  <text x="34" y="{H - 22}" font-family="{FONT_MONO}" font-size="9" fill="{t["fg3"]}">HEIGHT = DAILY CONTRIBUTION COUNT  &#183;  SOURCE: {esc(cc.get("source","").upper())}</text>')

@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 214" width="590" height="214" role="img" aria-labelledby="project-monitor-t project-monitor-d">
-  <title id="project-monitor-t">Project Monitor</title>
-  <desc id="project-monitor-d">Summary of featured verified GitHub repositories and live deployment status.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 250" width="590" height="250" role="img" aria-labelledby="project-monitor-t project-monitor-d">
+  <title id="project-monitor-t">Project Computation Monitor</title>
+  <desc id="project-monitor-d">Ledger of verified public GitHub repositories, origin type, and deployment or prototype status.</desc>
   <defs>
-    <linearGradient id="pm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
-    </linearGradient>
-    <radialGradient id="pm-gl" cx="80%" cy="70%" r="45%">
-      <stop offset="0%" stop-color="#5A8BFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#5A8BFF" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="pm-gr" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/>
-    </pattern>
-    <clipPath id="pm-cl"><rect width="590" height="214" rx="14"/></clipPath>
+    <linearGradient id="pm-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070B14"/><stop offset="100%" stop-color="#111B30"/></linearGradient>
+    <radialGradient id="pm-gl" cx="80%" cy="70%" r="45%"><stop offset="0%" stop-color="#5B8DFF" stop-opacity="0.14"/><stop offset="100%" stop-color="#5B8DFF" stop-opacity="0"/></radialGradient>
+    <pattern id="pm-gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2844" stroke-width="0.5" stroke-opacity="0.48"/></pattern>
+    <clipPath id="pm-cl"><rect width="590" height="250" rx="14"/></clipPath>
   </defs>
 <g clip-path="url(#pm-cl)">
-  <rect width="590" height="214" fill="url(#pm-bg)"/>
-  <rect width="590" height="214" fill="url(#pm-gr)"/>
-  <rect width="590" height="214" fill="url(#pm-gl)"/>
-  <text x="24" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#5A8BFF" letter-spacing="1.4">PROJECT MONITOR // VERIFIED REPOS</text>
-  <text x="566" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#5B6B8E" text-anchor="end">HTTP 200 CHECKED</text>
-  <line x1="24" y1="44" x2="566" y2="44" stroke="#1A2540"/>
-  <circle cx="32" cy="66.5" r="2.6" fill="#62E6FF"/>
-  <text x="44" y="70" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#F4F7FF">VERON</text>
-  <text x="250" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Original</text>
-  <text x="566" y="70" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#62E6FF" text-anchor="end">LIVE · VERCEL</text>
-  <circle cx="32" cy="90.5" r="2.6" fill="#A7F3D0"/>
-  <text x="44" y="94" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#F4F7FF">JanSehat</text>
-  <text x="250" y="94" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Team Fork</text>
-  <text x="566" y="94" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#A7F3D0" text-anchor="end">LIVE · SIH '25</text>
-  <circle cx="32" cy="114.5" r="2.6" fill="#5A8BFF"/>
-  <text x="44" y="118" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#F4F7FF">DevDocs AI</text>
-  <text x="250" y="118" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Original</text>
-  <text x="566" y="118" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#5A8BFF" text-anchor="end">SOURCE · DOCKER</text>
-  <circle cx="32" cy="138.5" r="2.6" fill="#9A7BFF"/>
-  <text x="44" y="142" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#F4F7FF">Victus</text>
-  <text x="250" y="142" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Team Fork</text>
-  <text x="566" y="142" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#9A7BFF" text-anchor="end">SOURCE · PROTO</text>
-  <circle cx="32" cy="162.5" r="2.6" fill="#62E6FF"/>
-  <text x="44" y="166" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#F4F7FF">VERTERA</text>
-  <text x="250" y="166" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Original</text>
-  <text x="566" y="166" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#62E6FF" text-anchor="end">LIVE · SANDBOX</text>
-  <circle cx="32" cy="186.5" r="2.6" fill="#C4B5FD"/>
-  <text x="44" y="190" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#F4F7FF">RoyalEnfield</text>
-  <text x="250" y="190" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Original</text>
-  <text x="566" y="190" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" fill="#C4B5FD" text-anchor="end">LIVE · VERCEL</text>
+  <rect width="590" height="250" fill="url(#pm-bg)"/><rect width="590" height="250" fill="url(#pm-gr)"/><rect width="590" height="250" fill="url(#pm-gl)"/>
+  <text x="24" y="30" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" fill="#5B8DFF" letter-spacing="1.4">PROJECT MONITOR // VERIFIED REPOS</text>
+  <text x="566" y="30" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#586982" text-anchor="end">HTTP 200 CHECKED</text>
+  <line x1="24" y1="42" x2="566" y2="42" stroke="#1A2540"/>
+  <circle cx="32" cy="62.5" r="2.6" fill="#61E7FF"/>
+  <text x="44" y="66" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">VERON</text>
+  <text x="250" y="66" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Original</text>
+  <text x="566" y="66" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#61E7FF" text-anchor="end">LIVE · VERCEL</text>
+  <circle cx="32" cy="84.5" r="2.6" fill="#9EF0D0"/>
+  <text x="44" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">JanSehat</text>
+  <text x="250" y="88" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Team Fork</text>
+  <text x="566" y="88" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#9EF0D0" text-anchor="end">LIVE · SIH '25</text>
+  <circle cx="32" cy="106.5" r="2.6" fill="#5B8DFF"/>
+  <text x="44" y="110" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">DevDocs AI</text>
+  <text x="250" y="110" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Original</text>
+  <text x="566" y="110" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B8DFF" text-anchor="end">SOURCE · DOCKER</text>
+  <circle cx="32" cy="128.5" r="2.6" fill="#61E7FF"/>
+  <text x="44" y="132" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">Ecliptara</text>
+  <text x="250" y="132" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Original</text>
+  <text x="566" y="132" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#61E7FF" text-anchor="end">LIVE · 8/8 TESTS</text>
+  <circle cx="32" cy="150.5" r="2.6" fill="#9EF0D0"/>
+  <text x="44" y="154" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">RaceCraft</text>
+  <text x="250" y="154" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Original</text>
+  <text x="566" y="154" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#9EF0D0" text-anchor="end">LIVE · E2E</text>
+  <circle cx="32" cy="172.5" r="2.6" fill="#5B8DFF"/>
+  <text x="44" y="176" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">VERTERA</text>
+  <text x="250" y="176" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Original</text>
+  <text x="566" y="176" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#5B8DFF" text-anchor="end">LIVE · SANDBOX</text>
+  <circle cx="32" cy="194.5" r="2.6" fill="#9B83FF"/>
+  <text x="44" y="198" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">Victus</text>
+  <text x="250" y="198" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Team Fork</text>
+  <text x="566" y="198" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#9B83FF" text-anchor="end">SOURCE · PROTO</text>
+  <circle cx="32" cy="216.5" r="2.6" fill="#C8B7FF"/>
+  <text x="44" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#F2F6FF">TechNova-S3</text>
+  <text x="250" y="220" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#93A2BF">Original</text>
+  <text x="566" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#C8B7FF" text-anchor="end">PROTO · RULES*</text>
+  <text x="24" y="238" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#586982">*TechNova-S3: rule-based trend prototype (placeholder CV layer)</text>
 </g>
-<rect x="0.75" y="0.75" width="588.5" height="212.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+<rect x="0.75" y="0.75" width="588.5" height="248.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
 </svg>
