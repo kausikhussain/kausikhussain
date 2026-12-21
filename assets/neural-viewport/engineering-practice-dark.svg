@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 198" width="1200" height="198" role="img" aria-labelledby="engineering-practice-dark-t engineering-practice-dark-d">
+  <title id="engineering-practice-dark-t">Engineering Practice — Trade-Offs</title>
+  <desc id="engineering-practice-dark-d">Concrete graphics trade-off and ML evaluation choice grounded in repository evidence.</desc>
+  <defs>
+
+  </defs>
+<rect x="0.75" y="0.75" width="1198.5" height="196.5" rx="14" fill="#151A29" stroke="#26304A"/>
+  <text x="28" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#FF885F" letter-spacing="1.5">ENGINEERING PRACTICE // CONCRETE TRADE-OFFS</text>
+  <rect x="28" y="50" width="560" height="124" rx="11" fill="#101422" stroke="#26304A"/>
+  <text x="48" y="76" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#62D9FF" letter-spacing="1.2">GRAPHICS TRADE-OFF  &#183;  ROYALENFIELDPREMIUM</text>
+  <text x="48" y="102" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F6FF">Deferred WebGL + Merged Geometry vs. Eager Canvas</text>
+  <text x="48" y="126" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#AEB8CE">Paints a studio poster first, mounts Three.js on idle, merges</text>
+  <text x="48" y="144" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#AEB8CE">wire spokes &amp; fins to cut draw calls, and falls back for reduced motion.</text>
+  <rect x="612" y="50" width="560" height="124" rx="11" fill="#101422" stroke="#26304A"/>
+  <text x="632" y="76" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#AB96FF" letter-spacing="1.2">ML EVALUATION CHOICE  &#183;  LEARNED KNOT &amp; DI-UGMT</text>
+  <text x="632" y="102" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F4F6FF">Unseen Halfway-Angle Testing vs. Train-Only Loss</text>
+  <text x="632" y="126" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#AEB8CE">Evaluates RMSE on 128 midpoint angles never seen during training</text>
+  <text x="632" y="144" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#AEB8CE">(0.00280 RMSE) and cross-checks in pure Python (verify.py).</text>
+</svg>

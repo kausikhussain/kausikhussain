@@ -1,371 +1,330 @@
 <div align="center">
 
-  <!-- 01. HERO / BOOT SEQUENCE -->
+  <!-- 01 · PORTFOLIO ENTRY & ANIMATED HERO -->
+  <p>
+    <a href="https://kausikhussain-portfolio.vercel.app/"><strong>Explore Interactive Portfolio &#8599;</strong></a>
+    &nbsp;·&nbsp; <code>kausikhussain-portfolio.vercel.app</code>
+  </p>
+
   <a href="https://kausikhussain-portfolio.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/hero-light.svg" />
-      <img src="./assets/neural-spatial/hero-dark.svg" alt="Kausik Hussain — Neural × Spatial Engineering workstation banner featuring a perspective-projected geodesic icosphere and neural constellation." width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/hero-desktop-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/hero-desktop-light.svg" />
+      <img src="./assets/neural-viewport/hero-desktop-dark.svg" alt="Kausik Hussain — Neural Viewport: 3D Web Development × AI/ML (@kausikhussain). Features a learned trefoil knot predicted by a 2→32→32→3 neural network." width="100%" />
     </picture>
   </a>
 
-  <br /><br />
-
-  <!-- 02. WORKSTATION NAVIGATION SYSTEM -->
-  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-about-light.svg" /><img src="./assets/neural-spatial/nav-about-dark.svg" alt="About" width="118" /></picture></a>&nbsp;<a href="#neural-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-neural-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-neural-light.svg" /><img src="./assets/neural-spatial/nav-neural-dark.svg" alt="Neural Engine" width="118" /></picture></a>&nbsp;<a href="#spatial-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-spatial-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-spatial-light.svg" /><img src="./assets/neural-spatial/nav-spatial-dark.svg" alt="Spatial Engine" width="118" /></picture></a>&nbsp;<a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-projects-light.svg" /><img src="./assets/neural-spatial/nav-projects-dark.svg" alt="Projects" width="118" /></picture></a>&nbsp;<a href="#tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-stack-light.svg" /><img src="./assets/neural-spatial/nav-stack-dark.svg" alt="Tech Stack" width="118" /></picture></a>&nbsp;<a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-activity-light.svg" /><img src="./assets/neural-spatial/nav-activity-dark.svg" alt="Activity" width="118" /></picture></a>&nbsp;<a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-contact-light.svg" /><img src="./assets/neural-spatial/nav-contact-dark.svg" alt="Contact" width="118" /></picture></a>
-
-  <br /><br />
-
-  <!-- 03. PROFILE STATUS BAR -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/status-bar-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/status-bar-light.svg" />
-    <img src="./assets/neural-spatial/status-bar-dark.svg" alt="Profile status: KAUSIK | Primary Domain: AI × 3D | Education: B.Tech CSE | Graduation: 2027 | Mode: Engineering | Status: Building." width="100%" />
-  </picture>
-
-  <br />
-
   <sub>
-    <a href="https://kausikhussain-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/kausikhussain">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://github.com/kausikhussain">GitHub</a> &nbsp;·&nbsp;
-    <a href="https://leetcode.com/u/Kausik_05/">LeetCode</a> &nbsp;·&nbsp;
-    <a href="mailto:kausik1027@gmail.com">kausik1027@gmail.com</a>
+    Variants: <a href="./assets/neural-viewport/hero-desktop-still-dark.svg">reduced-motion still</a> ·
+    <a href="./assets/neural-viewport/hero-mobile-dark.svg">compact mobile composition</a> ·
+    <a href="./experiments/learned-knot/viewer.html">local interactive viewer source</a>
   </sub>
+
+  <br /><br />
+
+  <!-- 02 · FIVE NAVIGATION CONTROLS & VERIFIED STATUS ROW -->
+  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/nav-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/nav-about-light.svg" /><img src="./assets/neural-viewport/nav-about-dark.svg" alt="About" width="146" /></picture></a>&nbsp;<a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/nav-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/nav-projects-light.svg" /><img src="./assets/neural-viewport/nav-projects-dark.svg" alt="Projects" width="146" /></picture></a>&nbsp;<a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/nav-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/nav-stack-light.svg" /><img src="./assets/neural-viewport/nav-stack-dark.svg" alt="Stack" width="146" /></picture></a>&nbsp;<a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/nav-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/nav-activity-light.svg" /><img src="./assets/neural-viewport/nav-activity-dark.svg" alt="Activity" width="146" /></picture></a>&nbsp;<a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/nav-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/nav-contact-light.svg" /><img src="./assets/neural-viewport/nav-contact-dark.svg" alt="Contact" width="146" /></picture></a>
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/status-row-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/status-row-light.svg" />
+    <img src="./assets/neural-viewport/status-row-dark.svg" alt="Domains: 3D Web × AI/ML | Academics: B.Tech CSE, SIT Sambalpur '27 | Recognition: SIH 2025 Finalist (JanSehat team)" width="100%" />
+  </picture>
 
 </div>
 
-<br />
-
-<!-- ══════════════════════ 04. ABOUT / ENGINEER IDENTITY ══════════════════════ -->
+---
 
 <a id="about"></a>
 
-<img src="./assets/neural-spatial/prompt-about.svg" alt="01 — Engineer Identity (MODULE // ABOUT)" width="100%" />
+## 03 · Dual Identity — One Shared Object
 
-I am **SK Kausik Hussain**, a Computer Science undergraduate (**B.Tech CSE, Silicon Institute of Technology, Sambalpur · 2023–2027**) engineering at the intersection of **3D web development**, **applied artificial intelligence**, and **full-stack software systems**.
+One object moves through both disciplines: a **3D curve** observed as sample points, predicted by a `2 → 32 → 32 → 3` neural network, meshed into a wireframe, and shaded into the finished trefoil on the cover.
 
-I care about both halves of modern digital products: the underlying logic that makes software *intelligent* and the spatial interface engineering that makes it *legible, tactile, and memorable*.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/dual-identity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/dual-identity-light.svg" />
+  <img src="./assets/neural-viewport/dual-identity-dark.svg" alt="Dual identity diagram: 3D Web Developer (geometry → materials → shaders → camera → interaction) and AI/ML Engineer (observations → features → training → evaluation → inference) meeting at Learned Knot." width="100%" />
+</picture>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<b>ENGINE 01 — <code>SPATIAL ENGINE</code></b>
+<b>3D Web Developer — <code>geometry.ts</code></b>
 
-```js
-// Illustrative profile configuration
-const spatialEngine = {
-  domain: "3D Web Development",
-  graphics: ["Three.js", "R3F", "WebGL", "GLSL*"],
-  motion: ["GSAP", "ScrollTrigger", "Lenis"],
-  focus: [
-    "interactive 3D environments",
-    "3D product visualisation",
-    "camera choreography",
-    "performance-aware rendering"
-  ],
-  philosophy: "Make the web experiential."
-};
+```ts
+export function buildTubeRings(
+  cl: Vec3[], r = 0.34, s = 10
+) {
+  const n = cl.length;
+  return cl.map((p, i) => {
+    const t = norm(sub(
+      cl[(i + 1) % n], cl[(i - 1 + n) % n]
+    ));
+    const up: Vec3 =
+      Math.abs(t[2]) < 0.9 ? [0,0,1] : [0,1,0];
+    const normal = norm(cross(t, up));
+    const binorm = cross(t, normal);
+    return Array.from({ length: s }, (_, k) => {
+      const a = (2 * Math.PI * k) / s;
+      const ca = Math.cos(a) * r;
+      const sa = Math.sin(a) * r;
+      return [
+        p[0] + normal[0]*ca + binorm[0]*sa,
+        p[1] + normal[1]*ca + binorm[1]*sa,
+        p[2] + normal[2]*ca + binorm[2]*sa,
+      ];
+    });
+  });
+}
 ```
 
-<sub>*GLSL shaders: active exploration.</sub>
+<sub>Full source: <a href="./experiments/learned-knot/geometry.ts"><code>experiments/learned-knot/geometry.ts</code></a></sub>
 
 </td>
 <td width="50%" valign="top">
 
-<b>ENGINE 02 — <code>INTELLIGENCE ENGINE</code></b>
+<b>AI / ML Engineer — <code>inference.py</code></b>
 
-```js
-// Illustrative profile configuration
-const intelligenceEngine = {
-  domain: "Artificial Intelligence",
-  languages: ["Python", "Java"],
-  systems: [
-    "Applied ML & SSL Research",
-    "LLM API Integrations",
-    "RAG & Citation Provenance",
-    "Vector Search (ChromaDB)"
-  ],
-  focus: [
-    "grounded document assistants",
-    "intelligent web workflows",
-    "semi-supervised ML studies"
-  ],
-  philosophy: "Make intelligence useful."
-};
+```python
+def _tanh(x, W, b):
+    return [
+        math.tanh(b[j] + sum(
+            x[i] * W[i][j] for i in range(len(x))
+        ))
+        for j in range(len(b))
+    ]
+
+def predict_knot(t, w=MODEL["final_weights"]):
+    h1 = _tanh([math.cos(t), math.sin(t)],
+               w["W1"], w["b1"])
+    h2 = _tanh(h1, w["W2"], w["b2"])
+    W3, b3 = w["W3"], w["b3"]
+    return tuple(
+        b3[j] + sum(
+            h2[i] * W3[i][j]
+            for i in range(len(h2))
+        )
+        for j in range(3)
+    )
 ```
 
-<sub>Conceptual descriptions, not live runtime status.</sub>
+<sub>Full source: <a href="./experiments/learned-knot/inference.py"><code>experiments/learned-knot/inference.py</code></a></sub>
 
 </td>
 </tr>
 </table>
 
-<br />
+---
 
-<!-- ══════════════════════ 05. DUAL ENGINE ARCHITECTURE ══════════════════════ -->
+## 04 · Personal Profile
 
-<img src="./assets/neural-spatial/prompt-architecture.svg" alt="02 — Dual Engine Architecture (SYSTEM // CONVERGENCE)" width="100%" />
+> **“I build 3D interfaces that help people explore spaces and machine learning models that help devices find their place in them.”**
 
-<img src="./assets/neural-spatial/spatial-architecture.svg" alt="Dual Engine Architecture diagram showing Engine 01 Spatial Rendering and Engine 02 Neural Intelligence converging through a shared Experience API." width="100%" />
+I am **Kausik Hussain** (`@kausikhussain`), a Computer Science undergraduate (**B.Tech CSE, Silicon Institute of Technology, Sambalpur · 2023–2027**) focused on **3D web development** and **applied AI/ML**. With my team, I reached the **Smart India Hackathon 2025** national finals with **JanSehat**, a multilingual AI-assisted telemedicine platform.
 
-<sub>*Direction statement: individual public repositories focus on spatial web, applied AI/RAG, or full-stack software; combining both engines defines my long-term engineering direction.*</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/profile-card-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/profile-card-light.svg" />
+  <img src="./assets/neural-viewport/profile-card-dark.svg" alt="Personal profile: B.Tech CSE at SIT Sambalpur (2023–2027), 3D Web Development and Applied AI/ML, Three.js / R3F / TypeScript / Python / PyTorch / FastAPI, SIH 2025 Finalist (JanSehat team)." width="100%" />
+</picture>
 
-<br /><br />
-
-<!-- ══════════════════════ 06. NEURAL ENGINE ══════════════════════ -->
-
-<a id="neural-engine"></a>
-
-<img src="./assets/neural-spatial/prompt-neural-engine.svg" alt="03 — Neural Engine (SUBSYSTEM // AI & ML)" width="100%" />
-
-<img src="./assets/neural-spatial/neural-pipeline.svg" alt="Six-stage Neural Engine inference and retrieval pipeline: Data Input, Feature Extraction, Embedding/Model, Retrieval, Validation, and Application Output." width="100%" />
-
-<br />
-
-<img src="./assets/neural-spatial/inference-monitor.svg" alt="Neural Inference Monitor indexing verified AI/ML repository categories across DevDocs AI, JanSehat, DI-UGMT, and Victus." width="100%" />
-
-<br /><br />
-
-<!-- ══════════════════════ 07. SPATIAL ENGINE ══════════════════════ -->
-
-<a id="spatial-engine"></a>
-
-<img src="./assets/neural-spatial/prompt-spatial-engine.svg" alt="04 — Spatial Engine (SUBSYSTEM // 3D & WEBGL)" width="100%" />
-
-<img src="./assets/neural-spatial/render-monitor.svg" alt="Spatial Render Monitor featuring a scene graph hierarchy, wireframe geodesic viewport, verified 3D repositories, and a 7-stage rendering pipeline." width="100%" />
-
-<br /><br />
-
-<!-- ══════════════════════ 08. AI × 3D CONVERGENCE ══════════════════════ -->
-
-<img src="./assets/neural-spatial/ai-spatial-convergence.svg" alt="AI × 3D Convergence schematic connecting neural representations through intelligence, computation, and spatial render layers into a projected 3D viewport." width="100%" />
-
-> *"Transforming computational intelligence into experiences people can understand, explore, and interact with."*
-
-<br />
-
-<!-- ══════════════════════ 09. FEATURED PROJECTS ══════════════════════ -->
+---
 
 <a id="projects"></a>
 
-<img src="./assets/neural-spatial/prompt-projects.svg" alt="05 — Signature Project Archive (BUILD // SHOWCASE)" width="100%" />
+## 05 · Selected Projects (10 Verified Builds)
 
-<sub>Every card below reflects verified repository manifests and code. Collaborative team forks and concept/prototype scopes are marked explicitly.</sub>
+Generated from [data/projects.json](./data/projects.json) (verified `2026-12-22`). Row 1 pairs a flagship **3D build** beside an **AI/ML research project**. Every graphic opens the verified live demo when deployed, or the repository otherwise.
 
-<br /><br />
+<!-- ROW 1: VERTERA + DI-UGMT -->
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://vertera.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-01-vertera-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-01-vertera-light.svg" /><img src="./assets/neural-viewport/card-01-vertera-dark.svg" width="100%" alt="VERTERA — Interactive 3D architectural hotel with exploded floors and suite selection." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/VERTERA">VERTERA source</a> (concept demo)</sub>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/kausikhussain/DI-UGMT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-02-diugmt-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-02-diugmt-light.svg" /><img src="./assets/neural-viewport/card-02-diugmt-dark.svg" width="100%" alt="DI-UGMT — Semi-supervised Wi-Fi indoor localization research manuscript." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/DI-UGMT">DI-UGMT paper &amp; repo</a></sub>
+</td>
+</tr>
+<!-- ROW 2: ECLIPTARA + DEVDOCS AI -->
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://ecliptara.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-03-ecliptara-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-03-ecliptara-light.svg" /><img src="./assets/neural-viewport/card-03-ecliptara-dark.svg" width="100%" alt="Ecliptara — Zero-bundler Three.js orbital observatory with NASA NeoWs and CelesTrak SGP4 tracking." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/Ecliptara-Observatory">Ecliptara source</a> (8/8 tests)</sub>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/kausikhussain/devdocs-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-04-devdocs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-04-devdocs-light.svg" /><img src="./assets/neural-viewport/card-04-devdocs-dark.svg" width="100%" alt="DevDocs AI — Grounded RAG documentation assistant with page-level ChromaDB citations." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/devdocs-ai">DevDocs AI source</a> (Docker Compose)</sub>
+</td>
+</tr>
+<!-- ROW 3: JANSEHAT + VERON -->
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://jansehat.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-05-jansehat-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-05-jansehat-light.svg" /><img src="./assets/neural-viewport/card-05-jansehat-dark.svg" width="100%" alt="JanSehat — SIH 2025 National Finalist multilingual telemedicine platform (team fork)." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/Jansehat">JanSehat source</a> (team fork · <code>kunalsanga/Jansehat</code> · not medically validated)</sub>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://veron-drab.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-06-veron-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-06-veron-light.svg" /><img src="./assets/neural-viewport/card-06-veron-dark.svg" width="100%" alt="VERON — Interactive 3D fashion atelier with React Three Fiber, GSAP, and Gemini AI styling." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/VERON">VERON source</a></sub>
+</td>
+</tr>
+<!-- ROW 4: DRIFTX + TECHNOVA-S3 -->
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://driftx-phi.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-07-driftx-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-07-driftx-light.svg" /><img src="./assets/neural-viewport/card-07-driftx-dark.svg" width="100%" alt="DriftX — Editorial streetwear frontend using GSAP Flip and Lenis smooth scroll." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/DriftX">DriftX source</a></sub>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/kausikhussain/TechNova-S3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-08-technova-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-08-technova-light.svg" /><img src="./assets/neural-viewport/card-08-technova-dark.svg" width="100%" alt="TechNova-S3 — CrowdShield Kotlin prototype with rule-based trend-extrapolation scoring." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/TechNova-S3">TechNova-S3 source</a> (prototype · placeholder CV layer)</sub>
+</td>
+</tr>
+<!-- ROW 5: RACECRAFT + PORTFOLIO -->
+<tr>
+<td width="50%" valign="top" align="center">
+  <a href="https://racecraft-six.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-09-racecraft-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-09-racecraft-light.svg" /><img src="./assets/neural-viewport/card-09-racecraft-dark.svg" width="100%" alt="RaceCraft — KTM Bikeville 3D motorcycle showroom built with Next.js 16, Three.js, GSAP, and Playwright." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/RaceCraft">RaceCraft source</a> (Playwright E2E)</sub>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://kausikhussain-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/card-10-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/card-10-portfolio-light.svg" /><img src="./assets/neural-viewport/card-10-portfolio-dark.svg" width="100%" alt="Personal Portfolio — Interactive Next.js 16 and React Three Fiber portfolio." /></picture></a><br />
+  <sub><a href="https://github.com/kausikhussain/kausikhussain-portfolio">Portfolio source</a></sub>
+</td>
+</tr>
+</table>
 
-<!-- Hero Featured Card 01: VERON -->
-<a href="https://github.com/kausikhussain/VERON">
-  <img src="./assets/neural-spatial/card-veron.svg" alt="VERON — 3D Web and Creative Commerce platform built with React 19, Vite, TypeScript, Three.js, React Three Fiber, Drei, GSAP, Motion, Express, and Gemini AI." width="100%" />
-</a>
+---
 
-- **VERON** · [Repository](https://github.com/kausikhussain/VERON) · [Live Experience](https://veron-drab.vercel.app) — Interactive men's fashion platform pairing React Three Fiber 3D scene stages, GSAP/Motion choreography, Zustand catalog state, Express serving, and `@google/genai` styling workflows.
+<a id="stack"></a>
 
-<br />
+## 06 · Current Work & Technical Stack
 
-<!-- Hero Featured Card 02: JanSehat -->
-<a href="https://github.com/kausikhussain/Jansehat">
-  <img src="./assets/neural-spatial/card-jansehat.svg" alt="JanSehat — AI-Assisted Healthcare and multilingual telemedicine platform, Smart India Hackathon 2025 National Finalist team project." width="100%" />
-</a>
-
-- **JanSehat** (`team fork` of `kunalsanga/Jansehat`) · [Repository](https://github.com/kausikhussain/Jansehat) · [Live Demo](https://jansehat.vercel.app) — **Smart India Hackathon 2025 National Finalist** telemedicine platform combining a React frontend, Express & Spring Boot backends, `@google/generative-ai` symptom assistance *(not a medically validated diagnostic system)*, Hindi/English/Punjabi voice/UI flows (`i18next`), video consultation UI, and Leaflet hospital navigation.
-
-<br />
-
-<!-- Secondary Featured Cards 03 & 04 (2-Column Grid) -->
-<p align="center">
-  <a href="https://github.com/kausikhussain/Victus"><img src="./assets/neural-spatial/card-victus.svg" width="49%" alt="Victus — Distributed PyTorch MNIST training and Circom/Solidity ZK verification prototype (team fork)." /></a>
-  <a href="https://github.com/kausikhussain/devdocs-ai"><img src="./assets/neural-spatial/card-devdocs.svg" width="49%" alt="DevDocs AI — Grounded RAG developer documentation assistant using FastAPI, ChromaDB, PyMuPDF, OpenAI, Gemini, PostgreSQL, React, and Docker Compose." /></a>
-</p>
-
-| Featured Build | Verified Scope & Implementation Highlights | Links |
-| :--- | :--- | :--- |
-| **03 · Victus** | Collaborative prototype (`team fork` of `AdamSonja/Victus`) exploring PyTorch MNIST worker scripts (`torch`, `torchvision`, `python-socketio`), an Express/Socket.io coordinator, Next.js monitoring UI, Hardhat Solidity contracts (`TrainingReward.sol`, `Groth16Verifier`), and Circom circuits (`merkle_inclusion.circom`). *No FastAPI/Docker/Redis in repo.* | [Repository](https://github.com/kausikhussain/Victus) |
-| **04 · DevDocs AI** | Original full-stack RAG assistant: FastAPI ingestion, PyMuPDF/`python-docx` page-preserving chunking, OpenAI embeddings (`text-embedding-3-small`), Gemini generation module, per-user `user_id` tenant-isolated ChromaDB retrieval, PostgreSQL/SQLAlchemy/Alembic, JWT/bcrypt auth, Docker Compose, React+Vite UI, and `pytest` RAG evals. | [Repository](https://github.com/kausikhussain/devdocs-ai) |
-
-<br />
-
-<!-- ══════════════════════ 10. SECONDARY PROJECT COLLECTION ══════════════════════ -->
-
-### Supporting Engineering Builds
-
-<p align="center">
-  <a href="https://github.com/kausikhussain/VERTERA"><img src="./assets/neural-spatial/card-vertera.svg" width="49%" alt="VERTERA — Interactive 3D architectural world and concept booking platform." /></a>
-  <a href="https://github.com/kausikhussain/RoyalEnfieldPremium"><img src="./assets/neural-spatial/card-royalenfield.svg" width="49%" alt="Royal Enfield 3D — Procedural Three.js automotive monograph." /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kausikhussain/DriftX"><img src="./assets/neural-spatial/card-driftx.svg" width="49%" alt="DriftX — Editorial streetwear frontend with GSAP Flip and Lenis." /></a>
-  <a href="https://github.com/kausikhussain/DI-UGMT"><img src="./assets/neural-spatial/card-diugmt.svg" width="49%" alt="DI-UGMT — Semi-supervised Wi-Fi indoor localization research repository." /></a>
-</p>
-
-| Supporting Repo | Live / Source | Additional Verified Prototypes |
-| :--- | :--- | :--- |
-| **VERTERA** (3D Architecture · sandbox demo) | [Repo](https://github.com/kausikhussain/VERTERA) · [Live](https://vertera.vercel.app) | **[FreshKart](https://github.com/kausikhussain/FreshKart)** ([Live](https://fresh-kart-zeta.vercel.app)) — Next.js/Express/MongoDB/Socket.io quick-commerce prototype *(simulated payments)* |
-| **RoyalEnfieldPremium** (3D Monograph) | [Repo](https://github.com/kausikhussain/RoyalEnfieldPremium) · [Live](https://re-3d.vercel.app) | **[TechNova-S3](https://github.com/kausikhussain/TechNova-S3)** — Kotlin/Jetpack Compose Android crowd-safety interface |
-| **DriftX** (Motion Frontend) | [Repo](https://github.com/kausikhussain/DriftX) · [Live](https://driftx-phi.vercel.app) | **[VeriomeX-UI](https://github.com/kausikhussain/VeriomeX-UI)** ([Live](https://veriome-x-ui.vercel.app)) — Next.js/Radix UI frontend prototype *(UI only)* |
-| **DI-UGMT** (IEEEtran ML Paper) | [Repo](https://github.com/kausikhussain/DI-UGMT) | **[velofinance](https://github.com/kausikhussain/velofinance)** — Kotlin/Jetpack Compose INR personal finance client |
-
-<br />
-
-<!-- ══════════════════════ 11. ENGINEERING MONITOR ══════════════════════ -->
-
-### Workstation Monitors
-
-<p align="center">
-  <img src="./assets/neural-spatial/render-htop.svg" width="49%" alt="Domain Allocation — qualitative public repository category view." />
-  <img src="./assets/neural-spatial/neural-telemetry.svg" width="49%" alt="Neural Telemetry — verified AI/ML repository categories." />
-</p>
-
-<p align="center">
-  <img src="./assets/neural-spatial/project-monitor.svg" width="49%" alt="Project Monitor — featured verified repositories and deployment status." />
-  <img src="./assets/neural-spatial/engineering-log.svg" width="49%" alt="Engineering Log — chronological milestones 2023–2027." />
-</p>
-
-<br />
-
-<!-- ══════════════════════ 12 & 13. TECHNOLOGY STACK & CAPABILITY MAP ══════════════════════ -->
-
-<a id="tech-stack"></a>
-
-<img src="./assets/neural-spatial/prompt-stack.svg" alt="06 — Capability Matrix & Stack (CORE // TOOLCHAIN)" width="100%" />
-
-<img src="./assets/neural-spatial/capability-map.svg" alt="Capability Map across Spatial Web, AI/ML, Full-Stack, and Data/Infrastructure distinguishing Regularly Used, Project Experience, and Exploring." width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/experiment-queue-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/experiment-queue-light.svg" />
+  <img src="./assets/neural-viewport/experiment-queue-dark.svg" alt="Recent work and experiment log covering VERTERA, RaceCraft, DevDocs AI, DI-UGMT, and Learned Knot." width="100%" />
+</picture>
 
 <br />
 
-| Category | Verified Technologies & Familiarity |
-| :--- | :--- |
-| **AI & Intelligence** | **Regular:** `Python`, `LLM API Integrations` · **Project:** `PyTorch`, `RAG`, `ChromaDB`, `PyMuPDF`, `Gemini API`, `OpenAI API` · **Exploring:** Semi-supervised ML & eval harnesses |
-| **3D & Creative Web** | **Regular:** `Three.js`, `React Three Fiber`, `GSAP`, `Lenis` · **Project:** `Drei`, `WebGL`, `Framer Motion`, `ScrollTrigger`, `.glb` pipelines · **Exploring:** `GLSL` shaders & procedural materials |
-| **Frontend** | **Regular:** `HTML`, `CSS`, `JavaScript`, `TypeScript`, `React`, `Next.js`, `Tailwind CSS` · **Project:** `Vite`, `Zustand`, `TanStack Query`, `Radix UI`, `Recharts` |
-| **Backend & Systems** | **Regular:** `Node.js`, `Express`, `REST APIs` · **Project:** `FastAPI`, `Java`, `Spring Boot`, `Socket.io`, `Kotlin`, `C++`, `JWT` |
-| **Data & Infrastructure** | **Regular:** `Git`, `GitHub Actions`, `Vercel` · **Project:** `PostgreSQL`, `MongoDB`, `SQLite`, `SQLAlchemy`, `Docker Compose`, `Hardhat` · **Exploring:** `Redis` & CI pipelines |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/stack-overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/stack-overview-light.svg" />
+  <img src="./assets/neural-viewport/stack-overview-dark.svg" alt="Technical stack grouped into 3D & Motion, Machine Learning, and secondary Product Engineering." width="100%" />
+</picture>
+
+- **3D & Motion:** `Three.js`, `React Three Fiber`, `WebGL`, `GLSL` *(exploring)*, `GSAP`, `ScrollTrigger`, `Lenis`, `Blender` *(asset workflow)*
+- **Machine Learning:** `Python`, `NumPy`, `PyTorch`, `scikit-learn`, `embeddings & retrieval (RAG / ChromaDB)` — *verified across DI-UGMT, DevDocs AI, Victus, and Learned Knot*
+- **Product Engineering (supporting):** `TypeScript`, `React`, `Next.js`, `FastAPI`, `Node.js`, `PostgreSQL / MongoDB / SQLite`, `Vercel / Docker Compose`
+
+---
+
+## 07 · Engineering Practice & Learned Knot
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/engineering-practice-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/engineering-practice-light.svg" />
+  <img src="./assets/neural-viewport/engineering-practice-dark.svg" alt="Graphics trade-off (deferred WebGL + merged geometry) and ML evaluation choice (unseen halfway-angle RMSE cross-checked in pure Python)." width="100%" />
+</picture>
 
 <br />
 
-<!-- ══════════════════════ 14. ENGINEERING PRINCIPLES ══════════════════════ -->
+<details open>
+  <summary><strong>Learned Knot — Reproducible Trefoil Network (2 → 32 → 32 → 3 · seed 42 · Val RMSE 0.00280)</strong></summary>
 
-<img src="./assets/neural-spatial/engineering-principles.svg" alt="Five Engineering Principles: Spatial thinking, Intelligence with purpose, Performance-aware design, Engineering clarity, and Craft in every interaction." width="100%" />
+  <br />
 
-<br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/learned-knot-strip-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/learned-knot-strip-light.svg" />
+    <img src="./assets/neural-viewport/learned-knot-strip-dark.svg" alt="Four real training checkpoints at epochs 0, 80, 320, and 2400 showing unseen halfway-angle RMSE dropping from 1.41716 to 0.00280." width="100%" />
+  </picture>
 
-<!-- ══════════════════════ 15. MILESTONES & RECOGNITION ══════════════════════ -->
+  <ul>
+    <li><strong>What the model learned:</strong> Continuous centerline mapping <code>(cos t, sin t) → (sin t + 2 sin 2t, cos t − 2 cos 2t, −1.12 sin 3t)</code> from 128 uniform training samples (<code>1,251</code> parameters, <code>tanh</code> hidden layers).</li>
+    <li><strong>What the renderer created:</strong> Parallel-transported cross-section rings, perspective projection, depth sorting, directional shading, and the cyan → violet → coral palette.</li>
+    <li><strong>Verified sources:</strong> <a href="./experiments/learned-knot/train.py">train.py</a> · <a href="./experiments/learned-knot/verify.py">verify.py</a> · <a href="./experiments/learned-knot/weights.json">weights.json</a> · <a href="./experiments/learned-knot/results.json">results.json</a> · <a href="./experiments/learned-knot/viewer.html">viewer.html</a> <em>(interactive drag/keyboard/checkpoint viewer runs locally; GitHub README renders pre-computed artwork only)</em>.</li>
+  </ul>
 
-### Milestones & Recognition
+  <pre><code>python experiments/learned-knot/train.py    # Deterministic retrain (seed 42)
+python experiments/learned-knot/verify.py   # Pure-Python RMSE cross-check (128 unseen midpoints)
+python -m http.server 4173                  # Open /experiments/learned-knot/viewer.html</code></pre>
 
-| Milestone | Details | Period |
-| :--- | :--- | :--- |
-| **Smart India Hackathon 2025 — National Finalist** | Reached the national finals as part of the team behind **JanSehat**, a multilingual AI-assisted telemedicine platform. | 2025 |
-| **B.Tech Computer Science & Engineering** | Silicon Institute of Technology, Sambalpur — focusing on software systems, AI/ML, and interactive 3D web engineering. | 2023–2027 |
+</details>
 
-<br />
-
-<!-- ══════════════════════ 16. GITHUB ACTIVITY (AUTOMATED ANALYTICS) ══════════════════════ -->
+---
 
 <a id="activity"></a>
 
-<img src="./assets/neural-spatial/prompt-activity.svg" alt="07 — Engineering Telemetry & Activity (METRICS // AUTOMATED)" width="100%" />
+## 08 · Automated GitHub Activity
 
-<sub>Generated by the custom Python analytics pipeline in <a href="./scripts/"><code>scripts/</code></a> and scheduled via <a href="./.github/workflows/profile-analytics.yml"><code>.github/workflows/profile-analytics.yml</code></a> (12-hour cadence → dedicated <code>output-analytics</code> branch, safe cache fallback on error). Every panel labels its exact scope and data window.</sub>
-
-<br /><br />
-
-<img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/streak-summary.svg" alt="Real 365-day contribution summary, current streak, longest streak, and active days for kausikhussain." width="100%" />
-
-<br />
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/profile-summary.svg" width="49%" alt="Public GitHub profile metrics summary for kausikhussain." />
-  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/languages-repo.svg" width="49%" alt="Primary language distribution across original public repositories." />
-</p>
-
-<img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/activity-weekly.svg" width="100%" alt="52-week contribution cadence chart generated from real GitHub contribution data." />
-
-<br />
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/languages-commit.svg" width="49%" alt="Live GraphQL commit language share for kausikhussain over the last 365 days." />
-  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/commit-hours.svg" width="49%" alt="Recent public push-event commit hours in IST (UTC+5:30)." />
-</p>
-
-<br />
-
-<!-- ══════════════════════ 17. 3D CONTRIBUTION VISUALISATION & SNAKE ══════════════════════ -->
-
-### Spatial Contribution Field & Snake Animation
+Real public and GraphQL-scoped telemetry for `@kausikhussain`, refreshed via [.github/workflows/neural-viewport-stats.yml](./.github/workflows/neural-viewport-stats.yml) (12-hour schedule + manual dispatch → dedicated `output-nv` branch, preserving the last valid output on failure).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/contribution-3d-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/contribution-3d-light.svg" />
-  <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output-analytics/contribution-3d-dark.svg" alt="3D isometric contribution field extruded from real 365-day GitHub contribution counts for kausikhussain." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/activity/landscape-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/activity/landscape-3d-light.svg" />
+  <img src="./assets/neural-viewport/activity/landscape-3d-dark.svg" alt="3D isometric contribution landscape from Dec 21, 2025 to Dec 21, 2026 (1,391 contributions)." width="100%" />
 </picture>
-
-<br /><br />
-
-<a href="https://github.com/kausikhussain">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/kausikhussain/kausikhussain/output/github-contribution-grid-snake-dark.svg" alt="Live GitHub contribution grid snake animation generated by .github/workflows/snake.yml on the output branch." width="100%" />
-  </picture>
-</a>
-
-<br /><br />
-
-<!-- ══════════════════════ 18. LEETCODE / PROBLEM SOLVING ══════════════════════ -->
-
-### Algorithmic Problem Solving — LeetCode
-
-<div align="center">
-  <a href="https://leetcode.com/u/Kausik_05/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Kausik_05?theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Kausik_05?theme=light" />
-      <img src="https://leetcard.jacoblin.cool/Kausik_05?theme=dark" alt="Live LeetCode stats card for Kausik_05 — if unavailable, visit leetcode.com/u/Kausik_05/" width="480" />
-    </picture>
-  </a>
-  <br />
-  <sub>Live external card (not hardcoded). Fallback profile link: <a href="https://leetcode.com/u/Kausik_05/">leetcode.com/u/Kausik_05</a>.</sub>
-</div>
 
 <br />
 
-<!-- ══════════════════════ 19. ACTIVE EXPLORATIONS ══════════════════════ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/activity/trace-animated-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/activity/trace-animated-light.svg" />
+  <img src="./assets/neural-viewport/activity/trace-animated-dark.svg" alt="Animated coral trace traveling across real active contribution days over the past year." width="100%" />
+</picture>
 
-<img src="./assets/neural-spatial/active-research.svg" alt="Active Explorations across AI × 3D Interfaces, Verifiable RAG, Distributed AI, WebGL Pipelines, and Domain-Shift ML." width="100%" />
+<details>
+  <summary><strong>Expand Detailed Analytics (6 Panels · Streaks · 52-Week Chart)</strong></summary>
 
-<br /><br />
+  <br />
 
-<!-- ══════════════════════ 20 & 21. CONTACT & SIGNATURE FOOTER ══════════════════════ -->
+  <img src="./assets/neural-viewport/activity/streak-summary.svg" width="100%" alt="Streak summary: 1,391 contributions in last 365 days, 31-day current streak, 31-day longest streak." />
+
+  <table width="100%">
+    <tr>
+      <td width="50%" valign="top"><img src="./assets/neural-viewport/activity/panel-01-contributions.svg" width="100%" alt="Contributions and active days (GraphQL 365-day window)." /></td>
+      <td width="50%" valign="top"><img src="./assets/neural-viewport/activity/panel-02-code-bytes.svg" width="100%" alt="Code share by language in bytes across original public repositories." /></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><img src="./assets/neural-viewport/activity/panel-03-repo-langs.svg" width="100%" alt="Original public repositories by primary language (forks excluded)." /></td>
+      <td width="50%" valign="top"><img src="./assets/neural-viewport/activity/panel-04-commit-langs.svg" width="100%" alt="Recent commit distribution by language over the last 365 days (GraphQL)." /></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><img src="./assets/neural-viewport/activity/panel-05-public-activity.svg" width="100%" alt="Public engineering activity: repos, stars, PRs, issues, followers." /></td>
+      <td width="50%" valign="top"><img src="./assets/neural-viewport/activity/panel-06-commit-hours.svg" width="100%" alt="Commit hours in Asia/Kolkata (IST, UTC+5:30) from recent public push events." /></td>
+    </tr>
+  </table>
+
+  <img src="./assets/neural-viewport/activity/weekly-52.svg" width="100%" alt="Last 52 complete weeks contribution chart." />
+
+  <sub>Scopes: Contributions, streaks, and commit-by-language use the 365-day GraphQL window. Repo language counts and byte shares exclude forks. Commit hours reflect the sampled recent public PushEvent window in <code>Asia/Kolkata</code>.</sub>
+
+</details>
+
+---
 
 <a id="contact"></a>
 
-<img src="./assets/neural-spatial/prompt-contact.svg" alt="08 — Establish Connection (LINK // CONTACT)" width="100%" />
+## 09 · Contact & Closing
 
-<div align="center">
+Interested in collaborating on **3D interfaces**, **scientific visualization**, or **applied ML**? Reach out directly:
 
-  <a href="https://kausikhussain-portfolio.vercel.app/">
-    <img src="./assets/neural-spatial/footer.svg" alt="Let's build the next experience. Spatial interfaces. Intelligent systems. Thoughtful engineering. RENDER / INFER / ENGINEER." width="100%" />
-  </a>
+<p align="center">
+  <a href="https://kausikhussain-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/skkausik/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:kausik1027@gmail.com"><strong>kausik1027@gmail.com</strong></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/Kausik_05/"><strong>LeetCode</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/kausikhussain?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-  <br /><br />
-
-  <a href="https://kausikhussain-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/kausikhussain">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/kausikhussain">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/Kausik_05/">LeetCode</a> &nbsp;·&nbsp;
-  <a href="mailto:kausik1027@gmail.com">kausik1027@gmail.com</a>
-
-  <br /><br />
-
-  <sub>
-    Ecosystem docs: <a href="./assets/neural-spatial/ASSET_INVENTORY.md"><code>ASSET_INVENTORY.md</code></a> ·
-    <a href="./.github/workflows/profile-analytics.yml"><code>profile-analytics.yml</code></a> ·
-    <a href="./.github/workflows/snake.yml"><code>snake.yml</code></a> ·
-    <a href="./.github/workflows/validate-profile.yml"><code>validate-profile.yml</code></a>
-  </sub>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-viewport/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-viewport/footer-light.svg" />
+  <img src="./assets/neural-viewport/footer-dark.svg" alt="Converging trefoil strands around the KH monogram. Kausik Hussain — Neural Viewport." width="100%" />
+</picture>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 178" width="1200" height="178" role="img" aria-labelledby="experiment-queue-dark-t experiment-queue-dark-d">
+  <title id="experiment-queue-dark-t">Recent Work &amp; Experiment Log</title>
+  <desc id="experiment-queue-dark-d">Honest log of recent verified repositories and experiments.</desc>
+  <defs>
+
+  </defs>
+<rect x="0.75" y="0.75" width="1198.5" height="176.5" rx="14" fill="#151A29" stroke="#26304A"/>
+  <text x="28" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#62D9FF" letter-spacing="1.5">RECENT WORK &amp; EXPERIMENT LOG</text>
+  <text x="1172" y="32" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#7C87A2" text-anchor="end">NO FAKE GPU / TRAINING METRICS</text>
+  <line x1="28" y1="44" x2="1172" y2="44" stroke="#1C2438"/>
+  <text x="28" y="72" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#62D9FF">SPATIAL</text>
+  <text x="150" y="72" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#F4F6FF">VERTERA &amp; RaceCraft 3D Web Studies</text>
+  <text x="690" y="72" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#AEB8CE">Three.js · R3F · GSAP</text>
+  <text x="1172" y="72" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#7C87A2" text-anchor="end">Dec 2026</text>
+  <text x="28" y="100" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#AB96FF">APPLIED AI</text>
+  <text x="150" y="100" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#F4F6FF">DevDocs AI Grounded RAG Evaluation</text>
+  <text x="690" y="100" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#AEB8CE">ChromaDB · PyMuPDF · pytest</text>
+  <text x="1172" y="100" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#7C87A2" text-anchor="end">Nov 2026</text>
+  <text x="28" y="128" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#FF885F">RESEARCH</text>
+  <text x="150" y="128" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#F4F6FF">DI-UGMT Indoor Localization Manuscript</text>
+  <text x="690" y="128" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#AEB8CE">Python · Semi-Supervised ML</text>
+  <text x="1172" y="128" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#7C87A2" text-anchor="end">Oct 2026</text>
+  <text x="28" y="156" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#62D9FF">EXPERIMENT</text>
+  <text x="150" y="156" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#F4F6FF">Learned Knot Coordinate MLP Viewer</text>
+  <text x="690" y="156" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#AEB8CE">2→32→32→3 tanh · seed 42</text>
+  <text x="1172" y="156" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#7C87A2" text-anchor="end">Dec 2026</text>
+</svg>
