@@ -33,7 +33,7 @@
     <rect x="16" y="18" width="77.6" height="20" rx="10" fill="#161D31" stroke="#5A8BFF" stroke-opacity="0.6" stroke-width="0.9"/>
     <text x="54.8" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#5A8BFF" text-anchor="middle">BUILDING</text>
     <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">Verifiable RAG</text>
-    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Page citations, &amp; eval</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">Page citations &amp; eval</text>
     <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">isolation harnesses</text>
   </g>
   <g transform="translate(491.2,52)">
@@ -49,8 +49,8 @@
     <rect x="16" y="18" width="77.6" height="20" rx="10" fill="#161D31" stroke="#A7F3D0" stroke-opacity="0.6" stroke-width="0.9"/>
     <text x="54.8" y="31.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#A7F3D0" text-anchor="middle">BUILDING</text>
     <text x="16" y="70" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F7FF">WebGL Pipelines</text>
-    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">GLSL shaders, .glb &amp;</text>
-    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">budgets fallbacks</text>
+    <text x="16" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">GLSL shaders, .glb</text>
+    <text x="16" y="114" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.2" fill="#8796B7">asset budgets &amp; fallbacks</text>
   </g>
   <g transform="translate(950.4,52)">
     <rect width="217.6" height="138" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>

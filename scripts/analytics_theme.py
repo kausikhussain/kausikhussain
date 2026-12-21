@@ -11,21 +11,22 @@ FONT_BODY = "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, 
 FONT_MONO = "'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
 PALETTE = {
-    "bg0": "#080D18",
-    "bg1": "#10182A",
-    "bg2": "#161D31",
+    "bg0": "#070B14",
+    "bg1": "#0B1220",
+    "bg2": "#111B30",
+    "bg3": "#17233B",
     "border": "#22304D",
     "border_soft": "#19243C",
     "grid": "#1B2844",
-    "fg0": "#F4F7FF",
+    "fg0": "#F2F6FF",
     "fg1": "#CBD5E1",
-    "fg2": "#8796B7",
-    "fg3": "#5B6B8E",
-    "cyan": "#62E6FF",
-    "blue": "#5A8BFF",
-    "violet": "#9A7BFF",
-    "lilac": "#C4B5FD",
-    "mint": "#A7F3D0",
+    "fg2": "#93A2BF",
+    "fg3": "#586982",
+    "cyan": "#61E7FF",
+    "blue": "#5B8DFF",
+    "violet": "#9B83FF",
+    "lilac": "#C8B7FF",
+    "mint": "#9EF0D0",
 }
 
 LIGHT_PALETTE = {
@@ -66,7 +67,7 @@ CACHE_PATH = os.path.join(DATA_DIR, "github_stats.json")
 
 
 def load_stats() -> Dict[str, Any]:
-    with open(CACHE_PATH, encoding="utf-8") as f:
+    with open(CACHE_PATH, encoding="utf-8-sig") as f:
         return json.load(f)
 
 

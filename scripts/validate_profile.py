@@ -93,6 +93,18 @@ def main() -> int:
         if a not in valid_slugs:
             errors.append(f"README.md: broken internal anchor '#{a}'")
 
+    # Validate all workflow YAML files
+    try:
+        import yaml
+        wf_dir = os.path.join(REPO, ".github", "workflows")
+        for fn in sorted(os.listdir(wf_dir)):
+            if fn.endswith((".yml", ".yaml")):
+                yaml.safe_load(open(os.path.join(wf_dir, fn), encoding="utf-8"))
+    except ImportError:
+        warnings.append("PyYAML not installed; skipped workflow YAML check")
+    except Exception as exc:
+        errors.append(f"Workflow YAML error: {exc}")
+
     print(f"Validated {svg_count} SVGs | {len(local_refs)} local refs | {len(anchors)} internal anchors")
     for w in warnings:
         print(f"  [WARN] {w}")

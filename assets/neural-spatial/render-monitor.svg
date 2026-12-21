@@ -151,18 +151,24 @@
   </g>
   <rect x="906" y="50" width="270" height="196" rx="10" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
   <text x="922" y="72" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#9A7BFF" letter-spacing="1.3">3D REPOSITORIES</text>
-  <rect x="922" y="86" width="238" height="28" rx="6" fill="#161D31" stroke="#1A2540" stroke-width="0.8"/>
-  <text x="932" y="103" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF">VERON</text>
-  <text x="1150" y="103" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#8796B7" text-anchor="end">R3F · Three.js · GSAP</text>
-  <rect x="922" y="122" width="238" height="28" rx="6" fill="#161D31" stroke="#1A2540" stroke-width="0.8"/>
-  <text x="932" y="139" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#5A8BFF">VERTERA</text>
-  <text x="1150" y="139" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#8796B7" text-anchor="end">R3F · CameraRig · GLB</text>
-  <rect x="922" y="158" width="238" height="28" rx="6" fill="#161D31" stroke="#1A2540" stroke-width="0.8"/>
-  <text x="932" y="175" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#C4B5FD">RoyalEnfield</text>
-  <text x="1150" y="175" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#8796B7" text-anchor="end">Procedural · Idle WebGL</text>
-  <rect x="922" y="194" width="238" height="28" rx="6" fill="#161D31" stroke="#1A2540" stroke-width="0.8"/>
-  <text x="932" y="211" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#A7F3D0">DriftX</text>
-  <text x="1150" y="211" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" fill="#8796B7" text-anchor="end">GSAP Flip · Lenis</text>
+    <rect x="922" y="82" width="238" height="22" rx="5" fill="#17233B" stroke="#1E2C47" stroke-width="0.75"/>
+  <text x="932" y="96.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#61E7FF">VERON</text>
+  <text x="1150" y="96.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#93A2BF" text-anchor="end">R3F · Three.js · GSAP</text>
+  <rect x="922" y="108" width="238" height="22" rx="5" fill="#17233B" stroke="#1E2C47" stroke-width="0.75"/>
+  <text x="932" y="122.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#5B8DFF">VERTERA</text>
+  <text x="1150" y="122.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#93A2BF" text-anchor="end">R3F · CameraRig · GLB</text>
+  <rect x="922" y="134" width="238" height="22" rx="5" fill="#17233B" stroke="#1E2C47" stroke-width="0.75"/>
+  <text x="932" y="148.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#61E7FF">Ecliptara</text>
+  <text x="1150" y="148.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#93A2BF" text-anchor="end">Three.js r164 · SGP4</text>
+  <rect x="922" y="160" width="238" height="22" rx="5" fill="#17233B" stroke="#1E2C47" stroke-width="0.75"/>
+  <text x="932" y="174.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#9EF0D0">RaceCraft</text>
+  <text x="1150" y="174.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#93A2BF" text-anchor="end">Next.js 16 · E2E</text>
+  <rect x="922" y="186" width="238" height="22" rx="5" fill="#17233B" stroke="#1E2C47" stroke-width="0.75"/>
+  <text x="932" y="200.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#C8B7FF">RoyalEnfield</text>
+  <text x="1150" y="200.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#93A2BF" text-anchor="end">Procedural · Idle WebGL</text>
+  <rect x="922" y="212" width="238" height="22" rx="5" fill="#17233B" stroke="#1E2C47" stroke-width="0.75"/>
+  <text x="932" y="226.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#9B83FF">DriftX</text>
+  <text x="1150" y="226.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#93A2BF" text-anchor="end">GSAP Flip · Lenis</text>
   <rect x="24" y="266" width="148" height="42" rx="8" fill="#0D1525" stroke="#22304D" stroke-width="1"/>
   <text x="98.0" y="283" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#62E6FF" text-anchor="middle">01</text>
   <text x="98.0" y="298" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#F4F7FF" text-anchor="middle" letter-spacing="0.8">CAMERA</text>

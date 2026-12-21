@@ -19,8 +19,8 @@ jobs:
         with:
           github_user_name: kausikhussain
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#A855F7&color_dots=#EBEDF0,#9BE9A8,#40C463,#30A14E,#216E39
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#A855F7&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+            dist/github-contribution-grid-snake.svg?color_snake=#6D28D9&color_dots=#E4ECF7,#93C5FD,#5B8DFF,#61E7FF,#9B83FF
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#9EF0D0&color_dots=#111B30,#1E4468,#3B66C9,#61E7FF,#9B83FF
 
       - uses: crazy-max/ghaction-github-pages@v3
         with:

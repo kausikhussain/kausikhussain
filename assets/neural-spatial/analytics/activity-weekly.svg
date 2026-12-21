@@ -3,84 +3,84 @@
   <desc id="activity-weekly-d">52-week contribution cadence derived from real GitHub contribution counts.</desc>
   <defs>
     <linearGradient id="ag-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080D18"/><stop offset="100%" stop-color="#10182A"/>
+      <stop offset="0%" stop-color="#070B14"/><stop offset="100%" stop-color="#0B1220"/>
     </linearGradient>
     <linearGradient id="ag-area" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#62E6FF" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#62E6FF" stop-opacity="0.02"/>
+      <stop offset="0%" stop-color="#61E7FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#61E7FF" stop-opacity="0.02"/>
     </linearGradient>
     <linearGradient id="ag-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9A7BFF"/>
-      <stop offset="50%" stop-color="#5A8BFF"/>
-      <stop offset="100%" stop-color="#62E6FF"/>
+      <stop offset="0%" stop-color="#9B83FF"/>
+      <stop offset="50%" stop-color="#5B8DFF"/>
+      <stop offset="100%" stop-color="#61E7FF"/>
     </linearGradient>
     <clipPath id="ag-clip"><rect width="1200" height="236" rx="14"/></clipPath>
   </defs>
 <g clip-path="url(#ag-clip)">
   <rect width="1200" height="236" fill="url(#ag-bg)"/>
-  <text x="28" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#62E6FF" letter-spacing="1.6">WEEKLY CONTRIBUTION CADENCE // 52 WEEKS</text>
-  <text x="1172" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#8796B7" text-anchor="end">PEAK: 107 / wk  &#183;  AVG: 26.8 / wk</text>
+  <text x="28" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#61E7FF" letter-spacing="1.6">WEEKLY CONTRIBUTION CADENCE // 52 WEEKS</text>
+  <text x="1172" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#93A2BF" text-anchor="end">PEAK: 107 / wk  &#183;  AVG: 26.8 / wk</text>
   <line x1="54" y1="194.0" x2="1166" y2="194.0" stroke="#1B2844" stroke-width="0.8" stroke-dasharray=""/>
-  <text x="44" y="197.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">0</text>
+  <text x="44" y="197.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982" text-anchor="end">0</text>
   <line x1="54" y1="127.0" x2="1166" y2="127.0" stroke="#1B2844" stroke-width="0.8" stroke-dasharray="2,4"/>
-  <text x="44" y="130.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">54</text>
+  <text x="44" y="130.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982" text-anchor="end">54</text>
   <line x1="54" y1="60.0" x2="1166" y2="60.0" stroke="#1B2844" stroke-width="0.8" stroke-dasharray="2,4"/>
-  <text x="44" y="63.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#5B6B8E" text-anchor="end">107</text>
-  <rect x="113.4" y="191.5" width="12.0" height="2.5" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="157.0" y="187.7" width="12.0" height="6.3" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="178.8" y="182.7" width="12.0" height="11.3" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="200.6" y="185.2" width="12.0" height="8.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="244.2" y="174.0" width="12.0" height="20.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="266.1" y="158.9" width="12.0" height="35.1" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="287.9" y="177.7" width="12.0" height="16.3" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="309.7" y="135.1" width="12.0" height="58.9" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="331.5" y="118.9" width="12.0" height="75.1" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="353.3" y="121.4" width="12.0" height="72.6" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="375.1" y="82.5" width="12.0" height="111.5" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="396.9" y="153.9" width="12.0" height="40.1" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="418.7" y="102.6" width="12.0" height="91.4" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="440.5" y="162.7" width="12.0" height="31.3" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="462.3" y="153.9" width="12.0" height="40.1" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="484.1" y="152.7" width="12.0" height="41.3" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="505.9" y="137.6" width="12.0" height="56.4" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="527.7" y="157.7" width="12.0" height="36.3" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="549.5" y="175.2" width="12.0" height="18.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="571.3" y="175.2" width="12.0" height="18.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="593.1" y="122.6" width="12.0" height="71.4" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="614.9" y="157.7" width="12.0" height="36.3" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="636.7" y="135.1" width="12.0" height="58.9" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="658.5" y="131.4" width="12.0" height="62.6" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="680.3" y="180.2" width="12.0" height="13.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="702.1" y="60.0" width="12.0" height="134.0" rx="2" fill="#A7F3D0" fill-opacity="0.78"/>
-  <rect x="723.9" y="174.0" width="12.0" height="20.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="745.7" y="160.2" width="12.0" height="33.8" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="767.5" y="142.7" width="12.0" height="51.3" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="789.3" y="137.6" width="12.0" height="56.4" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="811.1" y="132.6" width="12.0" height="61.4" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="833.0" y="184.0" width="12.0" height="10.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="876.6" y="174.0" width="12.0" height="20.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="898.4" y="180.2" width="12.0" height="13.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="920.2" y="169.0" width="12.0" height="25.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="942.0" y="155.2" width="12.0" height="38.8" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="963.8" y="180.2" width="12.0" height="13.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="985.6" y="161.4" width="12.0" height="32.6" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1007.4" y="163.9" width="12.0" height="30.1" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1029.2" y="169.0" width="12.0" height="25.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1051.0" y="169.0" width="12.0" height="25.0" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1072.8" y="171.5" width="12.0" height="22.5" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1094.6" y="156.4" width="12.0" height="37.6" rx="2" fill="#62E6FF" fill-opacity="0.3"/>
-  <rect x="1116.4" y="170.2" width="12.0" height="23.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1138.2" y="165.2" width="12.0" height="28.8" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
-  <rect x="1160.0" y="191.5" width="12.0" height="2.5" rx="2" fill="#5A8BFF" fill-opacity="0.3"/>
+  <text x="44" y="63.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982" text-anchor="end">107</text>
+  <rect x="113.4" y="191.5" width="12.0" height="2.5" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="157.0" y="187.7" width="12.0" height="6.3" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="178.8" y="182.7" width="12.0" height="11.3" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="200.6" y="185.2" width="12.0" height="8.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="244.2" y="174.0" width="12.0" height="20.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="266.1" y="158.9" width="12.0" height="35.1" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="287.9" y="177.7" width="12.0" height="16.3" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="309.7" y="135.1" width="12.0" height="58.9" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="331.5" y="118.9" width="12.0" height="75.1" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="353.3" y="121.4" width="12.0" height="72.6" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="375.1" y="82.5" width="12.0" height="111.5" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="396.9" y="153.9" width="12.0" height="40.1" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="418.7" y="102.6" width="12.0" height="91.4" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="440.5" y="162.7" width="12.0" height="31.3" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="462.3" y="153.9" width="12.0" height="40.1" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="484.1" y="152.7" width="12.0" height="41.3" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="505.9" y="137.6" width="12.0" height="56.4" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="527.7" y="157.7" width="12.0" height="36.3" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="549.5" y="175.2" width="12.0" height="18.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="571.3" y="175.2" width="12.0" height="18.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="593.1" y="122.6" width="12.0" height="71.4" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="614.9" y="157.7" width="12.0" height="36.3" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="636.7" y="135.1" width="12.0" height="58.9" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="658.5" y="131.4" width="12.0" height="62.6" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="680.3" y="180.2" width="12.0" height="13.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="702.1" y="60.0" width="12.0" height="134.0" rx="2" fill="#9EF0D0" fill-opacity="0.78"/>
+  <rect x="723.9" y="174.0" width="12.0" height="20.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="745.7" y="160.2" width="12.0" height="33.8" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="767.5" y="142.7" width="12.0" height="51.3" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="789.3" y="137.6" width="12.0" height="56.4" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="811.1" y="132.6" width="12.0" height="61.4" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="833.0" y="184.0" width="12.0" height="10.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="876.6" y="174.0" width="12.0" height="20.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="898.4" y="180.2" width="12.0" height="13.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="920.2" y="169.0" width="12.0" height="25.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="942.0" y="155.2" width="12.0" height="38.8" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="963.8" y="180.2" width="12.0" height="13.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="985.6" y="161.4" width="12.0" height="32.6" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1007.4" y="163.9" width="12.0" height="30.1" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1029.2" y="169.0" width="12.0" height="25.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1051.0" y="169.0" width="12.0" height="25.0" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1072.8" y="171.5" width="12.0" height="22.5" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1094.6" y="156.4" width="12.0" height="37.6" rx="2" fill="#61E7FF" fill-opacity="0.3"/>
+  <rect x="1116.4" y="170.2" width="12.0" height="23.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1138.2" y="165.2" width="12.0" height="28.8" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
+  <rect x="1160.0" y="191.5" width="12.0" height="2.5" rx="2" fill="#5B8DFF" fill-opacity="0.3"/>
   <polygon points="54.0,194.0 54.0,194.0 75.8,194.0 97.6,194.0 119.4,191.5 141.2,194.0 163.0,187.7 184.8,182.7 206.6,185.2 228.4,194.0 250.2,174.0 272.0,158.9 293.8,177.7 315.6,135.1 337.5,118.9 359.3,121.4 381.1,82.5 402.9,153.9 424.7,102.6 446.5,162.7 468.3,153.9 490.1,152.7 511.9,137.6 533.7,157.7 555.5,175.2 577.3,175.2 599.1,122.6 620.9,157.7 642.7,135.1 664.5,131.4 686.3,180.2 708.1,60.0 729.9,174.0 751.7,160.2 773.5,142.7 795.3,137.6 817.1,132.6 838.9,184.0 860.7,194.0 882.5,174.0 904.4,180.2 926.2,169.0 948.0,155.2 969.8,180.2 991.6,161.4 1013.4,163.9 1035.2,169.0 1057.0,169.0 1078.8,171.5 1100.6,156.4 1122.4,170.2 1144.2,165.2 1166.0,191.5 1166.0,194.0" fill="url(#ag-area)"/>
   <polyline points="54.0,194.0 75.8,194.0 97.6,194.0 119.4,191.5 141.2,194.0 163.0,187.7 184.8,182.7 206.6,185.2 228.4,194.0 250.2,174.0 272.0,158.9 293.8,177.7 315.6,135.1 337.5,118.9 359.3,121.4 381.1,82.5 402.9,153.9 424.7,102.6 446.5,162.7 468.3,153.9 490.1,152.7 511.9,137.6 533.7,157.7 555.5,175.2 577.3,175.2 599.1,122.6 620.9,157.7 642.7,135.1 664.5,131.4 686.3,180.2 708.1,60.0 729.9,174.0 751.7,160.2 773.5,142.7 795.3,137.6 817.1,132.6 838.9,184.0 860.7,194.0 882.5,174.0 904.4,180.2 926.2,169.0 948.0,155.2 969.8,180.2 991.6,161.4 1013.4,163.9 1035.2,169.0 1057.0,169.0 1078.8,171.5 1100.6,156.4 1122.4,170.2 1144.2,165.2 1166.0,191.5" fill="none" stroke="url(#ag-stroke)" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="708.1" cy="60.0" r="4.5" fill="#080D18" stroke="#A7F3D0" stroke-width="1.8"/>
-  <text x="708.1" y="52.0" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#A7F3D0" text-anchor="middle">107 (Jul 27, 2026)</text>
-  <text x="54.0" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="start">2025-12-29</text>
-  <text x="337.5" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="middle">2026-03-30</text>
-  <text x="620.9" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="middle">2026-06-29</text>
-  <text x="904.4" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="middle">2026-09-28</text>
-  <text x="1166.0" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#5B6B8E" text-anchor="end">2026-12-21</text>
+  <circle cx="708.1" cy="60.0" r="4.5" fill="#070B14" stroke="#9EF0D0" stroke-width="1.8"/>
+  <text x="708.1" y="52.0" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="600" fill="#9EF0D0" text-anchor="middle">107 (Jul 27, 2026)</text>
+  <text x="54.0" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="start">2025-12-29</text>
+  <text x="337.5" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="middle">2026-03-30</text>
+  <text x="620.9" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="middle">2026-06-29</text>
+  <text x="904.4" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="middle">2026-09-28</text>
+  <text x="1166.0" y="220" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="end">2026-12-21</text>
 </g>
 <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
 </svg>
