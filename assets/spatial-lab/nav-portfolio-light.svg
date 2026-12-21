@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 38" width="152" height="38" role="img" aria-labelledby="nav-portfolio-light-title nav-portfolio-light-desc">
+  <title id="nav-portfolio-light-title">Portfolio</title>
+  <desc id="nav-portfolio-light-desc">Navigation link to Portfolio</desc>
+  <defs>
+    <linearGradient id="np-bg-portfolio-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECF2FA"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="150.5" height="36.5" rx="9" fill="url(#np-bg-portfolio-light)" stroke="#D1DCEB" stroke-width="1.1"/>
+  <g transform="translate(15, 11)">
+    <polygon points="8,1.5 14,5 14,11 8,14.5 2,11 2,5" fill="none" stroke="#0284C7" stroke-width="1.35" stroke-linejoin="round"/><path d="M8 8 L14 5 M8 8 L2 5 M8 8 L8 14.5" stroke="#0284C7" stroke-width="1.2" fill="none"/>
+  </g>
+  <text x="41" y="23.5" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0B1325">Portfolio</text>
+  <path d="M 130 22 L 138 14 M 132 14 L 138 14 L 138 20" fill="none" stroke="#7C8CA8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
