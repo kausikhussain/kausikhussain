@@ -83,12 +83,14 @@ jobs:
           print(f"Validated {len(svgs)} generated analytics SVGs.")
           PY
 
+      - name: Clean nested git metadata before publishing
+        run: rm -rf dist-analytics/.git
+
       - name: Publish to dedicated output-analytics branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output-analytics
           build_dir: dist-analytics
-          keep_history: false
           commit_message: "chore(analytics): refresh live GitHub telemetry SVGs"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
