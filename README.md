@@ -1,37 +1,32 @@
 <div align="center">
 
-  <!-- 01. HERO / BOOT SEQUENCE -->
+  <!-- 01. HERO / SPATIAL INTERFACE -->
   <a href="https://kausikhussain-portfolio.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/hero-light.svg" />
-      <img src="./assets/neural-spatial/hero-dark.svg" alt="Kausik Hussain — Neural × Spatial Engineering workstation banner featuring a perspective-projected geodesic icosphere and neural constellation." width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/hero-light.svg" />
+      <img src="./assets/profile-hero/hero-dark.svg" alt="SK Kausik Hussain — Neural × Spatial Engineering banner with Render Engine / 01, Neural Core / 02, Interaction Layer / 03, and a depth-sorted geodesic-F2 polyhedron with nested dual tensor core and 18-node neural constellation." width="100%" />
     </picture>
   </a>
 
   <br /><br />
 
-  <!-- 02. WORKSTATION NAVIGATION SYSTEM (8 TABS) -->
-  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-about-light.svg" /><img src="./assets/neural-spatial/nav-about-dark.svg" alt="About" width="102" /></picture></a>&nbsp;<a href="#spatial-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-spatial-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-spatial-light.svg" /><img src="./assets/neural-spatial/nav-spatial-dark.svg" alt="Spatial Engine" width="102" /></picture></a>&nbsp;<a href="#neural-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-neural-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-neural-light.svg" /><img src="./assets/neural-spatial/nav-neural-dark.svg" alt="Neural Engine" width="102" /></picture></a>&nbsp;<a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-projects-light.svg" /><img src="./assets/neural-spatial/nav-projects-dark.svg" alt="Projects" width="102" /></picture></a>&nbsp;<a href="#systems"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-systems-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-systems-light.svg" /><img src="./assets/neural-spatial/nav-systems-dark.svg" alt="Systems" width="102" /></picture></a>&nbsp;<a href="#tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-stack-light.svg" /><img src="./assets/neural-spatial/nav-stack-dark.svg" alt="Tech Stack" width="102" /></picture></a>&nbsp;<a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-activity-light.svg" /><img src="./assets/neural-spatial/nav-activity-dark.svg" alt="Activity" width="102" /></picture></a>&nbsp;<a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/nav-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/nav-contact-light.svg" /><img src="./assets/neural-spatial/nav-contact-dark.svg" alt="Contact" width="102" /></picture></a>
+  <!-- 02. SECTION NAVIGATION STRIP (8 TABS) -->
+  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-about-light.svg" /><img src="./assets/profile-hero/nav-about-dark.svg" alt="About" width="98" /></picture></a> <a href="#spatial-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-spatial-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-spatial-light.svg" /><img src="./assets/profile-hero/nav-spatial-dark.svg" alt="Spatial Engine" width="98" /></picture></a> <a href="#neural-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-neural-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-neural-light.svg" /><img src="./assets/profile-hero/nav-neural-dark.svg" alt="Neural Engine" width="98" /></picture></a> <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-projects-light.svg" /><img src="./assets/profile-hero/nav-projects-dark.svg" alt="Projects" width="98" /></picture></a> <a href="#systems"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-systems-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-systems-light.svg" /><img src="./assets/profile-hero/nav-systems-dark.svg" alt="Systems" width="98" /></picture></a> <a href="#tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-stack-light.svg" /><img src="./assets/profile-hero/nav-stack-dark.svg" alt="Tech Stack" width="98" /></picture></a> <a href="#activity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-activity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-activity-light.svg" /><img src="./assets/profile-hero/nav-activity-dark.svg" alt="Activity" width="98" /></picture></a> <a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/nav-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/nav-contact-light.svg" /><img src="./assets/profile-hero/nav-contact-dark.svg" alt="Contact" width="98" /></picture></a>
 
   <br /><br />
 
-  <!-- 03. PROFILE STATUS BAR -->
+  <!-- 03. PROFILE METADATA STRIP -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-spatial/status-bar-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/neural-spatial/status-bar-light.svg" />
-    <img src="./assets/neural-spatial/status-bar-dark.svg" alt="Profile status: KAUSIK | Primary Domain: AI × 3D | Education: B.Tech CSE | Graduation: 2027 | Mode: Engineering | Status: Building." width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/status-bar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/status-bar-light.svg" />
+    <img src="./assets/profile-hero/status-bar-dark.svg" alt="Profile: KAUSIK | Primary Domain: AI × 3D | Education: B.Tech CSE | Graduation: 2027 | Mode: Engineering | Status: Building." width="100%" />
   </picture>
 
-  <br />
+  <br /><br />
 
-  <sub>
-    <a href="https://kausikhussain-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/skkausik/">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://github.com/kausikhussain">GitHub</a> &nbsp;·&nbsp;
-    <a href="https://leetcode.com/u/Kausik_05/">LeetCode</a> &nbsp;·&nbsp;
-    <a href="mailto:kausik1027@gmail.com">kausik1027@gmail.com</a>
-  </sub>
+  <!-- 04. PROFILE LINKS -->
+  <a href="https://kausikhussain-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/link-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/link-portfolio-light.svg" /><img src="./assets/profile-hero/link-portfolio-dark.svg" alt="Portfolio" height="30" /></picture></a> <a href="https://www.linkedin.com/in/skkausik/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/link-linkedin-light.svg" /><img src="./assets/profile-hero/link-linkedin-dark.svg" alt="LinkedIn" height="30" /></picture></a> <a href="https://github.com/kausikhussain"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/link-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/link-github-light.svg" /><img src="./assets/profile-hero/link-github-dark.svg" alt="GitHub" height="30" /></picture></a> <a href="https://leetcode.com/u/Kausik_05/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/link-leetcode-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/link-leetcode-light.svg" /><img src="./assets/profile-hero/link-leetcode-dark.svg" alt="LeetCode" height="30" /></picture></a> <a href="mailto:kausik1027@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero/link-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero/link-email-light.svg" /><img src="./assets/profile-hero/link-email-dark.svg" alt="kausik1027@gmail.com" height="30" /></picture></a>
 
 </div>
 

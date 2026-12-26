@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 30" width="190" height="30" role="img" aria-labelledby="link-email-light-t link-email-light-d">
+  <title id="link-email-light-t">kausik1027@gmail.com</title>
+  <desc id="link-email-light-d">Open kausik1027@gmail.com</desc>
+  <defs>
+<linearGradient id="phlk-email-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F5FD"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+  </defs>
+<rect x="0.7" y="0.7" width="188.6" height="28.6" rx="14.5" fill="url(#phlk-email-light)" stroke="#C5D3EA" stroke-width="1"/>
+<g transform="translate(11, 8)"><rect x="1.4" y="2.8" width="11.2" height="8.4" rx="1.5" fill="none" stroke="#047857" stroke-width="1.2"/><path d="M2,3.6 L7,7.4 L12,3.6" fill="none" stroke="#047857" stroke-width="1.15" stroke-linecap="round"/></g>
+<text x="31" y="18.8" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" fill="#334155">kausik1027@gmail.com</text>
+<text x="177" y="18.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#047857" text-anchor="middle">&#8599;</text>
+</svg>

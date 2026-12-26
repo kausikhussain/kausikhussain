@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 30" width="108" height="30" role="img" aria-labelledby="link-leetcode-light-t link-leetcode-light-d">
+  <title id="link-leetcode-light-t">LeetCode</title>
+  <desc id="link-leetcode-light-d">Open LeetCode</desc>
+  <defs>
+<linearGradient id="phlk-leetcode-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F5FD"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+  </defs>
+<rect x="0.7" y="0.7" width="106.6" height="28.6" rx="14.5" fill="url(#phlk-leetcode-light)" stroke="#C5D3EA" stroke-width="1"/>
+<g transform="translate(11, 8)"><path d="M5.5,2.6 L2,7 L5.5,11.4 M8.5,2.6 L12,7 L8.5,11.4" fill="none" stroke="#0284C7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="31" y="18.8" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#334155">LeetCode</text>
+<text x="95" y="18.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#0284C7" text-anchor="middle">&#8599;</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 30" width="98" height="30" role="img" aria-labelledby="link-github-light-t link-github-light-d">
+  <title id="link-github-light-t">GitHub</title>
+  <desc id="link-github-light-d">Open GitHub</desc>
+  <defs>
+<linearGradient id="phlk-github-light" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0F5FD"/><stop offset="100%" stop-color="#FFFFFF"/></linearGradient>
+  </defs>
+<rect x="0.7" y="0.7" width="96.6" height="28.6" rx="14.5" fill="url(#phlk-github-light)" stroke="#C5D3EA" stroke-width="1"/>
+<g transform="translate(11, 8)"><circle cx="4.5" cy="3.5" r="1.4" fill="none" stroke="#6D28D9" stroke-width="1.2"/><circle cx="4.5" cy="10.5" r="1.4" fill="none" stroke="#6D28D9" stroke-width="1.2"/><circle cx="10.5" cy="5.5" r="1.4" fill="none" stroke="#6D28D9" stroke-width="1.2"/><path d="M4.5,4.9 L4.5,9.1 M4.5,8.5 C4.5,6.8 10.5,8 10.5,6.9" fill="none" stroke="#6D28D9" stroke-width="1.15"/></g>
+<text x="31" y="18.8" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="600" fill="#334155">GitHub</text>
+<text x="85" y="18.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6D28D9" text-anchor="middle">&#8599;</text>
+</svg>

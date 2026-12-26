@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 72" width="1240" height="72" role="img" aria-labelledby="status-bar-light-t status-bar-light-d">
+  <title id="status-bar-light-t">Profile Metadata Strip</title>
+  <desc id="status-bar-light-d">Profile: KAUSIK | Primary Domain: AI × 3D | Education: B.Tech CSE | Graduation: 2027 | Mode: Engineering | Status: Building.</desc>
+  <defs>
+    <linearGradient id="phsb-bg-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F8FF"/><stop offset="50%" stop-color="#F0F5FD"/><stop offset="100%" stop-color="#F5F8FF"/>
+    </linearGradient>
+    <linearGradient id="phsb-div-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C5D3EA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#9FB5DA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C5D3EA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="phsb-top-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#1D4ED8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+<rect x="0.75" y="0.75" width="1238.5" height="70.5" rx="12" fill="url(#phsb-bg-light)" stroke="#9FB5DA" stroke-width="1.05"/>
+  <rect x="36" y="0.8" width="1168" height="1.6" rx="0.8" fill="url(#phsb-top-light)"/>
+  <path d="M 12 20 L 12 12 L 20 12 M 1220 12 L 1228 12 L 1228 20 M 12 52 L 12 60 L 20 60 M 1220 60 L 1228 60 L 1228 52" fill="none" stroke="#1D4ED8" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="103.3" y="26.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B6B89" text-anchor="middle" letter-spacing="1.5">PROFILE</text>
+  <text x="103.3" y="51" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" font-weight="700" fill="#0284C7" text-anchor="middle" letter-spacing="0.9">KAUSIK</text>
+  <line x1="206.7" y1="12" x2="206.7" y2="60" stroke="url(#phsb-div-light)" stroke-width="1"/>
+  <text x="310.0" y="26.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B6B89" text-anchor="middle" letter-spacing="1.5">PRIMARY DOMAIN</text>
+  <text x="310.0" y="51" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" font-weight="700" fill="#6D28D9" text-anchor="middle" letter-spacing="0.9">AI × 3D</text>
+  <line x1="413.3" y1="12" x2="413.3" y2="60" stroke="url(#phsb-div-light)" stroke-width="1"/>
+  <text x="516.7" y="26.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B6B89" text-anchor="middle" letter-spacing="1.5">EDUCATION</text>
+  <text x="516.7" y="51" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" font-weight="700" fill="#1D4ED8" text-anchor="middle" letter-spacing="0.9">B.TECH CSE</text>
+  <line x1="620.0" y1="12" x2="620.0" y2="60" stroke="url(#phsb-div-light)" stroke-width="1"/>
+  <text x="723.3" y="26.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B6B89" text-anchor="middle" letter-spacing="1.5">GRADUATION</text>
+  <text x="723.3" y="51" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" font-weight="700" fill="#0B1325" text-anchor="middle" letter-spacing="0.9">2027</text>
+  <line x1="826.7" y1="12" x2="826.7" y2="60" stroke="url(#phsb-div-light)" stroke-width="1"/>
+  <text x="930.0" y="26.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B6B89" text-anchor="middle" letter-spacing="1.5">MODE</text>
+  <text x="930.0" y="51" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" font-weight="700" fill="#0284C7" text-anchor="middle" letter-spacing="0.9">ENGINEERING</text>
+  <line x1="1033.3" y1="12" x2="1033.3" y2="60" stroke="url(#phsb-div-light)" stroke-width="1"/>
+  <text x="1136.7" y="26.5" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#5B6B89" text-anchor="middle" letter-spacing="1.5">STATUS</text>
+  <circle cx="1088.7" cy="46.5" r="3.6" fill="#047857"><animate attributeName="opacity" values="1;0.35;1" dur="3.4s" repeatCount="indefinite"/></circle>
+  <text x="1143.7" y="51" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" font-weight="700" fill="#047857" text-anchor="middle" letter-spacing="0.9">BUILDING</text>
+</svg>
