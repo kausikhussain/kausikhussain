@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 260" width="590" height="260" role="img" aria-labelledby="languages-repo-t languages-repo-d">
+  <title id="languages-repo-t">LANGUAGES // BY REPOSITORY</title>
+  <desc id="languages-repo-d">Language distribution chart (ORIGINAL PUBLIC REPOS).</desc>
+  <defs>
+    <linearGradient id="languages-repo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/><stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <clipPath id="languages-repo-clip"><rect width="590" height="260" rx="14"/></clipPath>
+  </defs>
+<g clip-path="url(#languages-repo-clip)">
+  <rect width="590" height="260" fill="url(#languages-repo-bg)"/>
+  <text x="26" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#61E7FF" letter-spacing="1.5">LANGUAGES // BY REPOSITORY</text>
+  <text x="564" y="34" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#586982" text-anchor="end">ORIGINAL PUBLIC REPOS</text>
+  <line x1="26" y1="48" x2="564" y2="48" stroke="#19243C" stroke-width="1"/>
+  <rect x="28" y="72" width="10" height="10" rx="2.5" fill="#5A8BFF"/>
+  <text x="48" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">TypeScript</text>
+  <text x="220" y="81" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">60.0%</text>
+  <rect x="234" y="74" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="74" width="57.6" height="5" rx="2.5" fill="#5A8BFF"/>
+  <rect x="28" y="98" width="10" height="10" rx="2.5" fill="#62E6FF"/>
+  <text x="48" y="107" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">JavaScript</text>
+  <text x="220" y="107" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">16.9%</text>
+  <rect x="234" y="100" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="100" width="16.2" height="5" rx="2.5" fill="#62E6FF"/>
+  <rect x="28" y="124" width="10" height="10" rx="2.5" fill="#C4B5FD"/>
+  <text x="48" y="133" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Java</text>
+  <text x="220" y="133" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">6.2%</text>
+  <rect x="234" y="126" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="126" width="5.9" height="5" rx="2.5" fill="#C4B5FD"/>
+  <rect x="28" y="150" width="10" height="10" rx="2.5" fill="#9A7BFF"/>
+  <text x="48" y="159" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Python</text>
+  <text x="220" y="159" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">6.2%</text>
+  <rect x="234" y="152" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="152" width="5.9" height="5" rx="2.5" fill="#9A7BFF"/>
+  <rect x="28" y="176" width="10" height="10" rx="2.5" fill="#A7F3D0"/>
+  <text x="48" y="185" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Kotlin</text>
+  <text x="220" y="185" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">3.1%</text>
+  <rect x="234" y="178" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="178" width="4.0" height="5" rx="2.5" fill="#A7F3D0"/>
+  <rect x="28" y="202" width="10" height="10" rx="2.5" fill="#7DD3FC"/>
+  <text x="48" y="211" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">HTML</text>
+  <text x="220" y="211" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">3.1%</text>
+  <rect x="234" y="204" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="204" width="4.0" height="5" rx="2.5" fill="#7DD3FC"/>
+  <rect x="28" y="228" width="10" height="10" rx="2.5" fill="#64748B"/>
+  <text x="48" y="237" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1">Other</text>
+  <text x="220" y="237" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A2BF" text-anchor="end">4.6%</text>
+  <rect x="234" y="230" width="96" height="5" rx="2.5" fill="#111B30"/>
+  <rect x="234" y="230" width="4.4" height="5" rx="2.5" fill="#64748B"/>
+  <path d="M 456.00 78.00 A 74 74 0 1 1 412.50 211.87 L 428.96 189.21 A 46 46 0 1 0 456.00 106.00 Z" fill="#5A8BFF" stroke="#070B14" stroke-width="1.6"/>
+  <path d="M 412.50 211.87 A 74 74 0 0 1 382.54 143.08 L 410.34 146.46 A 46 46 0 0 0 428.96 189.21 Z" fill="#62E6FF" stroke="#070B14" stroke-width="1.6"/>
+  <path d="M 382.54 143.08 A 74 74 0 0 1 391.33 116.04 L 415.80 129.64 A 46 46 0 0 0 410.34 146.46 Z" fill="#C4B5FD" stroke="#070B14" stroke-width="1.6"/>
+  <path d="M 391.33 116.04 A 74 74 0 0 1 409.66 94.30 L 427.20 116.13 A 46 46 0 0 0 415.80 129.64 Z" fill="#9A7BFF" stroke="#070B14" stroke-width="1.6"/>
+  <path d="M 409.66 94.30 A 74 74 0 0 1 421.61 86.48 L 434.62 111.27 A 46 46 0 0 0 427.20 116.13 Z" fill="#A7F3D0" stroke="#070B14" stroke-width="1.6"/>
+  <path d="M 421.61 86.48 A 74 74 0 0 1 434.84 81.09 L 442.85 107.92 A 46 46 0 0 0 434.62 111.27 Z" fill="#7DD3FC" stroke="#070B14" stroke-width="1.6"/>
+  <path d="M 434.84 81.09 A 74 74 0 0 1 456.00 78.00 L 456.00 106.00 A 46 46 0 0 0 442.85 107.92 Z" fill="#64748B" stroke="#070B14" stroke-width="1.6"/>
+  <text x="456" y="150" font-family="'Space Grotesk', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F2F6FF" text-anchor="middle">65</text>
+  <text x="456" y="168" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" fill="#586982" text-anchor="middle">ORIG REPOS</text>
+</g>
+<rect x="0.75" y="0.75" width="588.5" height="258.5" rx="13.5" fill="none" stroke="#22304D" stroke-width="1.1"/>
+</svg>
